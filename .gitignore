@@ -1,3 +1,4 @@
 source/build/
+checks/rerun/
 __pycache__/
 *.pyc

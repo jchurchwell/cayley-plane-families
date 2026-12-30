@@ -69,16 +69,24 @@ You need Python 3.10 or later with NumPy, SciPy, SymPy and mpmath.
     python run_all.py                  # all programs, one after the other
     python run_all.py check_index      # only the named ones
 
-`run_all.py` writes what each program prints to `output/<name>.txt` and ends with a list of the programs that failed. Some programs also
-write their CSV files in `checks/data/` again. Most programs take seconds. The slowest are `check_second_continuation` (about three and a
+`run_all.py` compares what each program prints, and the tables it writes in `checks/data/`, with the published ones and reports
+
+- `ok`: the program ended without an error and everything agrees,
+- `DIFFERENT`: it ended without an error, but a word, a number or a table is not the published one,
+- `FAILED`: it stopped with an error.
+
+The new text goes to `checks/rerun/`. The published text in `checks/output/` stays as it is. If you start a program on its own, compare
+what it prints yourself: many programs print their results and do not stop at a wrong one.
+
+Most programs take seconds. The slowest are `check_second_continuation` (about three and a
 half minutes), `check_sharp_constants` (about two minutes) and `one_loop_energy` (about one minute). Do not use the option `-O` of Python:
 some programs rely on assertions.
 
 Table 31 of the full account says which program tests which statement. Three files are shared modules: `clifford16.py`, `albert_algebra.py` and
 `cayley_harmonics.py`.
 
-Two programs also print elapsed seconds. These, and the last digits of rounding errors such as `4.4e-16`, change from one run or computer to
-the next.
+Elapsed seconds, rounding errors below `1e-9` and one number in `check_product` that depends on the choice of a basis change from one
+run or computer to the next. They are not compared.
 
 ## Methods
 
@@ -89,7 +97,8 @@ the next.
 - **High precision.** The one-loop energies use mpmath with 90 digits and two independent analytic continuations.
 - **Random tests.** Inequalities are tried on random fields with fixed seeds. Such a test can refute an inequality. It cannot prove one.
 
-A program that runs without an error confirms identities and numbers. It does not confirm the topological input, the derivation of
+The word `ok` says that the published numbers come out again. The published text is not independent evidence for them.
+A program confirms identities and numbers. It does not confirm the topological input, the derivation of
 the field equations, the completeness of the physical conditions or that the model describes nature.
 
 ## Version record
