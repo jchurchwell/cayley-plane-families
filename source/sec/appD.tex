@@ -1,0 +1,205 @@
+\cayappendix{D}{ONE LOOP}{Spectral sums and the mixed gauge operator}\label{app:D}
+State 3 has the canonical connection in the first gauge factor. State p has it transferred to the particle
+factor, as in Section~\ref{sec:12}. The index $E$ here is the scaled group Casimir. Both backgrounds have flat
+exterior metric and a common radius $L$.
+{\color{cayteal}\textsf{Programs: \script{cayley_spectra.py}, \script{gauge_hessian.py}, \script{check_low_levels.py}, \script{check_skew_relations.py}, \script{one_loop_energy.py} and \script{check_second_continuation.py}.}}
+
+\subsection*{D.1 Spectral calculation}
+Use doubled orthogonal highest weights $w$ for $F_4$, $G=(11,5,3,1)$ and
+$E=\abs{w+G}^2-156=4C_{F_4}$. Write $m_d$ for the multiplicity of holonomy type $d$ in this
+representation. Multiply every entry on a type by the dimension of the $F_4$ representation. All
+squared masses $y$ below are in units of $L^{-2}$.
+
+\textbf{Fermions.} Let $S=44+84+128$ be the full internal spin module. The homogeneous twisted Dirac
+square is $E+156-\abs{\mu+H}^2$ for doubled twist weight $\mu$ and $H=(7,5,3,1)$
+\cite[Eq.~(6)]{r13}. That formula is for the cubic Dirac operator. On a symmetric space the cubic term
+vanishes, so it is also the square of the Levi-Civita operator. For each
+of the three twists in state 3 the shift vanishes. For the spin 16 of the holonomy in state p the
+shift is 36. Table~\ref{tab:19} gives the lowest levels.
+
+\begin{apptable}
+\caption{Lowest fermion levels in the two gauge backgrounds. The last three columns give $y$ and, in
+parentheses, the number of internal components.}\label{tab:19}
+\begin{tabular}{@{}llrlrrr@{}}
+\toprule
+State & Internal fiber for branching & Repetition & Rule for $y$ & First level & Second level & Third level\\
+\midrule
+3 & $S\otimes S$ & 16 & $E$ & 0 (48) & 48 (3,328) & 72 (6,656)\\
+p & $S\otimes16$ & 256 & $E+36$ & 84 (13,312) & 108 (26,624) & 132 (419,328)\\
+\bottomrule
+\end{tabular}
+\end{apptable}
+
+In state p the bound $y\ge36$ is strict, because the trivial $F_4$ representation never appears in
+$S\otimes16$. The lowest level is 84. The two total ranks are both 1,048,576. Each internal complex component of a
+twenty-dimensional Weyl fermion contributes the two external components of a four-dimensional Weyl
+fermion. The massless modes give a scaleless momentum integral here.
+
+\textbf{Completeness.} The program \script{cayley_spectra.py} uses Weyl numerator division by the eight complementary positive
+roots to compute branching. For each fixed last-three-coordinate tail, multiplicities cannot decrease
+on increasing the first coordinate by two. Multiply highest-weight matrix coefficients by a nonzero
+left highest-weight function of the 26 invariant under the right holonomy. This preserves the right
+type and is injective by analyticity. Every positive increment therefore starts an infinite sequence.
+The leading dimension coefficient in $t=w_1+11$ is proportional to
+$b(z)=z_1z_2z_3\prod_{i<j}(z_i^2-z_j^2)$, where $z$ is the tail of $w+G$. Dividing by $b(5,3,1)$
+compares to the scalar sequence. The sum of those ratios reaches the full fiber rank by the leading
+heat coefficient of a connection Laplacian. Any further sequence would exceed it. This certifies the
+finite search separately for the fermions and each required gauge fiber.
+
+\textbf{Inactive gauge directions in state 3.} The net weight is $9(2m_1+m_{16})$ at $y=E$. Each
+nonconstant scalar harmonic gives a massive vector with three polarizations and removes one internal
+gradient. The remaining internal one-forms are physical scalars. Each constant harmonic gives two
+massless vector polarizations. For ordinary quadratic Yang--Mills in state p the analogous weight is
+$2m_9+m_{16}+m_{128}$ at $y=E-32$. The mixed action requires a separate calculation.
+
+\subsection*{D.2 The nine active directions for a mixed action}
+Put $a=1-r,\ b=r/1232,\ u=a+448b,\ v=a+196b$. Here $b$ is the quartic coefficient after dividing
+the action by the common factor $1/16$. Define
+
+\[
+f=(E+96)/9,\quad l=8(E-48)/9,\qquad U=uf+vl=(a+224b)E-32a-3584b.
+\]
+
+Each row of Table~\ref{tab:20} advances the first coordinate by two indefinitely. Count each scalar once and each massive
+vector three times in the fixed-polarization scheme.
+
+\cayneed*{60pt}
+\begin{apptable}
+\caption{Two vector series and six scalar series for the nine extra gauge directions. Squared masses are in
+units of $L^{-2}$.}\label{tab:20}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Series & First doubled weight & Squared mass or rule\\
+\midrule
+V, W & $(2,0,0,0)$ and $(3,1,1,1)$ & Vector $U/(a+256b)$\\
+A & $(4,0,0,0)$ & $(a+392b)(l/u+f/v)$\\
+B & $(4,2,0,0)$ & Pair below, plus a single earlier scalar at $E=72$\\
+C & $(5,1,1,1)$ & Pair below, plus a single earlier scalar at $E=96$\\
+D & $(4,2,2,0)$ & $[a(E-32)+32b(5E-68)]/v$\\
+E & $(5,3,1,1)$ & $[a(E-32)+4b(43E-376)]/v$\\
+F & $(6,2,2,2)$ & $[a(E-32)+56b(3E-32)]/v$\\
+\bottomrule
+\end{tabular}
+\end{apptable}
+
+For B the pair is $(x+y)/2\pm\sqrt{(x-y)^2/4+o}$ with
+
+\[
+x=\frac{a(E-32)+64b(19E-444)/3}{u},\quad
+y=\frac{a(E-32)+128b(4E-33)/3}{v},\quad
+o=\frac{512b^2(E^2-72^2)}{9uv}.
+\]
+
+Use only $x$ at 72. For C use $m\pm\sqrt{m^2-p}$ with
+
+\[
+\begin{gathered}
+m=\frac{(a^2+604ab+78512b^2)E-32a^2-16320ab-1189888b^2}{uv},\\[3pt]
+p=\frac{U[(a^2+536ab+61152b^2)E-32a^2-14720ab-852992b^2]}{v^2u}.
+\end{gathered}
+\]
+
+The isolated scalar at 96 has $(a+350b)[128/(3u)+64/(3v)]$. At $r=0$ every mass in the table becomes
+$E-32$.
+
+\subsection*{Derivation and checks on the scalar mixing}
+An off-diagonal gauge variation is a column of 9-valued one-forms with fiber $16+128$. Put
+$Z_jY=F_0\wedge Y$ for a column of $j$-forms, and use the parallel eight-form normalized so
+$J=*(\Omega\wedge\cdot)$ has top eigenvalue 30. The background wedge square lies at that eigenvalue.
+Subtracting its topological pairing divided by 30 leaves the same integrated second variation. The
+resulting quartic static Hessian is $D^*TD$ with $T=Z_2^*(1-J/30)Z_2$, where $D$ is the covariant
+exterior derivative on one-forms. The electric matrices are $Z_1^*Z_1$ with eigenvalues 448 and 196
+on the respective summands, and $Z_0^*Z_0=256I$ for the external vectors. The verification program
+constructs these matrices from the nine Clifford generators.
+
+In each multiplicity space let $d$ denote the gradient of gauge parameters in the 9. Its components
+on $16,128$ have squared norms $f,l$ when the 9 occurs. The vector mass is the squared norm of $d$ in
+the electric metric divided by $a+256b$. The scalar masses are the non-gauge eigenvalues of
+
+\[
+a[(E-32)I-dd^*]+bD^*TD\quad\text{relative to}\quad\diag(uI_{16},vI_{128}).
+\]
+
+The gradient is a null vector of both static terms. The projection is made with the mixed kinetic
+metric. Using the ordinary transverse representative without correcting its norm would change the
+answer.
+
+Here is the reduction to small matrices, including the case of two copies of the 128. For an input
+fiber $d_0$, let $g_{d_0,c}$ be the trace over its multiplicity space of the squared gradient
+projected to $c\subset16\otimes d_0$. Representations are named by their dimensions, and in the formulas $d_0$
+and $c$ also stand for these numbers. The following relations determine the traces that are needed.
+
+\begin{itemize}
+\item The sum over outputs is $(E-C_{d_0})m_{d_0}$ for $C_d=4C_{\Spin{9}}(d)$. Reversing the gradient
+matrix element gives $d_0g_{d_0,c}=cg_{c,d_0}$ by the adjoint relation with normalized fiber traces.
+\item Write $P_c$ for the algebraic channel projectors. Whenever $W=\sum_cq_cP_c$ is antisymmetric in
+the two derivative indices, integration by parts leaves only the commutator of covariant derivatives.
+In this normalization
+\[
+\sum_cq_cg_{d_0,c}=-\frac{m_{d_0}}{4d_0}\sum_cq_c\,c\,(C_c-C_{d_0}-36).
+\]
+Indeed the cross Casimir is $-2\sum B_{ij}\otimes\rho_{d_0,ij}$ with $B_{ij}=P_iP_j$ the tangent
+generators from the Clifford matrices $P_i$. The commutator uses $\sum(B_{ij})_{ab}\rho_{d_0,ij}$.
+Contracting it with $-W_{ab}/2$ gives the stated trace. These systems
+determine the traces in the order $9,16,36,84,128$.
+\item On the alternating outputs $c=(9,36,84,126,231,594)$, $T$ has eigenvalues
+$(0,352,416,448,128,128)$. The squared alternation factors on input 128 are
+$(2/9,4/9,4/3,10/9,2,2)$, denoted $\alpha_c$. On input 16 the first four are $2-\alpha_c$. Multiplying
+these factors, the corresponding $T$ eigenvalues and the gradient traces gives the diagonal traces
+$h_{11},h_{22}$ of the quartic static term.
+\item Let $z_c$ be the cross block of the integrated alternating derivative square in each shared
+channel, viewed as a row from the 128 multiplicity space to the 16. For these towers each shared
+output has multiplicity at most one. Thus $\norm{z_c}^2=\alpha_c(2-\alpha_c)g_{16,c}g_{128,c}$. Two
+skew combinations of the cross symbols give $z_{84}=3z_{36}$ and $z_{126}=7z_9-4z_{36}$. The
+commutator in a mixed skew combination vanishes because it would intertwine inequivalent fibers. These
+relations determine the real inner product of $z_9$ and $z_{36}$ and the squared norm of the mixed
+quartic row $Z=3136z_9-192z_{36}$.
+\item For C, align the first 128 component with the gradient. The null vector then has entries
+$(\sqrt f,\sqrt l,0)$. Its equation fixes the first diagonal entry of the 128 block to $x_0=h_{11}f/l$
+and the second to $h_{22}-x_0$. The absolute square of the off-diagonal entry of that block is
+$(\norm{Z}^2-h_{11}x_0)f/l$. Restricting to the physical complement gives the trace $2m$ and
+determinant $p$ above. For B there is no gradient, and the 128 occurs only once. For A the single null
+direction leaves just the trace. The other three towers have only one 128.
+\end{itemize}
+
+With explicit matrices of the 52, 273 and 324 \script{check_low_levels.py} finds the eigenvalues of $T$ and
+the alternation factors, and confirms the two isolated scalars and the first level of series A. The skew combinations are tested by
+\script{check_skew_relations.py}. At $r=0$ the sums agree with those of the ordinary Yang--Mills
+operator. \script{gauge_hessian.py} forms the second variation from the Clifford matrices and evaluates covariant derivatives on
+highest weight vectors. It uses none of the relations above. At 42 pairs of
+level and coupling it agrees with every series of Table~\ref{tab:20} to $2\times10^{-13}$ in relative terms.
+
+\subsection*{D.3 Determinant and subtraction}
+Let $\mu$ be the renormalization scale. For positive dimensionless squared masses define $Z(s)=\sum d_yy^{-s}$ by analytic continuation, with
+$d_y$ the multiplicity of the level $y$. The
+real, canonically normalized determinant per real bosonic polarization is
+
+\[
+L^4V_{\mathrm{pol}}=-\frac{Z'(-2)+(3/2+\log[(\mu L)^2])Z(-2)}{64\pi^2}.
+\]
+
+Multiply by $-2$ per internal Weyl component. The formula follows by integrating the Euclidean
+four-momentum first, using the factor $\Gamma(s-2)/[16\pi^2\Gamma(s)]$, and differentiating at zero
+\cite{r24}. The first prescription counts three physical modes of a massive vector before continuing
+the integral.
+
+For a check, analytically continue external momenta with $4-2\epsilon$ dimensions and take
+$3-2\epsilon$ massive-vector polarizations in the same spectral sum. The one-polarization pole is
+$-Z(-2)/(64\pi^2\epsilon)$. Multiplication by $-2\epsilon$ adds $2Z(-2)/(64\pi^2)$ per massive vector,
+equivalent to the $5/6$ vector constant of \cite{r25}. Here $Z$ counts each vector once, omitting
+polarizations. At $r=2/15$ the vector zeta values are 218.617260499 in state 3 and 2.753186897 in state p. This is a test of
+the finite vector prescription with the same scalar and fermion conventions. It does not prescribe a
+complete ultraviolet regulator for a chiral gravity theory.
+
+For reproducibility, the Weyl dimension on each sequence is an odd degree-15 polynomial $\sum c_jt^j$.
+Directly sum the low levels and write higher squared masses as $t^2F(1/t^2)$. For a pair of
+eigenvalues let $P,Q,Q'$ be the sums of $F^2,F^2\log F,F^2\log^2F$. For a single eigenvalue use the same
+expressions without the sum. With $s=-2+\epsilon$ the coefficient of order $l$ in $1/t^2$ contributes
+
+\[
+c_j[P_l-\epsilon Q_l+\epsilon^2Q'_l/2+\cdots]\,2^{-z}\zeta(z,t_0/2),\qquad z=2l-4-j+2\epsilon.
+\]
+
+Here $t_0$ is the first retained tail value. The summed $P$ is quadratic or lower. At $l=(j+5)/2$ the
+Hurwitz factor has pole $1/(4\epsilon)$. Keep $-Q_l/4$ in $Z(-2)$ and $Q'_l/8$ in its derivative along
+with the finite part multiplying $-Q_l$. Omitting this pole contribution gives an incorrect answer.

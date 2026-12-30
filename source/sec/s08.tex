@@ -1,0 +1,69 @@
+\cayhead{II}{TOPOLOGY}
+\section{How a small net count can hide many modes}\label{sec:8}
+A difference of two large integers can look like a small family count. This is an important
+limitation of the index as a measure of the light spectrum. In the minimally coupled theory the
+three summands remain separate. Denote their signed indices by $I_{44},I_{84},I_{128}$, with the
+conjugation sign included in the last term. Character multiplication gives
+\begin{align*}
+  I_{44}&=(a^2+a)/2+137j,\\
+  I_{84}&=(9a-7a^2)/2+1071j,\\
+  I_{128}&=(3a^2+a)/4+52j.
+\end{align*}
+For the first formula use $\rep{44}=\mathrm{Sym}^2\rep{9}-\rep{1}$. The tensor square has index
+$18j+a^2$, and doubling the roots gives $256j+a$. For the last use
+$\rep{9}\otimes\rep{16}=\rep{16}\oplus\rep{128}$, giving unsigned-twist index $8i+16j-a^2$ before
+charge reversal. Subtraction from $N$ fixes the middle formula. The exterior cube of the nine gives
+an independent check.
+
+\begin{table}
+\caption{Explicit integer examples. The last column is the sum of absolute sector indices. No admissible
+bundle with the same $N$ has a smaller $B$. Each row uses a single matter copy.}\label{tab:4}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrrrr@{}}
+\toprule
+$N$ & $a$ & $j$ & $I_{44}$ & $I_{84}$ & $I_{128}$ & $B$\\
+\midrule
+0 & 0 & 0 & 0 & 0 & 0 & 0\\
+3 & 1 & 0 & 1 & 1 & 1 & 3\\
+$-21$ & 497 & 439 & 183,896 & $-392{,}126$ & 208,209 & 784,231\\
+24 & 272 & 131 & 55,075 & $-117{,}419$ & 62,368 & 234,862\\
+48 & $-32$ & 2 & 770 & $-1{,}586$ & 864 & 3,220\\
+600 & $-16$ & 1 & 257 & 103 & 240 & 600\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\subsection*{A second gap for the unmixed operator}
+Set $B=\abs{I_{44}}+\abs{I_{84}}+\abs{I_{128}}$. A linear combination eliminating $j$ gives
+\[
+  B\ge I_{44}+I_{128}-\tfrac{3}{17}I_{84}=(127a^2-3a)/68.
+\]
+This exceeds 600 for $\abs{a}\ge18$. For smaller $\abs{a}$ and $\abs{j}\ge2$, the triangle
+inequality applied to \eqref{eq:3} gives $\abs{N}\ge2520-(9\cdot17^2+21\cdot17)/4>600$. The
+remaining charges are $0,1,-16,-15,16,17$ with $\abs{j}\le1$. Since $a=16t+\epsilon$ and
+$j\equiv t\bmod2$ (Section~\ref{sec:6}), the first two require $j=0$ and the last four $j=\pm1$. At $j=1$ the last four give $B=N=600,675,768,699$. At $j=-1$
+all four have $\abs{N}>1260$. Thus only $(a,j)=(0,0)$ and $(1,0)$ escape $B\ge600$.
+
+The same inequality settles the two smallest net counts. For $N=3$ the solutions of Section~\ref{sec:6} have
+$a\equiv1,433,673,-239$ modulo $1680$, and for $N=0$ they have $a\equiv0,-336$. All further charges have $\abs a\ge433$ and $\abs a\ge1344$,
+where the bound exceeds the values that follow. So a pair other than $(1,0)$ with $N=3$ has $B\ge181{,}375$, attained at
+$(a,j)=(-239,103)$. A pair other than $(0,0)$ with $N=0$ has $B\ge358{,}470$, attained at $(-336,203)$ (\script{check_residues.py}).
+
+\subsection*{What the group contributes}
+The gap belongs to the space together with the group, and not to the space alone. The fields of Section~\ref{sec:4} form one half-spinor of
+a rank-26 bundle. Its rank-sixteen part may be any spin
+bundle $F$ with group Spin(16). The signed index is then $\int_Xe(F)$ by the calculation of~\eqref{eq:1}, and the anomaly argument for the
+half-spinor does not change. Now glue $k$ copies of $TS^{16}$ into $F$ over a small ball. The Euler number changes by $2k$, since
+$\chi(S^{16})=2$. Starting from $TX$ one obtains $3+2k$, and from the trivial bundle $2k$. So every integer occurs, one and two
+included. Spin(9) is the holonomy group of the plane, and its choice is an assumption of Theorem~\ref{thm:1}.
+
+Every stable class on the plane has a homogeneous representative~\cite{GonzalezAlvaro2015}, but its rank may be larger than nine.
+The question here is which numbers occur at rank nine.
+
+A published result supports part of the list. A self-map of the plane of degree $\lambda$ exists exactly when
+$\lambda(\lambda-1)$ is divisible by 240~\cite{GoncalvesSpreafico2006}. Pulling back the canonical bundle gives $N=3\lambda^2$, and these
+values fill 16 of the 24 classes. An earlier note on twisted Dirac indices of the plane as a family count treats other homogeneous
+bundles, whose indices vanish~\cite{AndersonJoyce2026}.
+
+Mixing between the sectors can pair opposite chiralities and invalidate $B$ as a light-state bound.
+It leaves the total index invariant under continuous elliptic deformations. Realizing $B=600$ as an
+index sum makes no assertion that exactly 600 eigenmodes are massless.

@@ -1,0 +1,44 @@
+\cayhead{I}{MATTER}
+\section{Quantization and the sign that matters}\label{sec:3}
+Quantizing one real set of fermionic variables gives a Clifford algebra. With normalization
+$\{\psihat_i,\psihat_j\}=\delta_{ij}$, the complex module in sixteen Euclidean dimensions is
+$\Sigma=\Sigmaplus\oplus\Sigmaminus$ of dimension 256. A second set permits the identification
+of spinor tensors with differential forms. The statistics fixes anticommutation. It leaves a
+separate question about which internal grading determines the particle charge.
+
+On the compact spin manifold $X=\OP$ write $H^*(X;\ZZ)=\ZZ[u]/(u^3)$ \cite{r5} with $|u|=8$ and
+$\int_X u^2=1$. The nonzero Pontryagin classes of positive degree are $p_2(TX)=6u$ and
+$p_4(TX)=39u^2$ \cite{r10,BorelHirzebruch1958}. Hence
+\[
+  \Ahat(TX)=1-u/240,\qquad \ch(\Sigma)=256(1+u/16+u^2/240).
+\]
+For $s$ copies with the Dirac operator acting on the first spinor, grading that factor alone
+gives the top coefficient of $\Ahat\,\ch(\Sigma)^{s-1}$. It is zero for $s=1$ and
+$\binom{s}{2}256^{s-2}$ thereafter. Grading every factor uses
+$\ch(\Sigmaplus)-\ch(\Sigmaminus)=e(TX)/\Ahat(TX)$ in each twist. That difference begins in
+form degree sixteen. Only $s=2$ gives a nonzero net index.
+
+\begin{table}
+\caption{Zero modes on the symmetric metric with the induced connection. Each pair counts
+positive and negative modes under the indicated grading. Indices are their
+differences.}\label{tab:3}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+$s$ & First grading & Index & Product grading & Index\\
+\midrule
+1 & 0/0 & 0 & 0/0 & 0\\
+2 & 2/1 & 1 & 3/0 & 3\\
+3 & 1,385/617 & 768 & 1,001/1,001 & 0\\
+4 & 980,786/587,570 & 393,216 & 784,178/784,178 & 0\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\subsection{What a frequency analysis can distinguish}
+For $s=2$ and the Levi-Civita twist the internal operator is equivalent to $d+d^*$. Its square
+is the Hodge Laplacian. The harmonic forms are one each in degrees $0,8,16$. All have internal
+eigenvalue zero. Thus the three candidates are independent states at one spectral value. A
+Fourier change of basis cannot assign three distinct frequencies or change the net chirality.
+The unsigned kernel dimensions in the table use the homogeneous spectrum \cite{r13} and are
+checked with \script{check_kernels.py}. The theorems of \cite{r13} are stated for Kostant's Dirac
+operator, whose cubic term vanishes on a symmetric space.

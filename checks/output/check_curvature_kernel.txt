@@ -1,0 +1,8 @@
+plane, 1 + 9 : metric among the forms True  traces [0, 16]
+   stabilizer of the ten-plane: 120 - rank = 36 , the products of two forms lie in it True and have rank 36
+   curvature: unknowns 666, equations 1820, rank modulo 2147483629 at least 665, so the kernel has dimension at most 1
+   element of the kernel: weights (1,)  all alternations vanish True  each factor alone: [True]
+Grassmannian, 5 + 5 : metric among the forms False  traces [0]
+   stabilizer of the ten-plane: 120 - rank = 20 , the products of two forms lie in it True and have rank 20
+   curvature: unknowns 210, equations 1820, rank modulo 2147483629 at least 209, so the kernel has dimension at most 1
+   element of the kernel: weights (1, 1)  all alternations vanish True  each factor alone: [False, False]

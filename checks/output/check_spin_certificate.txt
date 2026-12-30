@@ -1,0 +1,23 @@
+brute force tests of (F.4) and the signed count: cases 4925 failures 0
+orbit variables: 133 (paper 133)
+relations with tangent sizes <=8: 647 (paper 647)
+rank of the relations: 118 (paper 118); number of unknowns 133
+independent squares modulo the relations: 14
+objective: leftover nonzero entries 0
+ l= 1 (r,s)=(0, 0)  weight*1148739092424 = 24481244942   paper 24481244942  same
+ l= 2 (r,s)=(0, 1)  weight*1148739092424 = 48246202134   paper 48246202134  same
+ l= 3 (r,s)=(0, 1)  weight*1148739092424 = 26727875190   paper 26727875190  same
+ l= 4 (r,s)=(0, 1)  weight*1148739092424 = 4501713924   paper 4501713924  same
+ l= 5 (r,s)=(0, 1)  weight*1148739092424 = 21987915984   paper 21987915984  same
+ l= 6 (r,s)=(0, 2)  weight*1148739092424 = 179091630585   paper 179091630585  same
+ l= 7 (r,s)=(0, 3)  weight*1148739092424 = 40214401290   paper 40214401290  same
+ l= 8 (r,s)=(1, 1)  weight*1148739092424 = 67334409000   paper 67334409000  same
+ l= 9 (r,s)=(1, 2)  weight*1148739092424 = 38769944369310   paper 38769944369310  same
+ l=10 (r,s)=(1, 3)  weight*1148739092424 = 255727489500   paper 255727489500  same
+ l=11 (r,s)=(0, 0)  weight*1148739092424 = 23190949456   paper 23190949456  same
+ l=12 (r,s)=(0, 0)  weight*1148739092424 = 1429646194   paper 1429646194  same
+ l=13 (r,s)=(0, 0)  weight*1148739092424 = 266452888   paper 266452888  same
+ l=14 (r,s)=(0, 0)  weight*1148739092424 = 382039200   paper 382039200  same
+least common denominator of the weights: 1148739092424 ; all positive: True ; all equal to Table 21: True
+Table 21 identity modulo relations, leftover entries: 0
+4320 = 4320  2^14*2^8 = 2048^2: True

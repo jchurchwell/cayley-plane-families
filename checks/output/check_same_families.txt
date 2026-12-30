@@ -1,0 +1,21 @@
+ok   left and right rotations commute on spinors
+   spectrum of D (largest = 10): {-10.0: 14, -5.0: 64, -2.0: 50, 2.0: 50, 5.0: 64, 10.0: 14}
+ok   levels 2:5:10 with sizes 50, 64, 14
+   left Casimir on blocks: [[0.0], [5.0], [8.0], [12.0], [15.0], [20.0]]
+ok   block -10.0: irreducible
+ok   block 10.0: irreducible
+ok   exchange is an orthogonal map of the 16 directions
+ok   exchange turns the left Casimir into the right one, so D is odd
+ok   mass matrix singular values 10, 5, 2
+ok   mixing: masses from any two such operators are diagonal together
+ok   adding the third and fifth powers of D gives any three masses, so the ratio is a choice
+ok   16-volume element is +1 or -1 on each block
+   degree 12 insertion: [ 2.  5. 10.]   degree 8 insertion: [0. 5. 7.]
+ok   degree 12 gives 2:5:10 again, degree 8 gives 0:5:7
+ok   surface map: order two, keeps intersections, fixes the fibre
+ok   number of fixed points by Lefschetz = 2 + trace = 4 (published: four, in one fibre)
+ok   D + image of D = fibre
+ok   the two lifts on O(1) differ by -1, so the norm line is the sign line
+ok   both families of S4 commute with the exchange (50 random lines)
+observed ratios, heaviest = 10: e, mu, tau [0.0029, 0.5946, 10.0]
+ALL PASS 16

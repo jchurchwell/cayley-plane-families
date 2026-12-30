@@ -1,0 +1,49 @@
+\cayhead{}{TECHNICAL GUIDE}
+\section{Guide to the technical derivations}\label{sec:31}
+The appendices give details of calculations used in the main text. Their equation tags carry the appendix
+letter. Repeated symbols are local to an appendix. Section~\ref{sec:select} outlines the proofs of Part~IX.
+
+\begin{table}
+\caption{Technical map. The repository contains the corresponding programs and their output
+(page~\pageref{sec:repro}).}\label{tab:14}
+\begin{tabularx}{\linewidth}{@{}lXlr@{}}
+\toprule
+ & Argument & Principal method & Page\\
+\midrule
+\ref{app:A} & Bulk and brane anomalies & Spin reality and descent & \pageref{app:A}\\
+\ref{app:B} & Gauge and metric modes & Casimirs and constraints & \pageref{app:B}\\
+\ref{app:C} & Equality at the flux floor & Alternation ranks & \pageref{app:C}\\
+\ref{app:D} & Matched determinants & Spectral continuation & \pageref{app:D}\\
+\ref{app:E} & Scale dependence & Rational bounds & \pageref{app:E}\\
+\ref{app:F} & Sharp twisting constants & Roots and squares & \pageref{app:F}\\
+\ref{app:G} & Larger vanishing interval & Quartic bound & \pageref{app:G}\\
+\ref{app:H} & Particle breaking & Alignment and extrema & \pageref{app:H}\\
+\ref{app:I} & Two branches in one action & Coupled perturbations & \pageref{app:I}\\
+\ref{app:J} & Reversal at one loop & Angular derivatives & \pageref{app:J}\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection*{Symbols that can otherwise cause confusion}
+\runin{The three uses of sixteen.}
+The dimension of the internal manifold is real. Its associated spin representation of $\Spin{9}$ is a real
+sixteen-dimensional vector bundle. A particle half-spinor of $\Spin{10}$ has sixteen complex components. The
+equal numbers do not by themselves identify the tangent, spin and particle bundles.
+
+\runin{The labels p and 0.}
+In Section~\ref{sec:12} and Appendices \ref{app:D} and \ref{app:E}, the label p refers to the gauge field
+transferred to the particle group. In Appendix \ref{app:I} the label 0 refers to a trivial first gauge
+bundle with a separate breaking sector. Those backgrounds have different particle symmetries.
+
+\runin{Dimensionless units.}
+The curvature of the reference metric is fixed by $\Ric=36g_0$. Physical squared masses scale as
+$L_0^{-2}$. The classical potentials are printed in the normalization $\Rcal/2$. With the four-dimensional
+Planck mass restored, the external potential is $V=M_4^2L_0^{-2}P=L_0^{-4}KP$ with $K=(M_4L_0)^2$ as in
+Section~\ref{sec:13}. One-loop energies are quoted in units of $L_0^{-4}$, or of $L^{-4}$ at a common radius
+$L$. In some appendices $E$ denotes the harmonic Casimir rather than an energy, $k$ is a flux with sign opposite to $a$,
+and $b$ is a perturbation amplitude rather than a warp weight.
+
+\runin{Reading the numerical statements.}
+An exact polynomial identity, an eigenvalue computed in floating point, and an analytic constraint on
+physical states supply different kinds of evidence. They are identified separately in the derivations. The
+programs named in this paper share representation data with one another and do not count as independent replications.

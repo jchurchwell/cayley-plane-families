@@ -1,0 +1,113 @@
+\cayappendix{H}{HIGGS ALIGNMENT}{Alignment of the particle Higgs fields}\label{app:H}
+We give the minimization for $V_H$ of Part VI. Write $M$ for the contraction matrix of the chiral five-form
+in an orthonormal exterior basis, so $R=MM^\dagger$.\par
+\noindent{\raggedright\color{cayteal}\textsf{Programs: \script{breaking_potential.py} and \script{check_breaking_steps.py}.}\par}
+
+\subsection*{Step A. The five-form chooses a complex structure}
+For $n\ne0$, put $\rho=R/n$. The contraction inequality gives $0\le\rho\le I$. For a unit vector in the
+complex ten-space the corresponding occupation is the squared norm of the component containing that direction
+divided by $n$. Its maximum is one. Counting the five slots gives $\tr\rho=5$, and
+therefore
+\[
+D=5n^2-\tr R^2=n^2\tr(\rho-\rho^2)\ge0.
+\]
+Equality requires a rank-five orthogonal projector. In its eigenbasis, the form must contain all five
+occupied directions and no others. It is a single exterior product. Hodge self-duality gives
+$\Real\rho=I/2$. Indeed contraction and exterior multiplication by any real unit covector have equal squared
+norm by the star equation, and the two norms sum to $n$. Polarization proves the identity. Hence
+\[
+\rho=(I+iJ)/2,\qquad J^t=-J.
+\]
+When $D=0$, $J^2=-I$. A normalized $\Omega$ is a complex volume form. Fixing the actual volume form,
+including its phase, preserves $SU(5)$. Preserving only its line would leave an unwanted $U(1)$.
+
+\subsection*{Step B. A finite coupling aligns the two fields}
+It is important to exclude a lower-energy configuration that ignores this alignment. For a trial zero of $V_H$
+(Section~\ref{sec:17}) take the standard holomorphic volume form and $H$ with complex diagonal $(2,2,2,-3,-3)/\sqrt{37}$. Below we
+derive this split without restricting the search to it. Any competing configuration with $V\le0$ satisfies
+\[
+n>3/4,\qquad 5-\tr\rho^2<1/8,
+\]
+since each nonnegative term before the shift is at most $7/37$. If the five skew singular values of $J$ are
+$s_k$ counted by pairs, they lie in $[0,1]$ and $\sum(1-s_k^2)/2=5-\tr\rho^2$. Hence $s_{\min}^2>3/4$.
+
+Let $J_0=J(-J^2)^{-1/2}$. Split $H=L+K$ into the part commuting with $J_0$ and the part anticommuting with
+it. Use $\abs{K}_0^2=\tr K^2/2$. In a complex eigenbasis of $J$ the opposite-sign blocks are separated by at
+least $2s_{\min}$. Thus
+\[
+\norm{[H,J]}_F^2\ge8s_{\min}^2\abs{K}_0^2.
+\]
+If $M'$ is the contraction matrix of $H^{[5]}\Omega$, then $[H,R]=M'M^\dagger-MM'^\dagger$. This follows in a
+real diagonal basis for $H$ because the four common indices cancel. Since $\norm{M}\opn\le\sqrt n$ and
+$\norm{M'}_F^2=5\norm{H^{[5]}\Omega}^2$,
+\[
+\norm{[H,J]}_F^2\le80\norm{H^{[5]}\Omega}^2/n.
+\]
+Consequently the mixed term in the potential exceeds $2\abs{K}_0^2$ whenever $K\ne0$. Removing $K$ can
+increase the term $(t-1)^2$, where $t=\tr H^2/2$, by at most $2\abs{K}_0^2$. The quartic trace never increases under this
+removal because $L$ averages $H$ with its conjugate by $J_0$ and the fourth power of the Schatten four-norm
+is convex. Therefore $V$ is bounded below by the pure $L$ potential with its shift. Equality requires $K=0$,
+$n=1$, $D=0$ and alignment. This proves a finite-coupling bound without taking an infinitely stiff constraint.
+
+\subsection*{Step C. All multiplicities compete}
+The remaining $L$ is Hermitian on five complex directions and traceless. Write its real eigenvalues as $x_k$.
+At fixed $t=\sum x_k^2>0$ minimize $\sum x_k^4$. A multiplier equation $4x^3=\alpha x+\beta$ leaves at most
+three distinct eigenvalues. For three distinct roots their unweighted sum is zero. Combining this with the
+trace fixes the following possibilities up to scale, order and sign.
+
+\cayneed*{110pt}
+\begin{apptable}
+\caption{Stationary ratios for the five eigenvalues.}\label{tab:23}
+\begin{tabular}{@{}llr@{}}
+\toprule
+Multiplicities & Representative & $\sum x_k^4/t^2$\\
+\midrule
+4 and 1 & $(1,1,1,1,-4)$ & 13/20\\
+3 and 2 & $(2,2,2,-3,-3)$ & 7/30\\
+3, 1 and 1 & $(0,0,0,1,-1)$ & 1/2\\
+2, 2 and 1 & $(1,1,-1,-1,0)$ & 1/4\\
+\bottomrule
+\end{tabular}
+\end{apptable}
+
+At the smallest ratio, minimizing $(t-1)^2+7t^2/30$ gives $t=30/37$ and value $7/37$. The case $t=0$ costs one
+before the shift. This proves $V\ge0$ globally. The two reflection-related minima have the same stabilizer.
+The $SU(5)$ part of this minimization is familiar \cite[Eqs.~(2)--(6)]{r28}. Here it arises after the alignment test over the
+larger space.
+
+\textbf{Sensitivity.} The positive fourth-trace term matters. For example, in the commuting slice this
+term is $\sum_kx_k^4$. Replacing it by $-\tfrac12\sum_kx_k^4$ favors the largest ratio, hence the four-plus-one split. With that sign the
+displayed Standard Model direction loses even within the slice. The Jordan algebra permits both signs.
+
+\subsection*{H.1 From the split to the forces and charges}
+In $SU(5)$ the stabilizer is $S(U(3)\times U(2))$. Its Lie algebra has $9+4-1=12$ generators. A traceless
+generator commuting with the two blocks is
+\[
+Y=\diag(-1/3,-1/3,-1/3,1/2,1/2).
+\]
+The even exterior powers of the complex five yield the particle spinor. A monomial using $a$ color and $b$
+weak directions has hypercharge $-a/3+b/2$ and multiplicity $\binom3a\binom2b$. Keeping $a+b$ even gives
+every row of Table~\ref{tab:2}, including both weak singlets with lepton charges. There is still just one
+such table per copy.
+
+\begin{table}
+\caption{Eigenvalues of the gauge-action Gram matrix from \script{check_breaking_steps.py}. Parentheses give the
+number of generators. The coordinates are orthonormal for $\tfrac12\tr H^2+\norm{\Omega}^2$ and the generators are
+$E_{ab}-E_{ba}$, $a<b$.}\label{tab:24}
+\begin{tabularx}{\linewidth}{@{}llX@{}}
+\toprule
+Split & Zero eigenvalues & Positive eigenvalues (multiplicity)\\
+\midrule
+$3+2$ & 12 & 0.675676 (12), 1 (8), 1.675676 (12), 5 (1)\\
+$4+1$ & 16 & 0.757576 (8), 1 (12), 1.757576 (8), 5 (1)\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Both rows sum to 45 directions. The 33 and 29 positive directions correspond to the gauge zeros of the
+respective scalar Hessians. This is a check on the removal of gauge directions. It makes no prediction for
+the scale of the vector masses.
+
+Both scalar fields are tensors of the ten. The kernel of the spin cover therefore acts trivially on them. For
+an independently gauged $\Spin{10}$ an extra central $\ZZ_2$ survives in the inverse image. In the soldered
+subgroup this element coincides with a $2\pi$ Lorentz rotation. Neither reading adds another continuous force.

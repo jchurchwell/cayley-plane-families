@@ -1,0 +1,50 @@
+\begingroup
+\fontsize{9}{10.799999999999999}\selectfont
+\begin{tikzpicture}
+\definecolor{fig112B3C}{RGB}{17,43,60}
+\definecolor{figFFFFFF}{RGB}{255,255,255}
+\definecolor{figDCE6EA}{RGB}{220,230,234}
+\definecolor{fig7B8189}{RGB}{123,129,137}
+\definecolor{fig4D535B}{RGB}{77,83,91}
+\definecolor{figAD4527}{RGB}{173,69,39}
+\definecolor{fig006C70}{RGB}{0,108,112}
+\definecolor{fig7E96A3}{RGB}{126,150,163}
+\begin{axis}[width=227.62204724409449pt,height=170.71653543307087pt,scale only axis=false,axis lines=left,unbounded coords=jump,filter discard warning=false,
+axis background/.style={fill=figFFFFFF,fill opacity=1},axis line style={draw=fig7B8189,line width=0.7528125pt},tick style={draw=fig7B8189},tick label style={text=fig4D535B,font={\fontsize{8.25}{10.5}\selectfont\ifdefined\addfontfeatures\addfontfeatures{Numbers=Monospaced}\fi}},label style={text=fig4D535B},grid=major,grid style={draw=figDCE6EA,line width=0.7528125pt},
+xmin=0,xmax=1,
+xtick={0,0.25,0.5,0.75,1},xticklabels={{0},{0.25},{0.5},{0.75},{1}},
+ymin=-1,ymax=2,
+ytick={-1,0,1,2},yticklabels={{\ensuremath{-}1},{0},{1},{2}},
+xlabel={Coupling parameter $r$ (dimensionless)},ylabel={Finite difference (units of $L^{-4}$)},
+]
+\addplot+[color=figAD4527,line width=1.2045000179484486pt,draw opacity=1,line cap=butt,line join=miter,miter limit=4,mark=none] table[x=x,y=y] {fig06-a-pane1-series10.dat};
+\addplot+[color=fig006C70,line width=1.2045000179484486pt,draw opacity=1,line cap=butt,line join=miter,miter limit=4,mark=none] table[x=x,y=y] {fig06-a-pane1-series11.dat};
+\addplot+[color=figAD4527,line width=1.2045000179484486pt,draw opacity=1,line cap=butt,line join=miter,miter limit=4,only marks,mark size=1.88203125pt,mark=*] table[x=x,y=y] {
+x y
+0 0.0599255626151
+0.13333333333333333 0.182849080783
+0.5 0.66415292715800001
+0.66666666666666663 0.98963669891499995
+0.90000000000000002 1.5958290916069999
+0.98999999999999999 1.8293433984759999
+};
+\addplot+[color=fig006C70,line width=1.2045000179484486pt,draw opacity=1,line cap=butt,line join=miter,miter limit=4,only marks,mark size=1.88203125pt,mark=*] table[x=x,y=y] {
+x y
+0 -0.60782915723499997
+0.13333333333333333 -0.50063852681700005
+0.5 -0.074198748595000003
+0.66666666666666663 0.22258003187100001
+0.90000000000000002 0.81018951911000003
+0.98999999999999999 1.066853472397
+};
+\addplot+[color=fig112B3C,line width=1.2045000179484486pt,draw opacity=1,line cap=butt,line join=miter,miter limit=4,only marks,mark size=1.88203125pt,mark=*] table[x=x,y=y] {
+x y
+0.54645740539999998 0
+};
+\draw[draw=fig7E96A3,line width=0.60225000897422432pt,draw opacity=1] (axis cs:0,0) -- (axis cs:1,0);
+\node[anchor=base east,text=fig112B3C,text opacity=1] at (axis cs:0.54000000000000004,1.1200000000000001) {vector constant $5/6$};
+\node[anchor=base west,text=fig112B3C,text opacity=1] at (axis cs:0.20000000000000001,-0.71999999999999997) {vector constant $3/2$};
+\node[anchor=base west,text=fig112B3C,text opacity=1] at (axis cs:0.57999999999999996,-0.28000000000000003) {zero at $r=0.5465$};
+\end{axis}
+\end{tikzpicture}
+\endgroup

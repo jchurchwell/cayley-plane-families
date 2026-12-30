@@ -1,0 +1,11 @@
+smallest squared distance a plane is moved (0: some plane stays)
+ok   exchange: 8.000000
+ok   exchange with one axis reversed: 4.000000
+ok   exchange with two axes reversed: 0.000000
+ok   exchange with i: 0.000000
+ok   third turn (1,0,0,0): 0.000000
+ok   third turn (1,1,0,0): 0.000000
+ok   third turn (1,1,1,0): 0.000000
+ok   third turn (1,1,1,1): 0.000000
+ok   cyclic change of three axes: 0.000000
+PASS

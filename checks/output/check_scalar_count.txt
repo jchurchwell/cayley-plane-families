@@ -1,0 +1,25 @@
+1. 26 generators: largest anticommutator error 0.0e+00; block (4096, 4096), |A*A - q^2| = 7.1e-15
+2. Cayley plane: |signature| 1 (rounding 2e-50), index 16*1 = 16, so floor((m-1)/2) <= 4 and m <= 10
+2. Grassmannian: |signature| 2 (rounding 1e-51), index 16*2 = 32, so floor((m-1)/2) <= 5 and m <= 12
+   at one point: 4096 = 2^12, so m <= 26
+3. Grassmannian, 27 components: 16 tangent and 11 normal directions (orthonormal to 2e-16)
+   Ricci tensor 36.0000000000 times the metric (deviation 0e+00); Laplacian of Q is -57.600000 Q (deviation 5e-15)
+   |A_N|^2 on unit normals: [28.8 28.8 28.8 28.8 28.8 28.8 28.8 28.8 28.8 28.8 57.6]
+   gradient of U against 36 Laplacian Q: 2.0e-04 of 1093; U at the solution 0.0e+00
+   second derivative of U on the normals: [18662.4 18662.4 18662.4 18662.4 18662.4 18662.4 18662.4 18662.4 18662.4
+ 18662.4 18662.4], expected beta - 10368/5 = 18662.4
+   threshold 288 * 57.600000 = 16588.8000
+3. Cayley plane, 26 components: 16 tangent and 10 normal directions (orthonormal to 2e-16)
+   Ricci tensor 36.0000000000 times the metric (deviation 0e+00); Laplacian of Q is -48.000000 Q (deviation 4e-15)
+   |A_N|^2 on unit normals: [16. 16. 16. 16. 16. 16. 16. 16. 16. 48.]
+   gradient of U against 36 Laplacian Q: 2.0e-04 of 998; U at the solution -4.8e-14
+   second derivative of U on the normals: [19008. 19008. 19008. 19008. 19008. 19008. 19008. 19008. 19008. 19008.], expected beta - 1728 = 19008.0
+   threshold 288 * 48.000000 = 13824.0000
+4. Grassmannian: first derivatives [0, 0], determinant vanishes at beta = [82944/5], squared masses at beta = 20736: [0.725398208, 1270.47460]
+   W(s) - 288(s-1) against U on the matrices: 7e-13
+   at s = 0: 5*beta*x**8/144 - 288*x**9 + 360*x**8, which has no lower bound
+4. Cayley plane: first derivatives [0, 0], determinant vanishes at beta = [13824], squared masses at beta = 20736: [1.22804160, 1250.77196]
+   W(s) - 288(s-1) against U on the matrices: 2e-12
+   at s = 0: beta*x**8/27 - 288*x**9 + 360*x**8, which has no lower bound
+5. completed square: largest relative difference 4.4e-16
+   positive if beta > 10368/5 + 252*288/5 = 82944/5 = 16588.8

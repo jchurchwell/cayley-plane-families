@@ -1,0 +1,42 @@
+\cayhead{V}{WARPED GEOMETRY}
+\section{What survives a change of shape?}\label{sec:14}
+The index calculation used no field equations. We now add them while allowing any smooth internal
+metric $g$ on the closed Cayley plane and a smooth positive warp $w=e^A$. Keep the matter and
+unbroken particle embedding of Section~\ref{sec:6}. For the action \eqref{eq:4} take vanishing
+fermion background, purely internal gauge fields and
+\[
+  ds^2=w^2ds_4^2+g,\quad \Ric_4=\lambda g_4,\quad \Delta=\divg\nabla.
+\]
+The internal trace and external Einstein equations are
+\begin{align}
+  9(R_g-4\Delta w/w)&=16\Lambda+20U_2+24U_4,\label{eq:6}\\
+  \lambda e^{-2A}-\Delta A-4|dA|^2&=(\Lambda-U_2-3U_4)/9.\label{eq:7}
+\end{align}
+For a squared internal $p$-form the external trace-reversed stress contributes $-(p-1)U_p/9$. The
+internal trace adds $2pU_p$ from the inverse-metric dependence. These coefficients use twenty
+dimensions.
+
+\subsection{A weighted square}
+For either auxiliary twist $T$, let $K_T$ be the curvature term in its Lichnerowicz
+formula~\cite{Lichnerowicz1963}. For real $b$ integration by parts on the closed manifold gives the
+following identity. It is the integrated weighted Lichnerowicz formula of \cite[Lemma~2.3]{r17} with
+weight function $-2b\log w$, applied to $\psi/w^b$ (see also~\cite{Perelman2002}).
+\begin{align*}
+  \norm{D_T\psi}^2=\int_X\bigg[&w^{2b}|\nabla(\psi/w^b)|^2
+    +\left(\frac{R_g}{4}-\frac{\Delta w^b}{w^b}\right)|\psi|^2\\
+  &+\inner{\psi}{K_T\psi}\bigg]\,\dvol_g.
+\end{align*}
+The scalar coefficient equals
+\[
+  \frac{(3+b)\Lambda+(6-b)U_2+(9-3b)U_4}{9}
+  +(1-b)\lambda e^{-2A}+(b-1)(3-b)|dA|^2.
+\]
+Choosing $b=1$ removes both terms on the right involving $A$ explicitly. With $\lambda\le0$,
+$b=3/2$ keeps them nonnegative and improves the quadratic estimate. For $f=|F_9|$,
+$h=|F_9\wedge F_9|$, dropping spectator energies leaves $M+df^2+eh^2$ where
+\[
+  M=8(3+b)(2+r),\qquad d=\frac{(6-b)(1-r)}{144},\qquad e=\frac{(3-b)r}{59136}.
+\]
+If this lower bound dominates $\norm{K_T}\opn$ strictly, the corresponding auxiliary kernel is
+empty. These auxiliary kernels control $i,j$ in \eqref{eq:2}. They are distinct from the particle
+zero modes being counted.

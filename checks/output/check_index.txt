@@ -1,0 +1,37 @@
+A-hat deg8, deg16 : (-p2/1440, 13*p2**2/29030400 - p4/2419200)
+L     deg8, deg16 : (7*p2/45, -19*p2**2/14175 + 127*p4/4725)
+prod cosh(x/2) deg8, deg16: (p2/96, p2**2/645120 + 17*p4/161280)
+signature=1 and A-hat=0 give p2^2, p4 = [{X2: 36, X4: 39}]
+A-hat(TX) = 1 - u/240    ch(Sigma)/256 = u**2/240 + u/16 + 1
+s 1 first grading index 0   binom*256^(s-2) 0
+s 2 first grading index 1   binom*256^(s-2) 1
+s 3 first grading index 768   binom*256^(s-2) 768
+s 4 first grading index 393216   binom*256^(s-2) 393216
+s 5 first grading index 167772160   binom*256^(s-2) 167772160
+s 6 first grading index 64424509440   binom*256^(s-2) 64424509440
+product grading s=1..4: [0, 3, 0, 0]
+p(V) canonical: {aa: -6, bb: -3}
+dims 44 84 128
+ch 9 deg8: -p2/6  deg16: (p2**2 - 2*p4)/10080
+ch 16 deg8: p2/6  deg16: (p2**2 + 68*p4)/40320
+ch 44 deg8: -17*p2/6  deg16: (277*p2**2 - 274*p4)/10080
+ch 84 deg8: 3*p2/2  deg16: (13*p2**2 - 306*p4)/1440
+ch 128 deg8: -4*p2/3  deg16: -(131*p2**2 - 52*p4)/5040
+ch(44+84-128):  [0, 0, p2**2/16 - p4/4]  expected (p2^2-4p4)/16
+44+84-128 lower root degrees 2,6: [0, 0, 0]
+dims moments 0: 0
+deg-8 part equals product of spinor weights: True  opposite sign: False
+256*E == (p1^2-4p2)^2 -64 p4 : True
+q = 18*a**2 - 21*a - 5040*j
+32 i = a**2 - a - 272*j
+X44 = a**2/2 + a/2 + 137*j
+Y84 (from the exterior cube) = -7*a**2/2 + 9*a/2 + 1071*j
+Z128 = 3*a**2/4 + a/4 + 52*j
+N = -9*a**2/4 + 21*a/4 + 1260*j
+tensor square index: a**2 + 18*j
+doubled roots index: a + 256*j
+ind128 - (8i+16j-a^2) = 0
+a=16t+0: N = 1260*j - 576*t**2 + 84*t   text: 1260*j - 576*t**2 + 84*t   a(a-1)/16 = 16*t**2 - t
+a=16t+1: N = 1260*j - 576*t**2 + 12*t + 3   text: 1260*j - 576*t**2 + 12*t + 3   a(a-1)/16 = 16*t**2 + t
+X+Z-3Y/17 = a*(127*a - 3)/68
+canonical a=1,j=0: indices 44,84,128(unsigned): [1, 1, -1]

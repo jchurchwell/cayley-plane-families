@@ -1,0 +1,44 @@
+\cayhead{II}{TOPOLOGY}
+\section{The complete image of the family index}\label{sec:6}
+Fix the smooth Cayley plane, oriented by $\int_Xu^2=1$, and the signed twist $D_0$. Orient $\SV$ so
+that its half-spin bundles are $\Delta^+=\rep{44}\oplus\rep{84}$ and $\Delta^-=\rep{128}$. With these
+choices the canonical bundle has $N=+3$. Allow every smooth rank-nine spin bundle $V$. For one copy of
+the twenty-dimensional multiplet of Section~\ref{sec:4}, the net number of left-handed $\rep{16}$s in
+four dimensions is
+\begin{equation}\label{eq:1}
+N=\int_X\Ahat(TX)\frac{e(\SV)}{\Ahat(\SV)}=\int_X e(\SV).
+\end{equation}
+The first identity follows from the difference of half-spin characters. The second uses the fact
+that the Euler form already has top degree. For the standard particle embedding the same count
+applies to each charged species when its unbroken generators act in the particle factor. The
+connected centralizer of that subgroup in $\Spin{10}$ is a torus. On the simply connected plane the
+holonomy is connected, and $H^2(X;\ZZ)=0$ trivializes the resulting line bundles. This argument does
+not cover diagonal embeddings using geometric isometries.
+
+\begin{theorem}\label{thm:1}
+An integer $N$ occurs in \eqref{eq:1} for some smooth rank-nine spin bundle $V$ if and only if
+\[
+N\bmod 24\in\{0,3\},\qquad N\bmod 5\in\{0,3,4\},\qquad N\bmod 7\in\{0,3,5,6\}.
+\]
+The least positive period is 840. In particular $0<\abs{N}<21$ implies $N=3$.
+\end{theorem}
+
+\subsection*{Proof of Theorem \ref{thm:1}: necessity from two auxiliary operators}
+Since $H^4(X)=H^{12}(X)=0$, only $p_2(V)$ and $p_4(V)$ can be nonzero. Set $p_2(V)=-6au$,
+$p_4(V)=qu^2$. Restricting to the generating eight-sphere gives $a\in\ZZ$ by its
+vector index. Let $j$ be the Dirac index twisted by $V_\CC$ and $i$ that twisted by $\SV_\CC$. For
+formal roots $x_1,\ldots,x_4$ of $V$ use $1+2\sum\cosh x_k$ and $16\prod\cosh(x_k/2)$. Their
+components of form degree eight are $-p_2/6$ and $p_2/6$. Those of form degree sixteen are $(p_2^2-2p_4)/10080$ and
+$(p_2^2+68p_4)/40320$. Multiplication by $\Ahat$ and the spinor Euler polynomial
+$e(\SV)=(p_2^2-4p_4)/16$ \cite{r11} give
+\begin{align}
+q&=18a^2-21a-5040j,\qquad 32i=a(a-1)-272j,\label{eq:2}\\
+N&=(36a^2-4q)/16=(21a-9a^2)/4+1260j.\label{eq:3}
+\end{align}
+One of $a,a-1$ is odd. Integrality of $i$ is equivalent to $a=16t+\epsilon$, $\epsilon=0,1$,
+$j\equiv t\bmod 2$. Substitution gives
+\[
+N=3\epsilon+(84-72\epsilon)t-576t^2+1260j.
+\]
+Modulo eight the $4t$ and $4j$ terms cancel. Modulo three every term vanishes. Thus $N\equiv3\epsilon\bmod
+24$. No assumption about the field equations or the spectrum of heavy states enters this gap.

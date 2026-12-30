@@ -1,0 +1,7 @@
+\begingroup
+\begingroup\pgfplotsset{every axis post/.append style={xmajorgrids=false,ymajorgrids=true},every axis plot post/.append code={\ifnum\figplot=0\relax\pgfkeysalso{dash pattern=on 5pt off 2pt}\fi\ifnum\figplot=1\relax\pgfkeysalso{solid}\fi\ifnum\figplot=2\relax\pgfkeysalso{mark=square*,mark size=2.1pt,mark options={solid,draw=white,line width=0.5pt}}\fi\ifnum\figplot=3\relax\pgfkeysalso{mark=*,mark size=2.3pt,mark options={solid,draw=white,line width=0.5pt}}\fi\ifnum\figplot=4\relax\pgfkeysalso{mark=*,mark size=2.4pt,mark options={solid,fill=white,line width=1pt}}\fi}}%
+\input{figures/fig06-a.tex}\endgroup%
+\hfill%
+\begingroup\pgfplotsset{every axis post/.append style={xmajorgrids=false,ymajorgrids=true},every axis plot post/.append code={\ifnum\figplot=0\relax\pgfkeysalso{solid}\fi}}%
+\input{figures/fig06-b.tex}\endgroup%
+\endgroup

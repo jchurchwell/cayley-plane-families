@@ -1,0 +1,2 @@
+PASS: matching, speeds 13/14 and 1, 29/30, 30/31, converse, reserve 36/5, thresholds 13824 and 82944/5 for both laws,
+      curvature bounds 20 and 108/5, dominant energy condition, equal eigenvalues; constant field lower by 225.418 and 216

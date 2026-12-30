@@ -1,0 +1,36 @@
+star^2 = -1: True
+dimension of one chirality (complex): 126
+volume form norm 0.9999999999999996 orientation sign 1
+gradient test  -77.663728408  -77.663727895
+
+4+1: ratio 13/20  t 20/33  energy 250/1221 = 0.204750  V(numeric) 0.204750  |grad| 1.6e-14
+  terms ['0.000000', '0.000000', '0.000000', '0.155188', '0.238751', '-0.189189']
+  unbroken 16  inertia (neg,zero,pos) (15, 29, 262)  Hessian on gauge directions 2.0e-13  gap next to zero: largest neg -0.606061 smallest pos 4.000000
+  Hessian spectrum (kinetic metric): [(-0.606061, 15), (-0.0, 29), (4.0, 1), (32.0, 63), (48.0, 42), (63.393939, 20), (64.0, 22), (66.121212, 2), (128.969697, 48), (144.969697, 48), (160.969697, 16)]
+  gauge Gram (generators X_ab = E_ab - E_ba, a<b): [(-0.0, 16), (1.0, 12), (1.515152, 8), (2.515152, 8), (5.0, 1)]
+
+3+1+1: ratio 1/2  t 2/3  energy 16/111 = 0.144144  V(numeric) 0.144144  |grad| 1.1e-14
+  terms ['0.000000', '0.000000', '0.000000', '0.111111', '0.222222', '-0.189189']
+  unbroken 10  inertia (neg,zero,pos) (8, 35, 263)  Hessian on gauge directions 2.0e-13  gap next to zero: largest neg -0.666667 smallest pos 0.533333
+  Hessian spectrum (kinetic metric): [(-0.666667, 8), (-0.0, 35), (0.533333, 1), (4.0, 1), (32.0, 45), (48.0, 24), (63.333333, 12), (64.0, 16), (65.333333, 4), (74.666667, 48), (90.666667, 48), (106.666667, 24), (202.666667, 18), (218.666667, 18), (234.666667, 4)]
+  gauge Gram (generators X_ab = E_ab - E_ba, a<b): [(-0.0, 10), (0.666667, 12), (1.0, 6), (1.666667, 12), (2.666667, 2), (3.666667, 2), (5.0, 1)]
+
+2+2+1: ratio 1/4  t 4/5  energy 2/185 = 0.010811  V(numeric) 0.010811  |grad| 1.2e-14
+  terms ['0.000000', '0.000000', '0.000000', '0.040000', '0.160000', '-0.189189']
+  unbroken 8  inertia (neg,zero,pos) (1, 37, 268)  Hessian on gauge directions 2.1e-13  gap next to zero: largest neg -0.160000 smallest pos 0.800000
+  Hessian spectrum (kinetic metric): [(-0.16, 1), (-0.0, 37), (0.8, 6), (4.0, 1), (32.0, 37), (48.0, 16), (57.6, 40), (63.6, 2), (64.0, 14), (64.8, 12), (73.6, 40), (89.6, 16), (134.4, 24), (150.4, 24), (166.4, 16), (262.4, 8), (278.4, 8), (441.6, 2), (457.6, 2)]
+  gauge Gram (generators X_ab = E_ab - E_ba, a<b): [(-0.0, 8), (0.4, 8), (1.0, 4), (1.4, 8), (1.6, 8), (2.6, 8), (5.0, 1)]
+
+3+2: ratio 7/30  t 30/37  energy 0 = 0.000000  V(numeric) 0.000000  |grad| 1.8e-14
+  terms ['0.000000', '0.000000', '0.000000', '0.035793', '0.153397', '-0.189189']
+  unbroken 12  inertia (neg,zero,pos) (0, 33, 273)  Hessian on gauge directions 2.1e-13  gap next to zero: largest neg 0.000000 smallest pos 0.270270
+  Hessian spectrum (kinetic metric): [(-0.0, 33), (0.27027, 8), (1.081081, 3), (4.0, 1), (32.0, 57), (48.0, 36), (64.0, 18), (64.27027, 12), (65.081081, 6), (118.486486, 48), (134.486486, 48), (150.486486, 24), (377.945946, 6), (393.945946, 6)]
+  gauge Gram (generators X_ab = E_ab - E_ba, a<b): [(-0.0, 12), (1.0, 8), (1.351351, 12), (2.351351, 12), (5.0, 1)]
+  stabilizer closes; Killing form eigenvalues [(-6.0, 8), (-4.0, 3), (0.0, 1)]
+  dimension of the centralizer of the 12 generators in so(10): 2
+
+reversed sign, coefficient -1/2 of the sum of x^4 (that is -1/4 tr_R H^4):
+   3+2 min over t of (t-1)^2 - c t^2/2 = -7/53 = -0.1320754716981132
+   2+2+1 min over t of (t-1)^2 - c t^2/2 = -1/7 = -0.14285714285714285
+   3+1+1 min over t of (t-1)^2 - c t^2/2 = -1/3 = -0.3333333333333333
+   4+1 min over t of (t-1)^2 - c t^2/2 = -13/27 = -0.48148148148148145

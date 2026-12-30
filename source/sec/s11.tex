@@ -1,0 +1,40 @@
+\cayhead{III}{CLASSICAL FIELDS}
+\section{What a quartic flux bound can select}\label{sec:11}
+Keep the symmetric metric fixed and use the vector curvature of the first factor only. Put
+$G=F\wedge F$ and $\Ecal=\int_X|G|^2$. To compare with the flux convention define $k=-a$, so
+$p_2(V)=6ku$. A smooth connection obeys
+\begin{equation}\label{eq:5}
+  \frac{\Ecal(A)}{\Ecal(A_0)}\ \ge\ \max\{-k,15k/11\}.
+\end{equation}
+Here $A_0$ denotes the canonical connection, with $k=-1$.
+
+\subsection*{The origin of the two slopes}
+Normalize the parallel form $\Omega_8=\tr(F_0^{\wedge4})/23040$ and set
+$J\alpha=*(\Omega_8\wedge\alpha)$. On four-forms the eigenvalues are $-22,-2,2,10,30$, with
+multiplicities $126,924,495,231,44$. Every entry of $G_0$ lies in the last eigenspace.
+These values refer to the reference scale $\Ric=36g_0$ of Section~\ref{sec:9}. For $g=g_0/x$ every
+eigenvalue of $J$ is multiplied by $x^4$, and the ratio in \eqref{eq:5} does not change. The symmetric
+matrix $G$ gives
+\[
+  \int_X\inner{G}{JG}=\int_X\tr(F^{\wedge4})\wedge\Omega_8=-30k\,\Ecal(A_0).
+\]
+The last equality follows by Chern--Weil theory, $H^4(X)=0$ and calibration at $k=-1$. Bounding the
+quadratic form from both sides gives \eqref{eq:5}. Related duality equations are known for the canonical
+connections on the real, complex and quaternionic projective spaces~\cite{BaisBatenburg1986}.
+
+\cayfig{5}{The inequality applies to every admissible bundle. The line interpolates to real $k$. The
+nearest positive admissible charge is 15. \textbf{Filled}: the floor is attained by a smooth connection on
+one bundle of that charge, at $k=0$ by a flat connection on the trivial bundle and at $k=-1$ only by the
+canonical connection. \textbf{Crossed}: at $k=-16,-17$ no smooth connection attains the floor, since
+equality at any $k<0$ forces the canonical connection (Appendix~\ref{app:C}). Whether the infimum equals
+the floor there is open. \textbf{Hollow}: at $k=15,16$ both attainment and sharpness are open.}
+
+\runin{Equality and its limits.} For smooth negative-flux fields the equality analysis in
+Appendix~\ref{app:C} singles out the canonical connection up to isomorphism. Positive-flux attainment remains
+open. Changes of top-cell gluing can approach the canonical energy by shrinking a localized defect.
+At fixed metric its quartic cost scales as length to the eighth power, its quadratic cost as length
+to the twelfth. Uniqueness of an attained minimum does not imply an energy gap between bundles of the
+same charge. Every bundle with $k=-1$, for which $N=3+2520m$ with an integer $m$, has infimum
+$\Ecal(A_0)$, and only the canonical one attains it. The charge $k=-1$ itself is isolated. The infimum is
+$0$ at $k=0$, and \eqref{eq:5} gives $\Ecal\ge16\,\Ecal(A_0)$ at every admissible $k\notin\{0,-1\}$. The
+inequality says nothing about the energy in the second gauge factor or a field with $k=0$.

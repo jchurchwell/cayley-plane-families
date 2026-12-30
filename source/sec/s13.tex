@@ -1,0 +1,64 @@
+\cayhead{IV}{VACUUM ENERGY}
+\section{Matter copies through two loops, and a spectral test}\label{sec:13}
+There are two distinct operations. In the previous comparison one keeps the field content fixed
+and changes the gauge background. Here we keep the canonical gauge field and replicate the entire
+matter multiplet $n$ times. The latter compares theories with different field content. It produces
+$N=3n$ on that background. Setting $n=0$ leaves the stabilizing gauge field in place.
+
+\subsection{Two loops and the readjustment of the radius}
+Let $K=(M_4L_0)^2$, where $M_4$ is the reduced four-dimensional Planck mass at the reference radius.
+Take $r=0$ in Section~\ref{sec:9}, so that $P(x)=144x^8(1-x)^2$, and write the reference
+four-dimensional potential as
+\[
+  L_0^4V=KP+\hbar(b_1+nf)+\hbar^2(b_2+nh)+O(\hbar^3).
+\]
+Here $b_1$ and $b_2$ collect the terms common to all $n$, while $f$ and $h$ are the contributions of one
+matter copy. This form assumes bilinear fermion interactions, minimal gauge and metric couplings, no
+elementary four-fermion term and no separately assigned nonlinear dependence of the couplings on
+$n$. An irreducible two-loop vacuum graph contains at most one independent fermion trace. Two
+traces joined by a single boson line describe the relaxation of a background and must be counted
+only once.
+
+Since $P''(1)=288$, shifting to the nearby minimum adds
+\[
+  -\frac{\hbar^2}{576K}\bigl[b_1'(1)+nf'(1)\bigr]^2.
+\]
+For the homogeneous symmetric branch the breathing mode is the relevant invariant scalar. In the
+convention of Appendix~\ref{app:D} one copy contributes $[A_F+B_F\log(\mu L)^2]/L^4$ before the change
+to Einstein frame, with $A_F=-4.01524000916$ (Table~\ref{tab:6}, first entry) and
+$B_F=-0.41838048919$. The change to Einstein frame multiplies this by $x^{16}$, and
+$L^{-4}=x^2L_0^{-4}$. With $\mu L_0=1$ held fixed and no additional finite local term per copy,
+\[
+  f(x)=x^{18}[A_F-B_F\log x],\qquad f'(1)=18A_F-B_F=-71.855939676.
+\]
+For $E_n=L_0^4V_{\min,n}$ the result is
+\[
+  E_{n+1}-2E_n+E_{n-1}=-\frac{\hbar^2f'(1)^2}{288K}+O(\hbar^3)
+  \simeq-\frac{17.9280419\,\hbar^2}{K}.
+\]
+For general $r$ one has $P(x)=72x^8(1-x)^2(2+r+2rx+rx^2)$ and $P''(1)=288(1+2r)$. Both displayed
+$\hbar^2/K$ terms are then divided by $1+2r$. The fermion function $f$ does not depend on $r$, and the
+sign is unchanged.
+
+A strict minimum at one copy needs a positive second difference. Even a different real value of
+the derivative cannot supply it by this mechanism. The sign follows without computing the unknown
+common two-loop vacuum energy. The comparison presupposes a controlled expansion and existence of
+the neighboring minima.
+
+\subsection{What a spectral prescription adds}
+A separate test orders the two fixed backgrounds, at a common radius $L$, by the bare spectral trace
+\cite{r33} $\Tr\chi(\Dcal^\dagger\Dcal/M^2)$ of the fermion operator, with cutoff scale $M$ and profile
+$\chi$. In this paragraph $d_y$ is the multiplicity of the internal level $y/L^2$ at $A_3$ minus that at
+$A_{\mathrm p}$. With four flat momenta, a sharp cutoff at squared energy $T/L^2$ gives the trace
+difference $R_2(T)/(16\pi^2L^4)$ per external volume, where $R_2(T)=\sum_yd_y(T-y)_+^2$. The
+program \script{check_spectral_order.py} finds $R_2(T)>0$ for $T>0$. A nonnegative, nonincreasing profile that
+is positive on some interval and decays fast enough for both traces to converge is a positive
+superposition of sharp cutoffs, so it gives the lower trace to $A_{\mathrm p}$. For a general profile the
+difference is
+\[
+  \frac{1}{16\pi^2L^4}\int_0^\infty R_2'(u)\,\chi\!\left(\frac{u}{(ML)^2}\right)du.
+\]
+The sum $R_2$ is positive but not monotone. It first falls for $1242.39<u<1245.05$, by about one part in
+a thousand. A positive profile concentrated in this window reverses the ordering, for example a
+Gaussian in $u$ centered at $1244$ with standard deviation $1$. This comparison concerns a specified
+functional on fixed fields. It establishes no equilibrium of that new action.

@@ -1,0 +1,15 @@
+dimensions {'1': 1, '9': 9, '16': 16, '36': 36, '44': 44, '84': 84, '126': 126, '128': 128, '9x36': 324, '9x44': 396, '16x36': 576, '16x44': 704, '16x84': 1344, '9x84': 756, '9x128': 1152}
+16bar gives minus 16: True
+rank of the 22-form conditions 7 ; rank of the moments 0,2,4,6 7 ; both together 7
+moments (0,) rank 1 ; added to the 22-form: 7
+moments (0, 2) rank 2 ; added to the 22-form: 7
+moments (0, 2, 4) rank 4 ; added to the 22-form: 7
+moments (0, 2, 4, 6) rank 7 ; added to the 22-form: 7
+moments (0, 2, 4, 6, 8) rank 11 ; added to the 22-form: 11
+odd moments vanish for every representation: True
+44+84-128 satisfies the 22-form: True ; its degree-8 moment vanishes: False
+indices of the unsigned twists on the canonical bundle: {'1': 0, '9': 0, '16': 0, '36': 0, '44': 1, '84': 1, '126': 0, '128': -1, '9x36': 1, '9x44': 26, '16x36': -1, '16x44': -1, '16x84': 25, '9x84': 0, '9x128': -1}
+conditions up to degree 0 : solutions 14 gcd of the canonical index 1
+conditions up to degree 2 : solutions 13 gcd of the canonical index 1
+conditions up to degree 4 : solutions 11 gcd of the canonical index 1
+conditions up to degree 6 : solutions 8 gcd of the canonical index 3

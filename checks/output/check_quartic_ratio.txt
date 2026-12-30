@@ -1,0 +1,13 @@
+ok   27 orthonormal matrices
+ok   Tr H^2 on six dense random matrices, worst error 4.4e-16
+ok   no other ratio stays fixed: a TA - b TS, discriminant -479
+ok   stiffness: radial 20736, ten at 10368, sixteen at 0, all minus 2073.6
+ok   thresholds 7464.96 and 3429216/575
+t 10000 ['-1265.88502', '-765.605107', '-4.38954478e-47', '111.441949']
+ok   fourth and sixth degree of the determinant
+t 27000 ['-342.197356', '-184.369777', '-8.8863324e-53', '10.9224482']
+ok   fourth and sixth degree of the determinant
+coefficient of t^-10 -6.519998048557894e+37
+ok   -6.51999805e37
+ok   reducible cubic in 18 fields: 36 m z^2 + 72 x^2, not radial
+PASS

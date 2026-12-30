@@ -1,0 +1,36 @@
+\begingroup
+\fontsize{9}{10.799999999999999}\selectfont
+\begin{tikzpicture}
+\definecolor{fig112B3C}{RGB}{17,43,60}
+\definecolor{figFFFFFF}{RGB}{255,255,255}
+\definecolor{figDCE6EA}{RGB}{220,230,234}
+\definecolor{fig7B8189}{RGB}{123,129,137}
+\definecolor{fig4D535B}{RGB}{77,83,91}
+\definecolor{fig006C70}{RGB}{0,108,112}
+\definecolor{figAD4527}{RGB}{173,69,39}
+\definecolor{fig7E96A3}{RGB}{126,150,163}
+\begin{axis}[width=469.47047244094489pt,height=178.39877952755907pt,scale only axis=false,axis lines=left,unbounded coords=jump,filter discard warning=false,
+axis background/.style={fill=figFFFFFF,fill opacity=1},axis line style={draw=fig7B8189,line width=0.7528125pt},tick style={draw=fig7B8189},tick label style={text=fig4D535B,font={\fontsize{8.25}{10.5}\selectfont\ifdefined\addfontfeatures\addfontfeatures{Numbers=Monospaced}\fi}},label style={text=fig4D535B},grid=major,grid style={draw=figDCE6EA,line width=0.7528125pt},
+xmin=0,xmax=2,
+xtick={0,0.25,0.5,0.75,1,1.25,1.5,1.75,2},xticklabels={{0},{0.25},{0.5},{0.75},{1},{1.25},{1.5},{1.75},{2}},
+ymin=-5,ymax=10,
+ytick={-5,0,5,10},yticklabels={{\ensuremath{-}5},{0},{5},{10}},
+xlabel={Link strength $\kappa$ (dimensionless)},ylabel={Lowest $m^2$ (units of $L_0^{-2}$)},
+]
+\addplot+[color=fig112B3C,line width=1.2045000179484486pt,draw opacity=1,line cap=butt,line join=miter,miter limit=4,mark=none] table[x=x,y=y] {fig08-a-pane1-series10.dat};
+\addplot+[color=fig006C70,line width=1.2045000179484486pt,draw opacity=1,line cap=butt,line join=miter,miter limit=4,mark=none] table[x=x,y=y] {fig08-a-pane1-series11.dat};
+\addplot+[color=fig112B3C,line width=1.2045000179484486pt,draw opacity=1,line cap=butt,line join=miter,miter limit=4,only marks,mark size=1.88203125pt,mark=*] table[x=x,y=y] {
+x y
+0.92494200000000004 0
+0.10000000000000001 -3.273282
+};
+\draw[draw=none,line width=0pt,draw opacity=0,fill=figAD4527,fill opacity=0.10196078431372549] (axis cs:0,-5) rectangle (axis cs:2,0);
+\draw[draw=fig7E96A3,line width=0.60225000897422432pt,draw opacity=1] (axis cs:0,0) -- (axis cs:2,0);
+\node[anchor=base west,text=fig112B3C,text opacity=1] at (axis cs:0.95499999999999996,-1.1000000000000001) {changes sign at $\kappa=1984/2145$};
+\node[anchor=base west,text=fig112B3C,text opacity=1] at (axis cs:0.13500000000000001,-4.0999999999999996) {$m^2=-3.273$ at $\kappa=0.1$};
+\node[anchor=base west,text=fig112B3C,text opacity=1] at (axis cs:1.55,1.1000000000000001) {$\eta=10$};
+\node[anchor=base west,text=fig112B3C,text opacity=1] at (axis cs:1.55,6.7000000000000002) {$\eta=18$};
+\node[anchor=base east,text=fig112B3C,text opacity=1] at (axis cs:1.98,-4.0999999999999996) {below zero: 26 growing modes};
+\end{axis}
+\end{tikzpicture}
+\endgroup

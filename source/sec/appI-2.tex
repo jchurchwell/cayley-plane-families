@@ -1,0 +1,194 @@
+traceless shapes have holonomy types 9 and 126 with curvature eigenvalues $s=20,-4$. At fixed $E$ the
+transverse gauge block is $E-56$. Outside the scalar-function sector the low gauge copy at $72$ is
+longitudinal, the physical gauge-only levels start at $96$, and the first physical TT shape is at $156$. The TT shape
+at $104$ belongs to the second scalar harmonic and is treated below. The TT diagonal
+coefficient is $(E+2s)/4$. Integrate the TT and gauge cross term by parts and drop the projection on the
+holonomy subspace. The squared cost of minimizing the gauge variable is bounded by $8(E-36+s)/(E-56)$ per unit
+shape, by the curvature commutator. Thus the residual coefficient is bounded below by
+\[
+h_0=\frac{(E-72)(E-24)}{4(E-56)}>0.
+\]
+The full derivation and the subtraction of coordinate modes are in Appendix~\ref{app:B}.
+
+At the quartic endpoint one must keep the restriction that a gauge variation $u$ gives the curvature variation $Y=Du$.
+Measure $u$ and $Y$ by independent gauge entries $i<j$, while matrix-valued four-forms keep all entries. Norms include
+the integral over $X$. Put
+\[
+ZY=F\wedge Y+Y\wedge F,\qquad \Phi_h=D_hF,\qquad Q=\abs{F\wedge F}^2=1419264,
+\]
+where $D_h$ acts on each form index, and let $J$ be the endomorphism of four-forms in Appendix~\ref{app:C}. The shape
+and gauge form is
+\[
+\frac{E-72}4\norm{h}^2+\frac{72}Q\Bigl\{\norm{Z\Phi_h}^2-4\inner{Z\Phi_h}{ZY}
++2\inner{ZY}{(1-J/30)ZY}\Bigr\}.
+\]
+At $h=0$ it is nonnegative because $J\le30$. For a unit tensor $h$ the finite inputs are
+\[
+\begin{array}{l|ccc}
+&g/4&9&126\\ \hline
+\norm{\Phi_h}^2&288&224&128\\
+\norm{Z\Phi_h}^2/Q&1&1/2&5/28\\
+\norm{Z\Phi_h}^2/\norm{\Phi_h}^2&4928&3168&1980\\
+\text{values of }J\text{ on }Z\Phi_h&30&10&-22,\ -2
+\end{array}
+\]
+On the 126 the two values of $J$ carry the fractions $3/5$ and $2/5$ of $\norm{Z\Phi_h}^2$, and
+$(Z^*Z)^2-2848Z^*Z+1689600$ vanishes on $\Phi_h$. For every $Y$ one has $\norm{ZY}^2\ge704\norm{Y}^2$. A transverse $u$ has parts of
+types 16, 128 and 432, with
+\[
+\begin{aligned}
+\tfrac1{30}\inner{ZY}{JZY}&=44352\norm{u_{16}}^2+15840\norm{u_{128}}^2-6336\norm{u_{432}}^2,\\
+\norm{Y}^2&=(E-28)\norm{u_{16}}^2+(E-46)\norm{u_{128}}^2+(E-60)\norm{u_{432}}^2.
+\end{aligned}
+\]
+Hence $\inner{ZY}{(1-J/30)ZY}=\norm{ZY}^2-704\norm{Y}^2+W$ with
+\[
+W=(704E-64064)\norm{u_{16}}^2+(704E-48224)\norm{u_{128}}^2+(704E-35904)\norm{u_{432}}^2.
+\]
+
+Let $\theta$ be the squared 9-fraction of a unit TT shape, and let $Y_9,Y_{84}$ be the parts of $Y$ of types 9 and 84,
+each of which occurs once. If $W\ge\varpi\norm{Y_9}^2$, completing the square leaves for this
+shape at least
+\[
+\frac{E-72}4+36\theta\Bigl(1-\frac{6336}{2464+\varpi}\Bigr)-\frac{195}7(1-\theta).
+\]
+Shapes without a 9 component, first at $E=160,184,216$, need no such reserve. Completing the square over all curvature
+variations costs only $1035/182$, so their margin is at least $(E-72)/4-1035/182>0$. In general
+\[
+\norm{Y_9}\le\sqrt{7(E+96)/72}\,\norm{u_{16}}+\sqrt{(E-48)/36}\,\norm{u_{128}}.
+\]
+Below $224$ the only nonscalar level with a 9 component is $E=156$, where $\theta=5/8$. With $\alpha=\norm{u_{16}}$ and
+$\beta^2=\norm{u_{128}}^2+\norm{u_{432}}^2$ one has there $\norm{Y_9}\le4.95\alpha+1.733\beta$ and
+$\norm{Y_{84}}\ge8.26\alpha-10.49\beta$. On the 84 part $Z^*Z=2288$, which exceeds the general bound $704$ by $1584$, so
+$1584\norm{Y_{84}}^2$ may be added to $W$. The inequality
+\[
+45760\alpha^2+61600\beta^2+1584\max(0,8.26\alpha-10.49\beta)^2\ge1950(4.95\alpha+1.733\beta)^2
+\]
+shows that $\varpi=1950$ is allowed, and the margin is $93477/123592$. Without the 84 term only $\varpi\simeq1712$ would be
+allowed, which is not enough. For $E\ge224$ the 16 and 128 coefficients of $W$ allow $\varpi=1500$, and the margin is
+positive at both $\theta=0$ and $\theta=1$.
+
+The program \script{check_zero_and_rigidity.py} checks the integer curvature identities, the branching and these
+rational inequalities. The geometric reductions remain analytic inputs. The $r=0$ pair of flat examples is independent
+of the quartic estimates.
+
+\subsection*{Scalar harmonics from $E=104$ onward}
+For a scalar harmonic $E=4n(n+11)$, $n\ge2$, put
+\[
+H_9=E(E+96)/16,\qquad H_{126}=7E(E-48)/8,\qquad H_0=H_9+H_{126}=15E^2/16-36E.
+\]
+These are the squared norms of the two traceless Hessian projections and their sum. They follow from the
+integrated gradient Casimir and Bochner identities in Appendix~\ref{app:B}. Divide the potential by $E$. The
+pure map lower bound is
+\[
+90(b+12p/5)^2+c_Pp^2,\qquad c_P=36(E-24)-216^2/90>1728.
+\]
+We may discard all strain and link penalties here. They have the favorable sign.
+
+At $r=0$ minimizing over the remaining gauge and TT fields and then $b$ yields $L_F/E\ge c_0t^2$, where
+\[
+c_0=36(E-8)-\frac{288^2E}{90E+1152}-\frac{144H_0}{Eh_0}>1728.
+\]
+The last subtraction bounds the TT cross term by $24|t|\sqrt{H_0}\norm{h^{TT}}$ before completion of the shape
+square. This follows by subtracting 8 midway between the two curvature eigenvalues, since TT fields pair to
+zero with the full Hessian. Multiplication by positive denominators and the shift $E=104+y$ prove the strict
+inequality. The full shifted numerators are in the output of
+\script{check_first_harmonic.py}. Since
+\[
+\gamma t^2+dp^2-\gamma d(t-p)^2=(\gamma t+dp)^2,
+\]
+the negative gravitational contribution is covered for every $0<\gamma<1$. When $t=p=0$ the original remaining
+squares give positivity on physical modes.
+
+At the quartic endpoint it would be too costly to minimize $b$ twice independently. For a scalar
+harmonic $u_\perp$ has type 128, and a unit TT shape is orthogonal to the traceless Hessian, so $\theta=H_{126}/H_0$. With
+$w=\iota_{\nabla f}F$ as in I.4.1 one has $\inner{Dw}{Du_\perp}=0$, and
+$\inner{Z\Phi_h}{ZDu_\perp}=3168\inner{\Phi_h}{Du_\perp}$ for both shape types. The inputs above then give
+\begin{align*}
+P_v&=144[704(E-46)-15840]/Q,\\
+U&=(E-72)/4+72(H_{126}/2+5H_9/28)/H_0,\\
+D_t^2&=[144(1/2-5/28)]^2H_9H_{126}/H_0,\\
+D_v^2&=(144\cdot3168/Q)^2\,224(4/9)(E-48)H_0/(16H_{126}).
+\end{align*}
+The mixed $t,u_\perp$ pure gauge term vanishes. Here $u_\perp$ is measured by its independent gauge entries
+$i<j$. $P_v$ is a lower bound for the orthogonal gauge coefficient, $U$ is the TT diagonal, and $D_t^2$, $D_v^2$ bound
+the squared off-diagonal couplings to that shape. First remove $u_\perp$,
+then shape. With $h_1=U-D_v^2/P_v>0$ the result is
+\[
+\frac{L_F}{E}\ \ge\ A_1(b+m_1t)^2+c_1t^2,\qquad A_1=90+3456/E,\quad m_1=432/A_1,
+\]
+\[
+c_1=1728+\frac{144}{E}(H_9/3+11H_{126}/42)-432^2/A_1-\frac{D_t^2}{Eh_1}.
+\]
+At $E=104$ this gives only about $1668.12$, below the $1728$ needed to absorb the negative term. The missing positive term comes from the \textbf{common} conformal
+variable. Exact minimization of the two $b$ squares leaves
+\[
+\gamma d\,\frac{90A_1}{\gamma A_1+90d}(m_1t-12p/5)^2\ \ge\ 90\gamma d(m_1t-12p/5)^2.
+\]
+Consequently a lower bound for the full result after minimizing $b$ is
+\[
+\gamma^2c_1t^2+d^2c_Pp^2+\gamma d\left[c_1t^2+c_Pp^2+90(m_1t-12p/5)^2-1728(t-p)^2\right].
+\]
+The last bracket is positive definite. The program \script{check_first_harmonic.py} clears denominators and verifies that
+$P_v,h_1,c_1$, the leading minor and determinant of the bracket all have strictly positive shifted numerator
+and denominator coefficients. This is a polynomial certificate for every real $E\ge104$. The first harmonic is
+handled separately in \eqref{eq:I.3}. Affine interpolation of the original forms on the same constraint space
+covers $0\le r<1$. The endpoint comparison is done before minimizing, so it does not assume that a Schur
+complement depends linearly on $r$.
+
+\subsection*{Remaining spin sectors on the canonical branch}
+The external transverse traceless graviton tower has squared masses $E$, including its single constant zero
+mode. For transverse external vectors use a co-closed internal vector $\xi$ and the two gauge parameters
+$\zeta_i$ labeling the external gauge components. The mass form is a sum with positive weights of the norms of
+$\Lie_\xi g$, $D\zeta_i+\iota_\xi F_i$, the induced Higgs variations and $\mathrm dP(\xi)$. This follows by using the horizontal
+external derivative in the block metric. In the Einstein term the co-closed vector has no conformal
+subtraction. The gauge electric metric includes the positive norm of the linearized mixed component of
+$F\wedge F$. The ordinary coefficient is strictly positive for $r<1$. Overall signs and positive kinetic
+normalizations do not affect the kernel. It is the simultaneous stabilizer computed in I.2. External gradients
+of these vectors are the gauge variables already accounted for in the scalar constraints. No extra massless
+gauge factor comes from the reference space.
+
+\subsection*{I.6 Spectator fields and the extra frame}
+\subsection*{Scalar signs and possible flat directions}
+For the 54 and a single occupied 126, \script{breaking_potential.py} constructs the full $306\times306$ real
+potential Hessian. At the minimum it has 273 positive and 33 gauge directions. The analytic nonnegativity proof
+comes from the potential bound in Appendix~\ref{app:H}. For an orthogonal 126 component there are 250 positive
+and two zero real directions, given by multiples of the common complex volume form. The extra positive cross
+term in I.1 lifts all such rotations into the inactive ordinary or linked sector. For the linked vacuum on the
+canonical bundle, zero cost from the internal derivative requires a parallel endomorphism of the irreducible
+real spin 16, after subtracting infinitesimal gauge changes and changes of the connection already controlled
+above. The commutant is real scalars. The remaining overall phase belongs to the broken particle group. On the
+zero branch the ordinary minimum has just the usual gauge kernel. Gauge transformations absorb the gauge zeros.
+No negative Higgs mass has been assumed away.
+
+\subsection*{Why the frame works in both sectors}
+At $A=C=I$ the frame potential is a sum of vanishing squares plus the constant through quadratic order. Its
+Hessian kernel consists of skew infinitesimal matrices satisfying the linearized Clifford intertwining
+relation. Every skew nine-matrix has a spin lift. Two such lifts would differ by a skew element commuting with
+all nine Clifford matrices. The 256 products through degree four span the real $16\times16$ matrices, so this
+difference is zero. That leaves precisely 36 gauge directions, with $81+256-36=301$ positive normal directions.
+The nonzero spin frame also breaks the first spin group's central kernel. No unbroken right action is gauged.
+
+At $A=C=0$ the local frame potential has a negative quadratic term. It is especially important to include the
+cost of varying a section over the nontrivial bundle. The two mass shifts before the covariant Laplacian are
+$32-4\lambda_Z$ and $-4\lambda_Z$, respectively. The factor 32 comes from
+$\tr(\Gamma_i\Gamma_j)=16\delta_{ij}$ and taking the Hessian. The smallest rough eigenvalues are 16 on $V$ and
+12 on $\SV$, since the first $F_4$ representation containing either is the 26 at $E=48$ and the isotropy
+Casimirs are 32 and 36. The spin result also follows from the gradient calculation for $TX$. Therefore
+\[
+m_A^2\ge48-4\lambda_Z,\qquad m_C^2\ge12-4\lambda_Z.
+\]
+The smaller margin is $33/5$ at the ordinary-gauge point and $93/25$ at the mixed-gauge point. There is no
+kinetic mixing with gauge or metric at a zero frame background. On the flat branch $DZ=0$, and the kinetic
+variation is a square including the gauge boson mass. No field with an indefinite Lorentz vector index has been
+used.
+
+\subsection*{Fermions}
+The background fermions vanish. With the specified minimal kinetic terms, their linear equations use a
+self-adjoint internal Dirac operator whose square is nonnegative. There is no boson--fermion mixing at this
+order. On the trivial gauge branch the untwisted Dirac square is $\nabla^*\nabla+144x$, strictly positive. The
+strict gap excludes light families on this branch. On the canonical branch the spinor tensor product is the
+differential-form complex, whose harmonic modes have degrees 0, 8 and 16. With the fixed charge correlation all
+three yield the same family chirality. The additional bosonic fields do not change this operator because no
+Yukawa terms have been added. This calculation concerns the classical spectrum, before condensates generated by
+quantum strong interactions.

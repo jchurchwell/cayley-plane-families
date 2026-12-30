@@ -1,0 +1,4 @@
+eigenvalues of the four-form on the 256 spinor components: -20 (14 times), -10 (64 times), -4 (50 times), 4 (50 times), 10 (64 times), 20 (14 times)
+mass ratios in one sector for this matrix: first to second 2.5, second to third 2, first to third 5
+smallest mass ratio in the data: up quarks 313.1, down quarks 18.9, charged leptons 17.0
+neutrino Dirac matrix: largest singular value at least 216.88 GeV, the other two at most 5.43 GeV

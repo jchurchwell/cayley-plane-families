@@ -1,0 +1,23 @@
+(2, 0, 0, 0) dim 26 E 48 poly ok True m(1,9,16,128)= [1, 1, 1, 0]
+(2, 2, 0, 0) dim 52 E 72 poly ok True m(1,9,16,128)= [0, 0, 1, 0]
+(3, 1, 1, 1) dim 273 E 96 poly ok True m(1,9,16,128)= [0, 1, 1, 1]
+(4, 0, 0, 0) dim 324 E 104 poly ok True m(1,9,16,128)= [1, 1, 1, 1]
+(4, 2, 0, 0) dim 1053 E 128 poly ok True m(1,9,16,128)= [0, 0, 1, 1]
+(4, 2, 2, 0) dim 1274 E 144 poly ok True m(1,9,16,128)= [0, 0, 0, 1]
+(5, 1, 1, 1) dim 4096 E 156 poly ok True m(1,9,16,128)= [0, 1, 1, 2]
+(5, 3, 1, 1) dim 8424 E 184 poly ok True m(1,9,16,128)= [0, 0, 0, 1]
+(6, 2, 2, 2) dim 19448 E 216 poly ok True m(1,9,16,128)= [0, 0, 0, 1]
+1 rank 1 towers 1 sum of leading ratios 1 largest start 0
+    [(0, (0, 0, 0), [1, 1, 1, 1])]
+9 rank 9 towers 2 sum of leading ratios 9 largest start 3
+    [(0, (0, 0, 0), [0, 1, 1, 1]), (3, (1, 1, 1), [1, 1, 1, 1])]
+16 rank 16 towers 3 sum of leading ratios 16 largest start 3
+    [(0, (0, 0, 0), [0, 1, 1, 1]), (3, (1, 1, 1), [1, 1, 1, 1]), (2, (2, 0, 0), [1, 1, 1, 1])]
+128 rank 128 towers 6 sum of leading ratios 128 largest start 6
+    [(0, (0, 0, 0), [0, 0, 1, 1]), (3, (1, 1, 1), [1, 2, 2, 2]), (2, (2, 0, 0), [0, 1, 1, 1]), (4, (2, 2, 0), [1, 1, 1, 1]), (6, (2, 2, 2), [1, 1, 1, 1]), (5, (3, 1, 1), [1, 1, 1, 1])]
+SS rank 65536 towers 20 sum of leading ratios 65536 largest start 12
+S16 rank 4096 towers 12 sum of leading ratios 4096 largest start 9
+SS lowest levels [(0, 48), (48, 3328), (72, 6656), (96, 87360), (104, 103680), (128, 539136)]
+S16 lowest levels [(84, 13312), (108, 26624), (132, 419328), (140, 497664), (164, 2156544), (180, 1956864)]
+m_S16 of the trivial representation: 0  total ranks 1048576 1048576
+shifts 156-|mu+H|^2: 44,84,128,16 -> [0, 0, 0, 36]

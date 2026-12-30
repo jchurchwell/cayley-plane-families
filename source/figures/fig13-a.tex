@@ -1,0 +1,29 @@
+\begingroup
+\fontsize{9}{10.799999999999999}\selectfont
+\begin{tikzpicture}
+\definecolor{fig112B3C}{RGB}{17,43,60}
+\definecolor{figFFFFFF}{RGB}{255,255,255}
+\definecolor{figDCE6EA}{RGB}{220,230,234}
+\definecolor{fig7B8189}{RGB}{123,129,137}
+\definecolor{fig4D535B}{RGB}{77,83,91}
+\definecolor{figAD4527}{RGB}{173,69,39}
+\definecolor{fig006C70}{RGB}{0,108,112}
+\begin{axis}[width=458.08937007874016pt,height=146.58859842519686pt,scale only axis=false,axis lines=left,unbounded coords=jump,filter discard warning=false,
+axis background/.style={fill=figFFFFFF,fill opacity=1},axis line style={draw=fig7B8189,line width=0.7528125pt},tick style={draw=fig7B8189},tick label style={text=fig4D535B,font={\fontsize{8.25}{10.5}\selectfont\ifdefined\addfontfeatures\addfontfeatures{Numbers=Monospaced}\fi}},label style={text=fig4D535B},grid=major,grid style={draw=figDCE6EA,line width=0.7528125pt},
+xmin=0,xmax=1,
+xtick={0,0.20000000000000001,0.40000000000000002,0.59999999999999998,0.80000000000000004,1},xticklabels={{0},{0.2},{0.4},{0.6},{0.8},{1}},
+ymin=-1,ymax=1,
+ytick={-1,-0.5,0,0.5,1},yticklabels={{\ensuremath{-}1},{\ensuremath{-}0.5},{0},{0.5},{1}},
+xlabel={Position along the path (arbitrary units)},ylabel={\shortstack{Eigenvalue of $Q$\\(dimensionless)}},
+]
+\addplot+[color=fig112B3C,line width=1.2045000179484486pt,draw opacity=1,line cap=butt,line join=miter,miter limit=4,mark=none] table[x=x,y=y] {fig13-a-pane1-series10.dat};
+\addplot+[color=figAD4527,line width=1.2045000179484486pt,draw opacity=1,line cap=butt,line join=miter,miter limit=4,mark=none] table[x=x,y=y] {fig13-a-pane1-series11.dat};
+\addplot+[color=fig006C70,line width=1.2045000179484486pt,draw opacity=1,line cap=butt,line join=miter,miter limit=4,mark=none] table[x=x,y=y] {fig13-a-pane1-series12.dat};
+\draw[draw=none,line width=0pt,draw opacity=0,fill=figAD4527,fill opacity=0.10196078431372549] (axis cs:0.25,-1) rectangle (axis cs:0.75,1);
+\node[anchor=base,text=fig112B3C,text opacity=1] at (axis cs:0.5,0.78000000000000003) {simple top eigenvalue};
+\node[anchor=base,text=fig112B3C,text opacity=1] at (axis cs:0.125,-0.92000000000000004) {Spin(9)};
+\node[anchor=base,text=fig112B3C,text opacity=1] at (axis cs:0.5,-0.92000000000000004) {Spin(8), inside the support};
+\node[anchor=base,text=fig112B3C,text opacity=1] at (axis cs:0.875,-0.92000000000000004) {Spin(9)};
+\end{axis}
+\end{tikzpicture}
+\endgroup

@@ -1,0 +1,4 @@
+\begingroup
+\begingroup\pgfplotsset{every axis post/.append style={xmajorgrids=false,ymajorgrids=true},every axis plot post/.append code={\ifnum\figplot=0\relax\pgfkeysalso{solid}\fi\ifnum\figplot=1\relax\pgfkeysalso{dash pattern=on 5pt off 2pt}\fi\ifnum\figplot=2\relax\pgfkeysalso{mark=*,mark size=2.6pt,mark options={solid,draw=white,line width=0.5pt}}\fi}}%
+\input{figures/fig08-a.tex}\endgroup%
+\endgroup

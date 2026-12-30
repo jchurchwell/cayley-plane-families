@@ -1,0 +1,17 @@
+--- frame potential at A=I9, C=I16: linear parts of the squares, Hessian = 2 sum |linear|^2
+ lambda_Z 1.35 negative, zero, positive = (0, 36, 301)  smallest positive 10.799999999999974
+ lambda_Z 2.07 negative, zero, positive = (0, 36, 301)  smallest positive 16.560000000000002
+ zero modes are skew:  True  rank of their vector part 36
+ products through degree four: 256  rank 256
+ f(0),f(1)= 0.0 1.0   f'(1)= 0   f''(1)= 0  s at A=I,C=I: 1.0
+--- frame at zero: quadratic part 16|A|^2 - 2 lam(|A|^2+|C|^2), L=-(1/2)|dA|^2-V  -> m^2 shifts 32-4lam, -4lam
+ sum_i |sum_j A_ij Gamma_j|^2/|A|^2 = 16.0
+  lambda_Z 1.35  bounds: A 42.6  C 6.6
+  lambda_Z 2.07  bounds: A 39.72  C 3.7200000000000006
+--- Higgs potential
+ star omega =  -1j omega
+ complex dimension of the chiral five forms 126
+ R eigenvalues [0. 0. 0. 0. 0. 1. 1. 1. 1. 1.]  n= 0.9999999999999998  V at vacuum = 7.13318293321663e-15
+ 306 Hessian at 3+2: negative, zero, positive = (0, 33, 273)  smallest positive 0.2702702702702458
+ orthogonal 126 (252 real): negative, zero, positive = (0, 2, 250)  smallest positive 15.999999999999797
+ 4+1: V = 0.20475020475020472  inertia (15, 29, 262)

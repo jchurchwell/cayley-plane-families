@@ -1,0 +1,42 @@
+== A. Field equations by varying the reduced action in D=4+16
+(6) with a six-form combination [{al: 8, be: -1}]  residual = 0
+(7) with a six-form combination [{al: -7/36, be: 1/18}]  residual = 0
+general p: external coefficient -(p-1)/9; internal trace 9*[2p-16(p-1)/9] = [(0, 16), (2, 20), (4, 24), (7, 30)]
+== B. scalar coefficient (G.4)
+difference from (G.4) = 0
+weighted identity, one dimensional test (u=w^b, psi=u*phi): |psi'|^2 - u^2 phi'^2 + (u''/u) psi^2 = total derivative
+  residual: 0
+M+d f^2+e h^2 - this = 0
+== C. canonical round solution in (6),(7): f^2=2304, h^2=1419264, R=576, w=1, lambda=0
+  (6): 0  (7): 0
+== D. simple thresholds
+ b= 1  4Md = -40*(r - 1)*(r + 2)/9  at r=0: 80/9
+    spin 9/2 r* = -1/2 + 3*sqrt(55)/20 0.6124297730643494
+    vector 4 r* = -1/2 + 3*sqrt(15)/10 0.6618950038622251
+    vector 8/9 (h=0 only) r* = -1/2 + sqrt(205)/10 0.9317821063276353
+ b= 3/2  4Md = -9*(r - 1)*(r + 2)/2  at r=0: 9
+    spin 9/2 r* = -1/2 + sqrt(5)/2 0.6180339887498948
+    vector 4 r* = 2/3 0.6666666666666667
+    vector 8/9 (h=0 only) r* = -1/2 + sqrt(665)/18 0.9326441064697363
+ stationary weight of (3+b)(6-b): [3/2]
+== E. Table 22
+ b= 1  numerator over 30*r*(1 - r) : 66415*r**3 - 203085*r**2 + 203853*r - 67375
+   real roots: ['0.87285259431480460650', '0.91559365804626649960', '1.2693720115853265450']
+   signs at .8,.9,.95,1,2: [-1, 1, -1, -1, 1]
+ b= 3/2  numerator over 18*r*(1 - r) : 43011*r**3 - 131625*r**2 + 132145*r - 43659
+   real roots: ['0.86641108924922114007', '0.91896034643354956512', '1.2748922178012217619']
+   signs at .8,.9,.95,1,2: [-1, 1, -1, -1, 1]
+ best weight b for the vector end point with lambda<=0 (1<=b<=3), numerically:
+    0.91896034643355 3/2 1.5
+== F. limits of the pointwise test
+  (2+r)(1-r)= 1/5  r= -1/2 + sqrt(205)/10 0.93178210632764
+  (2+r)(1-r)= 16/81  r= -1/2 + sqrt(665)/18 0.93264410646974
+  forms in the text: 0.93178210632764 0.93264410646974
+  M-2/(9d)=0 at b= 1 : [0.93178210632764]
+  M-2/(9d)=0 at b= 3/2 : [0.93264410646974]
+  pointwise Einstein data: Lambda - sqrt(8/9*16*Lambda/(1-r)) sign change at (2+r)(1-r) = 16/81
+  same data with the spin constant 9/2:  (2+r)(1-r) = 1  -> r = 0.61803398874989
+== G. index arithmetic for j=0
+  j=0: [(0, 0), (1, 3), (32, -2136), (33, -2277), (-31, -2325), (-32, -2472), (64, -8880), (65, -9165), (-63, -9261), (-64, -9552), (96, -20232), (97, -20661)]
+  i=j=0: a in [0, 1]
+== H. the example at r=1: r=1, Lambda= 216  Ric=Lambda/9= 24.0  R_g/4= 96.0  x=Lambda/324= 2/3  m^2=-72x= -48  H^2=24/3 -> -6H^2= -48

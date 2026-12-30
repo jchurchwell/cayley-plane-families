@@ -1,0 +1,15 @@
+ok   F,F1,F2 at 1 = 288,288,144
+ok   conformal coefficient 105
+ok   equation (4)
+ok   constraints force b=-12/5, w=-12/(5u)
+ok   kinetic sum
+ok   Cayley bound -91728/2095
+ok   Grassmannian bound -40872/785
+ok   Hessian roots 3,-6
+ok   margins
+ok   loss 57.704 < 58 < T-216 = 62.582
+S8xS8 step 0.04: E(0) -1.1e-08, first derivative -3.1e-10; sum over 18 axes -2852.5855, formula -2856.9600, difference 4.3745
+S8xS8 step 0.02: E(0) -1.1e-08, first derivative 2.7e-10; sum over 18 axes -2856.6915, formula -2856.9600, difference 0.2685
+S8xS8 step 0.01: E(0) -1.1e-08, first derivative -6.8e-10; sum over 18 axes -2856.9431, formula -2856.9600, difference 0.0169
+ok   S8xS8 agrees to 2e-5
+PASS

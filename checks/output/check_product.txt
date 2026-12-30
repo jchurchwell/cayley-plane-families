@@ -1,0 +1,17 @@
+1. Sym2(16): Casimir and size {9.0: 10, 25.0: 126}
+2. split 1 9  dim of algebra 36  antiunitary maps 1  square 1.0  is +-1: True
+2. split 3 7  dim of algebra 24  antiunitary maps 1  square -1.0  is +-1: True
+2. split 5 5  dim of algebra 20  antiunitary maps 1  square 1.0  is +-1: True
+2. split 7 3  dim of algebra 24  antiunitary maps 1  square -1.0  is +-1: True
+2. split 9 1  dim of algebra 36  antiunitary maps 1  square 1.0  is +-1: True
+3. split 1 9  imaginary part 4.0e-16  (columns, kernel, two smallest) (666, 1, array([-6.22958475e-16,  1.11111111e-01]))
+   real forms 10  metric among them True  largest trace 4.74e+00  smallest output of a unit direction 1.25e-01
+3. split 5 5  imaginary part 4.1e-16  (columns, kernel, two smallest) (210, 1, array([-8.8817842e-17,  1.0000000e-01]))
+   real forms 10  metric among them False  largest trace 1.11e-15  smallest output of a unit direction 5.01e-33
+4. Euler number of Gr2(H^4) 6  = |W(C4)|/|W(C2)|^2 = 6
+   degree 0 classes 1 trace of the exchange 1  classes left in the half 1
+   degree 4 classes 1 trace of the exchange -1  classes left in the half 0
+   degree 8 classes 2 trace of the exchange 0  classes left in the half 1
+   degree 12 classes 1 trace of the exchange -1  classes left in the half 0
+   degree 16 classes 1 trace of the exchange 1  classes left in the half 1
+   Lefschetz number 0 (0: no fixed plane)

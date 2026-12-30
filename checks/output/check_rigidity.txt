@@ -1,0 +1,8 @@
+1. weighted Weitzenboeck identity
+   grid 16^3: left 143.8062084279, right 143.8022361337, relative difference 2.8e-05; without the Hessian of A: 1.4e-02, without the curvature of Z: 1.0e-01
+   grid 28^3: left 143.8096513229, right 143.8096512185, relative difference 7.3e-10; without the Hessian of A: 1.4e-02, without the curvature of Z: 1.0e-01
+2. sum v_i(36 v_i + L) - sum kappa_ij v_i s_j = printed sum - 2L: True
+   last bracket minus 2 for 0 < a <= 1 and z >= 0: 4*z*(5*a*z - 4*a + 5) >= 0
+3. L = (2U - 36 tr KB)/18 = -a*(Q - 16)
+   constant rescalings g = h/x: [{l: 0, x: 1}, {l: 144*a/25, x: 4/5}]  at a = 1/2: (4/5, 72/25)
+   there: printed sum 144/25 , 2L 144/25 , difference 0

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the article below."
+title: "Families of particles on the Cayley plane: papers, data and programs"
+type: dataset
+license:
+  - CC-BY-4.0
+  - MIT
+date-released: 2026-12-30
+version: "1.0"
+url: "https://github.com/jchurchwell/cayley-plane-families"
+authors:
+  - family-names: Churchwell
+    given-names: Joe
+  - name: "ChatGPT (gpt-6.3-astra, OpenAI)"
+  - name: "Claude (Opus 5.6, Claude Code, Anthropic)"
+preferred-citation:
+  type: unpublished
+  title: "Indices of chiral families on the Cayley plane and the selection of the internal space"
+  year: 2026
+  month: 12
+  url: "https://github.com/jchurchwell/cayley-plane-families"
+  authors:
+    - family-names: Churchwell
+      given-names: Joe
+    - name: "ChatGPT (gpt-6.3-astra, OpenAI)"
+    - name: "Claude (Opus 5.6, Claude Code, Anthropic)"

@@ -1,0 +1,51 @@
+\cayhead{VII}{GEOMETRY}
+\section{Why the choice of Jordan algebra matters}\label{sec:21}
+Suppose the internal space is a pure-state space of a simple Euclidean Jordan algebra. Already this
+assumption chooses a class of spaces. Fixing real dimension sixteen leaves the five possibilities
+below \cite{r1,JordanNeumannWigner1934}. For primitive $p$, let $T=J_{1/2}(p)$ and $K=J_0(p)$ denote the
+tangent and
+complementary Peirce spaces. Here the subscript zero refers to multiplication by $p$, distinct from
+the traceless subspace $J_0$ used later.
+
+\begin{table}
+\caption{The Jordan alternatives in sixteen dimensions. The Euler column counts net families only for
+an eligible tangent twist. The corner column is the complex dimension of the span of projected
+products.}\label{tab:9}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrl@{}}
+\toprule
+Algebra & State space & $\chi$ & Corner & Ordinary spin test\\
+\midrule
+$H_{17}(\RR)$ & $\RPn{16}$ & 1 & 136 & Nonorientable\\
+$H_9(\CC)$ & $\CPn{8}$ & 9 & 64 & $w_2\ne0$\\
+$H_5(\HH)$ & $\HPn{4}$ & 5 & 28 & Pass\\
+$\RR\oplus\RR^{17}$ (spin factor) & $S^{16}$ & 2 & 1 & Pass\\
+$H_3(\OO)$ & $\OP$ & 3 & 10 & Pass\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\subsection*{A test at one point}
+The image of the map $\Sym^2T\to K$, $(v,w)\mapsto\pi_0(v\circ w)$ spans the corner. For a matrix algebra
+the squares $\pi_0(v\circ v)$ are the nonnegative multiples of the rank-one projectors, and these span $K$.
+For a
+spin factor the product gives the inner product in a line. Suppose one requires the complexified
+tangent to carry a particle half-spin representation and the projected product to be equivariant.
+Then
+\[
+  \Sym^2\rep{16}=\rep{10}\oplus\rep{126}.
+\]
+A nonzero equivariant quotient can have dimension 10, 126 or 136. Only the octonionic entry passes
+among spin spaces. For $v\in\OO^2$ choose nine symmetric Clifford matrices $\Gamma_i$ and set
+$t=v^tv$, $z_i=v^t\Gamma_iv$. Under $\delta v=\Gamma_iv/2$ the anticommutator gives $\delta t=z_i$,
+$\delta z_j=\delta_{ij}t$. After complexification and rephasing the first coordinate, $i\Gamma_i/2$
+and the 36 commutators give the compact ten-vector action. This is a conditional test of a product at
+a point.
+
+\subsection*{Why a global identification fails}
+If the ordinary particle generators survive, the particle bundle $W$ in this setup is topologically
+trivial. Yet $[\ch(TX_\CC)]_8=-u$ on the plane, whereas $[\ch\Delta_{10}^+(W)]_8=0$. An isomorphism
+of these complex bundles would equate unequal classes. Thus the local agreement of dimensions and
+bilinears cannot justify identifying the actual particle bundle with the tangent bundle everywhere.
+
+A sphere and $\HPn{4}$ remain direct alternatives to a claim based solely on the dimension, spin
+condition and Euler index. Their corresponding counts are two and five.

@@ -1,0 +1,5 @@
+charged values, largest relative error 2.76e-71
+singular values of N in GeV ['222.569', '0.151718', '0.0896928']
+equal heavy masses: angles 12, 13, 23 and ratio of the mass splittings ['15.9593', '0.44435', '25.4047'] 1.8098e-13
+a real matrix chosen by search:                                        ['33.4503', '8.60002', '43.8304'] 0.02972
+its heavy masses, relative to the smallest ['30130.0', '88.655', '1.0']

@@ -1,0 +1,15 @@
+1 inequality: 18029 hierarchical cases, largest mu/bound 0.978169
+2 ceiling 63.64924846676651 MeV; needed 99.36580000000001
+3 largest muon mass that two free matrices really reach at 2e16 GeV: 61.29 MeV
+4 scale GeV, needed / ceiling, needed / true maximum
+       91.2  0.6714  0.7036
+      1e+03  0.7762  0.8124
+      1e+04  0.8647  0.9040
+      1e+05  0.9440  0.9861
+   5.69e+05  0.9990  1.0430
+      1e+07  1.0821  1.1287
+      1e+10  1.2514  1.3032
+      2e+16  1.5068  1.5658
+5 eigenvalues of (1,1,0,0) and (3,3,0,0): 57.6 216.0
+  norms and overlap 0.9999999999999964 0.999999999999997 3.2767886237182577e-16
+6 Im Tr [Hu,Hd]^3 = -112066560.0

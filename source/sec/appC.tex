@@ -1,0 +1,241 @@
+\cayappendix{C}{FLUX EQUALITY}{Equality at the flux floor}\label{app:C}
+In this appendix the subscript zero denotes the canonical connection. Set $k=-a$ as in the main flux
+calculation, use the symmetric reference metric $g_0$ and the norms of Section~\ref{sec:9}, so $\Ric=36g_0$, and
+assume smoothness. The programs compute the finite ranks used below.
+{\color{cayteal}\textsf{Programs: \script{cayley_certificates.py} and \script{check_zero_and_rigidity.py}.}}
+
+\subsection*{C.1 Proof of the quartic inequality}
+For a connection $A$ with curvature $F$ put $G=F\wedge F$ and $\Ecal(A)=\int_X\abs{G}^2$, as in Section~\ref{sec:11}. Let
+$F_0$ be the canonical curvature and $G_0=F_0\wedge F_0$. The parallel eight-form, written $\Omega_8$ there,
+and the self-adjoint endomorphism used here are
+\[
+\Omega=\frac{\tr(F_0^{\wedge4})}{23040},\qquad
+J\alpha=*(\Omega\wedge\alpha)\quad(\alpha\in\Lambda^4T^*X).
+\]
+The orientation gives $*\Omega=\Omega$. An invariant eight-form exists by $\Spin{9}$ geometry \cite{r23,Berger1972,BrownGray1972}. The scale
+here is specified directly by the curvature. Write $W_\lambda$ for the parallel eigenbundle with eigenvalue
+$\lambda$.
+
+\textbf{Finite linear algebra lemma.} With the above normalization the eigenvalues and multiplicities are
+\[
+\begin{array}{c|rrrrr}
+\lambda&-22&-2&2&10&30\\ \hline
+\dim W_\lambda&126&924&495&231&44.
+\end{array}
+\]
+Every entry of $G_0$ belongs to $W_{30}$. The alternation maps
+\[
+\Acal_\lambda:T^*X\otimes W_\lambda\longrightarrow\Lambda^5T^*X,\qquad
+\eta\otimes\alpha\longmapsto\eta\wedge\alpha
+\]
+have ranks 704 at 30 and 1232 at $-22$. Subsection C.5 gives reproducible exact certificates, and
+C.6 explains how to audit them. These are
+computations on a tangent space. Homogeneity extends the identities over $X$.
+
+\textbf{Topological pairing.} Since the curvature is a skew matrix of two-forms, $G$ is symmetric. Chern--Weil
+theory gives a representative
+\[
+p_2(V)=\frac{(\tr G)\wedge(\tr G)-2\tr(G\wedge G)}{8(2\pi)^4}.
+\]
+Here $\tr G$ is a closed four-form, hence exact because $H^4(X)=0$. Its square integrates to zero against closed
+$\Omega$. Thus the integrated pairing $\int_X\langle G,JG\rangle\,\dvol$ is a linear function of $k$ through the
+origin. Evaluate it at $A_0$, where $k=-1$ and $JG_0=30G_0$. This proves
+\[
+-22\Ecal(A)\le\int_X\langle G,JG\rangle\,\dvol=-30k\Ecal(A_0)\le30\Ecal(A).
+\]
+Division gives the lower bound. Equality at negative $k$ requires $JG=30G$ everywhere. Equality at positive $k$
+requires $JG=-22G$. Both conditions are sufficient on the corresponding side. For $k=0$ zero energy means
+$F\wedge F=0$, which alone need not imply $F=0$. It does imply $N=0$, because the Pontryagin
+forms are polynomials in the traces of powers of $F\wedge F$. A smooth bundle with $k=0$ and $N\ne0$ does not
+attain zero energy. Its infimum is zero, by the smoothing in C.5 applied to a flat connection.
+
+\subsection*{C.2 Rigidity at negative flux}
+Let $k<0$ and assume equality. The Bianchi identity implies $d_AG=0$. Since $W_{30}$ is parallel, $\nabla_AG$
+belongs to $T^*X\otimes W_{30}$ with symmetric matrix coefficients. Its alternation vanishes. The rank in C.1 is
+exactly $16\cdot44$, so
+\[
+\nabla_AG=0.
+\]
+Here and below, the covariant derivative includes the connection on the form slots.
+
+\textbf{Recovering the connection.} The entries of $G_0$ span $W_{30}$ and $\tr G_0=0$. Thus $G_0$ identifies
+$W_{30}$ with $\Sym^2_0(V_0)$ as a parallel irreducible real bundle. The tensor $G$ gives a nonzero parallel map
+from $W_{30}$ to $\mathrm{Sym}^2V$. Its kernel is invariant under the full canonical holonomy, so it vanishes. Its trace
+is a parallel functional on a nontrivial irreducible representation and vanishes too. Dimensions give a parallel
+isomorphism between the two traceless symmetric squares.
+
+Here is a local argument that uses smooth connections. Write $\rho$ for the action of $SO(9)$ on its traceless
+symmetric square. Normalize the parallel isomorphism to an isometry $S$ by a positive constant factor. This is possible
+since $S^*S$ before normalization commutes with the irreducible holonomy. Commuting covariant derivatives gives
+\[
+\rho_*(F)\,S=S\,\rho_*(F_0).
+\]
+The curvature values of $F_0$ span $\so{9}$. This follows directly from the independent two-forms in C.5. The
+faithful differential $\rho_*$ and equal dimensions imply $S$ normalizes the represented Lie algebra in local
+orthonormal frames.
+
+Every automorphism of $\so{9}$ is inner, since the $B_4$ diagram has no symmetry. The real commutant of the
+traceless symmetric square consists of scalars, by irreducibility of its complexification. Therefore
+$S=\pm\rho(Q)$ for a unique oriented isometry $Q:V_0\to V$ and a locally constant sign. Indeed $\rho$ is faithful
+and its image does not contain $-I$, which would be central. The sign is $+$, because the curvature identity gives
+$G=QG_0Q^{-1}$, while $G$ is a positive multiple of $S(G_0)$. The construction is equivariant under changes of
+frame, so the isometries glue. Differentiating and using faithfulness gives $\nabla Q=0$. The isometry lifts to
+the Spin bundles since $H^1(X;\ZZ/2)=0$, and the lift is unique up to the central sign since $X$ is connected.
+
+This proves the asserted connection-level rigidity, including $k=-1$ and $N=3$. No symmetry of the test
+connection was assumed. The equality proof is about a minimum attained by smooth fields. It does not give a
+uniform positive separation from all other bundles.
+
+\subsection*{C.3 What changes at positive flux?}
+For $k>0$ there is an exact nonnegative remainder formula.
+\[
+\Ecal(A)-\frac{15}{11}k\Ecal(A_0)=\sum_{\lambda\ne-22}\left(1+\frac{\lambda}{22}\right)
+\|\pr_{W_\lambda}G\|_{L^2}^2.
+\]
+The right side is at least $10/11$ times the squared norm outside $W_{-22}$. It controls the distance of $G$ from
+that eigenspace even for a sequence approaching the proposed floor. It gives no quantitative estimate on the
+connection without further hypotheses. For $k<0$ the top eigenvalue gives in the same way
+$\Ecal(A)+k\Ecal(A_0)=\sum_{\lambda\ne30}(1-\lambda/30)\|\pr_{W_\lambda}G\|_{L^2}^2$, with smallest coefficient $2/3$.
+
+\textbf{What an extremizer would have to satisfy.} It must solve the first-order system
+\[
+*(\Omega\wedge F\wedge F)=-22F\wedge F.
+\]
+Bianchi gives $d_AG=0$. From $*G=-\Omega\wedge G/22$ one also has $d_A^*G=0$. Taking the trace yields a harmonic
+ordinary four-form. Thus $\tr(F\wedge F)=0$ pointwise. In particular the wedge square $G$ of a putative extremizer
+is a covariantly harmonic matrix-valued four-form with traceless coefficients. The Hodge theorem for ordinary forms alone cannot
+eliminate its traceless part.
+
+The domain of $\Acal_{-22}$ has dimension 2016. Its rank is 1232, leaving \textbf{784 dimensions in the kernel
+before including gauge coefficients}. The argument of C.2 cannot force parallelism here. In fact nonzero $G$
+would have to be nonparallel. The bundle $W_{-22}$ is the irreducible $\Lambda^4V_0$ of rank 126, as can be seen
+from the equivariant Clifford construction in C.5. A nonzero parallel map from it to $\mathrm{Sym}^2_0V$ would have to be
+injective, impossible in rank 44.
+
+\textbf{A restriction on every projective line.} Orient each totally geodesic $S^8=\OP[1]$ by
+$\int_{S^8}u=1$. On this line the entries of $G$ would be anti-self-dual four-forms. The two extremal spaces
+restrict to opposite Hodge signs by C.5. To fix the sign intrinsically, the canonical field has positive
+integrated $\tr(G_0\wedge G_0)$ on the line because $k=-1$. This makes the canonical restriction self-dual.
+Homogeneity gives the assertion for all such lines. It follows that a positive extremizer would satisfy, on every
+line $L$,
+\[
+\int_L|G|_L^2\,\dvol_L=24(2\pi)^4k,
+\]
+where the norm uses the pullback. This follows by integrating the same $p_2$ formula on $L$.
+
+These conditions leave existence undecided. The first possible positive $k$ under the index test is 15. The value
+$15/11$ is a bound \textbf{per unit} of $k$. No unit positive-flux bundle passes Part II.
+
+\subsection*{C.4 What weak regularity permits}
+Fix a smooth underlying bundle. Sobolev regularity means regularity of the difference from a smooth reference
+connection in smooth local frames. All products below are ordinary almost-everywhere products. Other definitions
+of weak bundle or of admissible gauge transformation may give other conclusions \cite{r34}.
+
+\textbf{The inequality persists for $A\in W^{1,4}\cap L^8$.} Approximate the difference from the reference
+connection strongly in both norms by smooth one-forms. Then $F_n\to F$ in $L^4$ and $G_n\to G$ in $L^2$. Both the
+energy and its topological pairing pass to the limit. The Bianchi identity for $G$ passes in distributions since
+$A_nG_n$ converges in $L^{8/5}$. At negative equality the smooth parallel projector and injective alternation
+again give $\nabla_AG=0$ distributionally.
+
+Initially $G\in W^{1,8/5}$. Apply the weak chain rule to $(|G|^2+\epsilon)^{1/2}$. Metric compatibility gives zero
+derivative, so $|G|$ is constant almost everywhere. The equation now gives $G\in W^{1,8}$ locally. The parallel
+map of C.2 has bounded coefficients. Its kernel and trace arguments follow by applying the ordinary smooth
+canonical connection to its Gram matrix and trace. The curvature identity follows by the distributional product
+rule. The smooth inverses on the two disjoint compact images $\pm\rho(SO(9))$ give a Sobolev isometry $Q$ almost
+everywhere with $\nabla Q=0$. Its sign is constant. This is an almost-everywhere identification. It need not
+identify the smooth bundles.
+
+\textbf{A sufficient rigidity class is $W^{1,8}$.} In dimension 16 this implies $A\in L^{16}$ and
+$Q\in W^{1,16}$. Such an isometry can be approximated by smooth bundle isometries. In local smooth frames
+Poincaré's inequality bounds the mean oscillation on a small ball by a constant times the local $L^{16}$
+derivative norm, uniformly vanishing with radius. Smooth local averages glued by a partition of unity therefore
+lie uniformly close to the isometry fibers. Polar projection gives smooth isometries converging in $W^{1,16}$.
+Each has a Spin lift. Local lifts have bounded $W^{1,16}$ norms, so a subsequence converges almost everywhere to a
+Sobolev lift. The parallel equation also gives $Q\in W^{2,8}$. This recovers rigidity up to Sobolev isomorphism on
+the original smooth bundle type.
+
+\textbf{A point defect defeats that conclusion below the critical exponent.} Modify the canonical bundle on a
+sixteen-ball by a nontrivial clutching map $S^{15}\to\Spin{9}$ changing $p_4$. Such maps exist since $p_4$ is an
+indecomposable rational generator of $H^*(B\Spin{9};\QQ)=\QQ[p_1,p_2,p_3,p_4]$ \cite{r35}. The top-cell
+construction of Section~\ref{sec:7} gives the required integral change directly. Pull back the canonical connection
+off the center via the angular clutching map. In the new smooth frame it grows as $O(s^{-1})$ with derivatives
+$O(s^{-2})$, where $s$ is the distance from the point. There is no distributional boundary term at the point. It belongs to $W^{1,p}$ for $p<8$ and to
+$L^8$. The curvature is conjugate to the canonical curvature almost everywhere. It attains the same energy with a
+different smooth bundle label. Its degree-16 curvature integral misses the point charge. The canonical value of
+$k$ is unchanged.
+
+\subsection*{C.5 Exact certificates and further limits}
+\textbf{Why finite energy alone is insufficient.} Let $\mathcal P_0=F_4\to X$ be the canonical principal $\Spin{9}$
+bundle. The complement of a projective line is the open cell $\RR^{16}$. Trivialize $\mathcal P_0$ there and take a flat
+connection. In a tubular neighborhood of the line prolong the
+trivialization on the boundary radially in the normal directions using smooth transport. The resulting flat
+connection grows as $O(s^{-1})$ with derivative $O(s^{-2})$ in smooth local frames, where $s$ is now the distance from the line. Now the codimension is
+eight, so the coefficients are $W^{1,p}$ for $p<4$. The distributional curvature vanishes, since the normal
+boundary term falls as $O(s^6)$. This connection has zero energy on a smooth bundle labeled $k=-1$. The failing
+step is identification of the weak Chern form with the smooth bundle class.
+
+Conversely the point defect in C.4 can be smoothed inside a ball of radius $\epsilon$ using a cutoff with
+curvature $O(\epsilon^{-2})$. The added quartic energy is $O(\epsilon^8)$. Thus smooth sequences on the changed
+bundle approach the floor without attaining it. This distinguishes equality from equality of infima.
+
+\textbf{Reconstruction of the matrices.} Use the octonion basis $1,e_1,\ldots,e_7$ with oriented triples
+$123,145,176,\allowbreak246,257,347,365$. Let $L_i$ denote left multiplication by the eight basis units, starting
+with the real unit. On the real tangent space $\RR^8\oplus\RR^8$ put
+\[
+P_0=\diag(I,-I),\qquad P_{i+1}=\begin{pmatrix}0&L_i\\L_i^t&0\end{pmatrix},\qquad
+(F_0)_{ij}=2(P_iP_j)^\flat\quad(i<j).
+\]
+Here the flat symbol reads a skew matrix as the coefficients of a two-form. An overall curvature sign is
+immaterial. The symmetric-space curvature operator is the holonomy projection times eight. Indeed it is scalar on
+the irreducible 36-dimensional holonomy algebra and zero on its complement. Its trace is half the scalar curvature,
+$576/2=288=8\cdot36$. The spin action is $P_iP_j/2$
+with squared bivector norm two, giving the displayed vector curvature. The $P_iP_j$ are pairwise orthogonal.
+
+\textbf{Finite checks.} The program \script{cayley_certificates.py} constructs the 702-term $\Omega$, verifies self-duality,
+$|\Omega|^2=1848$ and $|G_0|^2=1{,}419{,}264$. On all 1,820 four-forms it checks the polynomial with the five distinct
+roots in C.1 and traces its Lagrange projectors. For the 44 use the off-diagonal entries and eight diagonal
+entries of $G_0$. Their alternation Gram matrix is invertible modulo 1,000,003. For the 126, square the curvature
+in the spin representation and contract its matrix entries with each fourfold product of distinct $P_i$. This
+equivariant map has 126 orthogonal nonzero outputs. Normalized to squared norm 240, the alternation Gram
+eigenvalues with multiplicities are $0(784),144(672),440(432),594(128)$. Both restriction signs are checked by
+pulling the bases back to the first eight tangent coordinates $x_1,\ldots,x_8$. In the coordinate orientation the Hodge
+star is $-1$ on the restriction of $W_{30}$ and $+1$ on that of $W_{-22}$. There $\Omega$ restricts to
+$-14\,dx_1\wedge\cdots\wedge dx_8$, which \script{check_zero_and_rigidity.py} confirms. Since $u$ is represented by $60\,\Omega/\pi^4$, the orientation with $\int_{S^8}u=1$
+used in C.3 is the opposite one. In that orientation the two restrictions are self-dual and anti-self-dual, as stated
+there.
+
+\subsection*{C.6 How to audit the equality test}
+The distinction between the two signs can be checked without diagonalizing a floating-point matrix. Form the five
+projectors by evaluating
+\[
+\Pi_\lambda(J)=\prod_{\mu\ne\lambda}\frac{J-\mu I}{\lambda-\mu}
+\]
+on the oriented coordinate four-forms. Verify the annihilating polynomial first. Self-adjointness and distinct
+roots then make the traces equal to the dimensions. Their sum must be $\binom{16}{4}=1820$.
+
+\begin{table}
+\caption{Two different tests on the extremal eigenspaces. Dimension and rank refer to the alternation map before
+adding gauge coefficients.}\label{tab:18}
+\begin{tabularx}{\linewidth}{@{}lrrrX@{}}
+\toprule
+Flux sign & $\lambda$ & Domain & Rank & Consequence of Bianchi\\
+\midrule
+Negative & $30$ & $16\cdot44=704$ & 704 & Every derivative vanishes.\\
+Positive & $-22$ & $16\cdot126=2016$ & 1232 & A 784-dimensional kernel remains.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+A full column rank modulo a prime proves the same over the rationals. A nonzero minor in the finite field is the
+reduction of a nonzero integer minor, after clearing denominators prime to that modulus. In contrast, a modular
+deficiency alone would give no upper bound in characteristic zero. For the second row the polynomial of the Gram
+matrix and the associated projector traces supply the extra information. In particular $672+432+128=1232$.
+This agrees with the decomposition $16\otimes126=768+672+432+128+16$ under $\Spin{9}$. The 768 and the 16 do not occur
+in $\Lambda^5(16)$, so the kernel has dimension at least 784.
+
+The physical distinction is between the least attained energy and the infimum in a topological sector. Smoothing
+the point defect produces a sequence with the same limiting quartic energy. Its ordinary quadratic energy cost in
+the ball scales as $\epsilon^{16}(\epsilon^{-2})^2=\epsilon^{12}$. Hence there is no positive gap between
+the canonical bundle and the other bundles with $k=-1$, although only the canonical bundle attains the common
+infimum. The bound \eqref{eq:5} separates this infimum from those at all other admissible charges. The infimum is zero
+at $k=0$. At the other charges \eqref{eq:5} gives only lower bounds and does not order the infima.

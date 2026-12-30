@@ -1,0 +1,49 @@
+--- A. background of the trivial-bundle branch
+ Lbar(x) = -180*x**2 + 486*x - 144
+OK   Lbar=486x-180x^2-144 
+ ell(x) = -18*x*(2*x - 3)
+OK   ell=x(54-36x) 
+OK   V0 formula 
+ size mass^2 (product units) = 4*x*(20*x - 27)
+OK   4x(20x-27) 
+OK   -2l+2c/9 = 4x(20x-27) 
+OK   V0''/(36 x^6) 
+  row delta 0 x 9/4 Lbar residual 0 ell -243/4 m2 162  tau 567/4  c 729/4  2ell/3 -81/2  48x 108
+  row delta 567/4 x 3/2 Lbar residual 0 ell 0 m2 18  tau 54  c 81  2ell/3 0  48x 72
+  row delta 567/4 x 6/5 Lbar residual 0 ell 324/25 m2 -72/5  tau 756/25  c 1296/25  2ell/3 216/25  48x 288/5
+  row delta 144 x 29/20 Lbar residual 0 ell 261/100 m2 58/5  tau 4959/100  c 7569/100  2ell/3 87/50  48x 348/5
+ both roots for each delta: [(0, [9/20, 9/4]), (567/4, [6/5, 3/2]), (144, [5/4, 29/20])]
+--- B. gauge with pi present: constraints and the (u,v,z) system
+OK   2 tau z = 9u+(rho-3E/2)v 
+OK   (I.1) coefficient of g 
+OK   (I.1) coefficient of Hess f 
+OK   external trace equation 4cH_U/18 
+OK   mixed constraint propagates (rho=l+tau) 0
+OK   box u from Einstein eq 
+OK   box v from Einstein eq + constraint 0
+--- C. two by two matrix
+ |traceless Hess|^2 = E*(15*E - 16*rho)/16  E*C_E= E*(15*E - 16*rho)/16
+OK   2x2 matrix equals (I.1) in the orthonormal basis 
+--- D. co-closed gradient sector
+OK   (E1-2l)(1+c/tau) 
+--- E. kernel of the change of variables
+ exact field: (3E-2l), co-closed: (E1-2l); at E=48x, E1=72x, l=36x-tau:  2*tau + 72*x 2*tau
+--- F. three-family branch: constraints and kinetic form
+ left side minus 72 theta = -6*a - 30*b
+OK   -30b-6a 
+OK   K as printed 
+OK   K completed square 
+--- G. static forms (second variation x 2) from the warped density
+ stationary warp, gauge system: -5*b - 12*t
+OK   a=-5b-12t for every r 
+ L_F without the pure t^2 gauge Hessian: 1728*E*t**2 + b**2*(90*E + 2304*r + 1152) + b*(288*E*r*t + 576*E*t)
+OK   map cross term 
+ stationary warp, map system: -5*b - 12*p  L_P = 36*E**2*p**2 + 90*E*b**2 + 432*E*b*p - 864*E*p**2
+OK   L_P printed 
+OK   common warp = momentum constraint 
+ common minus separate = 1728*E*gamma*(gamma - 1)*(p - t)**2
+OK   -1728 g d E (t-p)^2 
+OK   warp dependence -12E{..} 
+OK   strain 4[16b^2+2Ebp+E(E-36)p^2] 
+ size mass: 4*(eta + 36*gamma*r + 18*gamma)/9
+OK   8g(1+2r)+4eta/9 

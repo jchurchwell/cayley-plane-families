@@ -1,0 +1,16 @@
+occupation eigenvalues of rho in [0.000000, 1.000000]; |tr rho - 5| 1.8e-15; |Re rho - I/2| 4.4e-16
+[H,R] = M'M+ - MM'+ : 7.1e-14 ; |M'|^2 = 5|H5 Om|^2 : 4.5e-13
+|[H,J]|^2 / (80|H5 Om|^2/n) largest = 0.1016 (must be <= 1)
+|[H,J]|^2 / (8 s_min^2 |K|^2) smallest = 1.0000 (must be >= 1)
+2|K|^2 - [(tL-1)^2-(t-1)^2] smallest = 0.0011 (>= 0);  tr H^4 - tr L^4 smallest = 0.0009 (>= 0)
+constants: n bound from 4(n-1)^2 <= 7/37: n >= 0.7825 (> 3/4);  5 - tr rho^2 <= 0.0772 (< 1/8); mixed term coefficient 64/80*8*(3/4)*(3/4) = 3.60 (> 2)
+
+random global search (24 starts, L-BFGS): final energy and eigenvalues of H, generators left
+   (0.0, 12, (-3.0, -3.0, 2.0, 2.0, 2.0)) times 15
+   (0.0, 12, (-2.0, -2.0, -2.0, 3.0, 3.0)) times 9
+
+Table 24 in the coordinates |H|^2 = tr H^2/2, |Omega|^2, generators E_ab - E_ba
+   3+2 half trace: {0.0: 12, 0.675676: 12, 1.0: 8, 1.675676: 12, 5.0: 1}  full trace: {0.0: 12, 1.0: 8, 1.351351: 12, 2.351351: 12, 5.0: 1}
+   4+1 half trace: {0.0: 16, 0.757576: 8, 1.0: 12, 1.757576: 8, 5.0: 1}  full trace: {0.0: 16, 1.0: 12, 1.515152: 8, 2.515152: 8, 5.0: 1}
+
+second 126 component: complex eigenvalues of the form: zero 1 positive 125 -> real 2 250  smallest positive 8.0000

@@ -1,0 +1,43 @@
+\cayhead{}{REPRODUCIBILITY}
+\cayunnumbered{Reproducing the calculations}\label{sec:repro}
+The programs, their printed output, the figure code and the data files are not part of this PDF. They form the
+repository of this paper, which is \repositoryaddress. Table~\ref{tab:31} lists all check programs. Running
+\script{run_all.py} in the \script{checks} directory repeats them one after the other. Most take seconds, the longest
+three to four minutes. The programs share some inputs, routines and analytic
+assumptions.
+
+\begin{table}
+\caption{Where to begin an independent check. All filenames are relative to the \script{checks} directory of the
+repository. Three further files hold shared routines: \script{clifford16.py}, \script{albert_algebra.py} and
+\script{cayley_harmonics.py}.}\label{tab:31}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash\fontsize{8.5}{11}\selectfont}p{0.56\linewidth}>{\raggedright\arraybackslash}X@{}}
+\toprule
+\fontsize{10}{12}\selectfont Entry point & What can be tested\\
+\midrule
+\script{Jordan_Index_Verification.py}, \script{check_index.py} & Harmonics, spin characters, index coefficients.\\
+\script{check_residues.py}, \script{check_kernels.py} & Residue sets, period, bound of Section~\ref{sec:8}, Table~\ref{tab:3}.\\
+\script{check_local_anomaly.py}, \script{check_global_anomaly.py}, \script{check_brane_anomaly.py}, \script{check_added_content.py} & Section~\ref{sec:4} and Appendix~\ref{app:A}.\\
+\script{audit_holonomy.py} & Mode subtraction and coupled inequalities.\\
+\script{cayley_certificates.py}, \script{check_zero_and_rigidity.py} & The finite ranks of Appendix~\ref{app:C} and rational inequalities of Appendix~\ref{app:I}.\\
+\script{cayley_spectra.py}, \script{one_loop_energy.py}, \script{check_second_continuation.py}, \script{check_spectral_order.py} & Multiplicities, spectral sums by two continuations, and the order of Section~\ref{sec:13}.\\
+\script{gauge_hessian.py}, \script{check_low_levels.py}, \script{check_skew_relations.py} & The mixed gauge operator of Appendix~\ref{app:D} from explicit matrices.\\
+\script{certify_logarithm.py} & The rational bounds of Appendix~\ref{app:E}.\\
+\script{check_spin_certificate.py}, \script{check_spinor_examples.py}, \script{check_sharp_constants.py} & The certificate with fourteen squares, explicit spinors, both equality examples.\\
+\script{check_warped_equations.py}, \script{check_quartic_bound.py}, \script{search_quartic_limit.py} & The warped equations and the larger large-gap interval for the vector twist.\\
+\script{breaking_potential.py}, \script{check_breaking_steps.py}, \script{check_frame_and_higgs.py} & Higgs alignment, Hessians, extra frame.\\
+\script{check_scalar_system.py}, \script{check_speed_limit.py}, \script{check_determinant_law.py}, \script{check_first_harmonic.py}, \script{check_scalar_tower.py}, \script{cayley_curvature.py}, \script{check_levels.py} & Constrained Hessian, first harmonic and high-mode estimates in Appendix~\ref{app:I}.\\
+\script{check_angular_energy.py} & Angular ordering, massive counterexample.\\
+\script{check_brackets.py}, \script{check_criterion.py} & Jordan products, derivations, 192 brackets.\\
+\script{check_product.py}, \script{check_curvature_kernel.py}, \script{check_selection.py} & The two spaces and the two counts of Section~\ref{sec:select}.\\
+\script{check_free_metric.py}, \script{check_rigidity.py} & Theorem~\ref{thm:rigid} and its integral identity.\\
+\script{check_ten.py}, \script{check_scalar_count.py}, \script{check_decay.py}, \script{check_radial.py}, \script{check_quartic_ratio.py}, \script{check_half_space.py}, \script{check_half_space_spin.py}, \script{check_free_symmetries.py}, \script{check_loop_energy.py}, \script{check_half_phase.py}, \script{check_same_families.py}, \script{check_gravity_halves.py}, \script{check_parent_couplings.py}, \script{check_mass_limit.py}, \script{check_two_wave_limit.py}, \script{check_third_matrix.py}, \script{check_geometric_seed.py}, \script{check_heavy_neutrinos.py} & Theorem~\ref{thm:ten}, Proposition~\ref{prop:axes}, 27 and 69 scalars, decay, 26 from one quartic, the two triples.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection*{What agreement means}
+The finite calculations verify particular identities or numerical evaluations. They do not
+independently establish the topological input, derivation of the field equations, chosen
+counterterms, completeness of the physical constraints or applicability to nature. The methods and version record are in the repository. The text and software were prepared with AI assistance from the
+research discussion and its working notes. The byline is on the title page, and
+Section~\ref{sec:who} says who did what. No external endorsement is implied.

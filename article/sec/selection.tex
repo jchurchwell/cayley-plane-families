@@ -1,0 +1,256 @@
+\section{Conditions that select the internal space}\label{sec:selection}
+
+With the tangent twist of Section~\ref{sec:tangent} the family number is the Euler number, and the question moves to the choice of
+the manifold. We examine four conditions: a parallel spinor product, invariant tangent planes in the Albert algebra, the field equations of a map model, and
+a fixed number of flat scalar fields. Each is an assumption of a different kind.
+
+\subsection{A parallel product of particle spinors}
+Let $\Pcal_0\subset\Sym^2(\CC^{16})^*$ be the ten-dimensional space of quadratic forms given by the components of the projection
+$\Sym^2\rep{16}\to\rep{10}$.
+
+\begin{definition}\label{def:product}
+A Riemannian $16$-manifold $X$ has a \emph{parallel spinor product} if every $T_xX\otimes\CC$ is identified isometrically
+with $\CC^{16}$, locally and up to a choice, such that the ten-plane $\Pcal_x\subset\Sym^2(T_x^*X\otimes\CC)$ corresponding to $\Pcal_0$ does not depend on the choice, is closed under complex conjugation, and
+defines a subbundle $\Pcal$ preserved by the Levi-Civita connection.
+\end{definition}
+
+No homogeneity, Jordan algebra or special holonomy group is assumed.
+
+\begin{proof}[Proof of Theorem~\ref{thm:C}]
+\emph{Step 1: the real structure.} Let $\tau$ be the antiunitary map of $\CC^{16}$ that corresponds to complex conjugation at $x$. Then $\tau^2=1$ and $\tau$ preserves $\Pcal_0$. The unitary maps that preserve
+$\Pcal_0$ form $U(1)\cdot\Spin{10}$, because $\mathfrak{u}(1)\oplus\so{10}$ is a maximal subalgebra of $\mathfrak{u}(16)$ and the outer automorphism of $\so{10}$ exchanges $\rep{16}$ and $\repbar{16}$. Since $\tau$ is antiunitary it induces, after
+multiplication by a phase, the composition of the conjugation of $\Pcal_0\cong\RR^{10}\otimes\CC$ with an element $\varrho\in O(10)$ of determinant $-1$. The phase does not change $\tau^2$, so $\varrho^2=1$ and $\varrho$ reflects an odd number $t$ of the ten directions. A
+calculation with Clifford generators gives $\tau^2=(-1)^{(t-1)(t-2)/2}$ [S, Sec.~29]. Hence $t\in\{1,5,9\}$. The real space $T_xX$ is the fixed space of $\tau$.
+
+\emph{Step 2: the holonomy algebra.} The skew endomorphisms of $T_xX$ that preserve $\Pcal_x$ are the elements of $\so{10}$ commuting with $\tau$. They form
+$\mathfrak h=\so9$ for $t=1,9$ and $\mathfrak h=\so5\oplus\so5$ for $t=5$. The type is constant on $X$. The restriction of $\rep{16}$ to $\mathfrak h$ is irreducible, so $T_xX$ is its real form, which is
+unique up to equivalence. It is the real spin representation of $\so9$ in the first case, and the action of $\mathfrak{sp}(2)\oplus\mathfrak{sp}(2)$ on quaternionic $2\times2$ matrices in the second.
+
+\emph{Step 3: the curvature.} The curvature operator at $x$ is an element of $\Sym^2\mathfrak h$, a space of dimension $666$ or $210$, subject to the first Bianchi identity. In both cases the solution space of this linear system has dimension
+one. This was computed in integer arithmetic [S, Sec.~29]. It is therefore spanned by the curvature tensor $R^0$ of the symmetric space $\OP$ or $\Gr$, which is determined by
+$\Pcal_x$. Thus $R=s\,R^0$ with a function $s$ and a parallel tensor $R^0$. As $R^0$ has a nonzero Einstein Ricci tensor, Schur's lemma shows that $s$ is constant. So $X$ is locally
+symmetric. A compact simply connected $X$ is neither flat nor of noncompact type, hence $s>0$, and $X$ is the simply connected symmetric space with this curvature, $F_4/\Spin9$ or $\Gr=\mathrm{Sp}(4)/(\mathrm{Sp}(2)\times\mathrm{Sp}(2))$.
+\end{proof}
+
+Both spaces occur in \cite{MoroianuSemmelmann}, as even Clifford structures of ranks nine and five. With the tangent twist they give $N=\chi(\OP)=3$ and $N=\chi(\Gr)=\binom42=6$. On $\OP$ the metric is one of
+the ten forms, so $\Pcal$ determines the length of a vector from its product with itself. On $\Gr$ all forms in $\Pcal$ are trace free and some nonzero vectors have product zero with themselves. The requirement that the product
+of a vector with itself determine its length therefore removes $\Gr$. We know of no physical reason for it. If $X$ is not
+simply connected, there are further cases. The Grassmannian has two free quotients of order two \cite{Wolf}, both with Euler number three, but neither is spin [S, Sec.~29].
+
+\subsection{Invariant planes in the Albert algebra}
+On $\Alb=H_3(\OO)$ use $x\circ y=\frac12(xy+yx)$ and $\inner xy=\tr(x\circ y)$. Every $q\in\Alb_0$ is conjugate under $G=F_4$ to a diagonal matrix. Write $q=\sum\lambda_ie_i$ with orthogonal primitive idempotents $e_i$, $\sum e_i=I$, and let
+$V_{ij}$ be the eight-dimensional space of off-diagonal entries in the positions $ij$ and $ji$. The stabilizers of $G$ on $\Alb_0$ are \cite{Baez,MareWillems,BettiolMendes}
+\begin{center}
+\begin{tabular}{llll}
+\toprule
+$q$ & $G_q$ & $\Alb_0$ under $G_q$ & $\dim Gq$\\
+\midrule
+$0$ & $F_4$ & $\rep{26}$ & $0$\\
+two equal eigenvalues, $q\neq0$ & $\Spin9$ & $\rep1\oplus\rep9\oplus\rep{16}$ & $16$\\
+distinct eigenvalues (regular) & $\Spin8$ & $\rep1^{\oplus2}\oplus\rep8_v\oplus\rep8_s\oplus\rep8_c$ & $24$\\
+\bottomrule
+\end{tabular}
+\end{center}
+In the second case $\rep{16}=\Alb_{1/2}(p)$, where $p$ is the idempotent of the simple eigenvalue. In the third the octets are $V_{12},V_{13},V_{23}$, and they are pairwise inequivalent.
+
+\begin{lemma}\label{lem:planes}
+There is no $G_q$-invariant real $16$-plane in $\Alb_0$ at $q=0$, exactly one at a nonzero $q$ with a repeated eigenvalue, and exactly three
+at a regular $q$, the sums of two of the $V_{ij}$. Every such plane is contained in $T_q(Gq)$.
+\end{lemma}
+\begin{proof}
+The first two statements follow from the table. At a regular value the trivial summand has dimension two, so a $16$-plane contains two octets. The tangent space of the orbit is $V_{12}\oplus V_{13}\oplus V_{23}$ at a regular value and
+$\Alb_{1/2}(p)$ at a repeated one.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:D}\,\textup{(i)}]
+By Lemma~\ref{lem:planes}, $Q$ has no zero and $dQ_x(T_xX)\subset T_{Q(x)}(GQ(x))$. The invariant polynomials $\tr(q^2)$ and $\tr(q^3)$ therefore have zero differential along $Q$. They determine the eigenvalues, so $Q(X)$ lies in one
+orbit.
+
+Suppose that this orbit $Gq$ is regular, with $q$ diagonal. The three planes of Lemma~\ref{lem:planes} extend to three smooth $G$-invariant distributions on $Gq$, which are distinct at every point. By continuity the image of a small open set of $X$ is an
+integral submanifold of one of them, say of the distribution $\Dcal$ with $\Dcal_q=V_{12}\oplus V_{13}$. Let $\pi:G\to Gq$ be the orbit map. The preimage of this submanifold is a submanifold of $G$
+tangent to the left-invariant distribution $\widetilde\Dcal=(d\pi)^{-1}\Dcal$. Real rotations act on $\Alb$ by $x\mapsto RxR^t$, so $A_{ij}=E_{ij}-E_{ji}$ lies in the Lie algebra of $G$, and
+\[
+  d\pi_1(A_{ij})=[A_{ij},q]=(\lambda_j-\lambda_i)(E_{ij}+E_{ji}),\qquad[A_{12},A_{13}]=-A_{23}.
+\]
+The left-invariant fields $A_{12}$ and $A_{13}$ are sections of $\widetilde\Dcal$, but their bracket is not, because $\lambda_2\ne\lambda_3$. This holds at every point of $G$ and contradicts the existence of an integral submanifold. The
+other two distributions are treated in the same way.
+
+Hence all values have a repeated eigenvalue, and the eigenvalues are $\frac{2c}3,-\frac c3,-\frac c3$ with a constant $c\ne0$. Then $p=I/3+Q/c$ takes values in $\OP$, and $dp=dQ/c$ is injective, so $p$ is a local diffeomorphism. If $X$ is
+compact, $p$ is a covering of the simply connected space $\OP$, hence a diffeomorphism. The converse holds because the image of $dQ$ is $\Alb_{1/2}(p)$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:D}\,\textup{(ii)}]
+By Lemma~\ref{lem:planes}, $Q(x)\ne0$, and in a diagonal frame $E_x$ is the sum of the two spaces $V_{ij}$ that share one index $i$. Put $p(x)=e_i$. It belongs to a simple eigenvalue also if the other two coincide. For an orthonormal basis $b_1,\dots,b_{16}$ of $E_x$,
+\begin{equation}\label{eq:proj}
+  p=\tfrac14\sum_{\nu=1}^{16}b_\nu\circ b_\nu-I,
+\end{equation}
+since a unit vector $b\in V_{ij}$ has $b\circ b=\frac12(e_i+e_j)$. So $p$ is smooth and $E_x=\Alb_{1/2}(p(x))$. Differentiating $Q\circ p=\lambda_ip$ and projecting to $V_{ij}$ gives, for a tangent vector $v$,
+\begin{equation}\label{eq:gap}
+  (dQ(v))_{ij}=(\lambda_i-\lambda_j)(dp(v))_{ij},\qquad j\ne i .
+\end{equation}
+Both gaps are nonzero, and $dp$ has values in $E_x$. Thus $\pr_EdQ$ is an isomorphism exactly if $dp$ is one. The compact case follows as in (i).
+
+Suppose that $X$ is compact and all values of $Q$ are regular. Ordering the eigenvalues makes the other two eigenprojectors smooth. Let $p'$ be one of them and $f=p'\circ p^{-1}:\OP\to\OP$. It has no fixed point since
+$p$ and $p'$ are orthogonal. But if $f^*u=ku$, its Lefschetz number is $1+k+k^2>0$, which contradicts the Lefschetz fixed point theorem \cite[Thm.~2C.3]{Hatcher}.
+\end{proof}
+
+\begin{remark}
+The hypotheses of (i) and (ii) differ. Let $X=\OP$ and $Q(p)=p-I/3+\varepsilon H(p)$, where $H(p)$ is a section with small support of the bundle of traceless elements annihilated by $p$. For small $\varepsilon\neq0$ and $E_p=\Alb_{1/2}(p)$ this satisfies (ii) by
+\eqref{eq:gap}, and its values have stabilizer $\Spin8$ where $H\ne0$. A full-rank differential alone selects nothing: a small round $S^{16}$ in a coordinate chart of a regular orbit is an embedded closed spin manifold in $\Alb_0$ all of whose points have stabilizer
+$\Spin8$. The choice of the algebra is an input as well. The analogous condition on tangent images is satisfied by $S^{16}$ in $\RR\oplus\RR^{17}$ and by $\HH\mathrm P^4$ in $H_5(\HH)$, with Euler numbers two and five [S, Sec.~30].
+\end{remark}
+
+\subsection{The field equations of a map model}
+Let $(Z,h)$ be a closed Riemannian $16$-manifold, let $P:X\to Z$, and let $B^\alpha{}_\beta=g^{mn}\partial_mP^\alpha\partial_nP^\gamma h_{\gamma\beta}$. The density is $\frac12\Rcal-\Lambda-U_P$ with
+\begin{equation}\label{eq:mapenergy}
+  U_P=\tfrac\sigma2\tr B+\tfrac\eta2\tr(B-I)^2 .
+\end{equation}
+
+\begin{proof}[Proof of Theorem~\ref{thm:E}]
+Put $\theta=\eta/18\in(0,1]$, $\Phi=(1-\theta)I+\theta B$, and $P_i=dP(e_i)$ in an orthonormal frame of $g$. The map equation is $\sum_i\nabla_i(e^{4A}\Phi P_i)=0$, and $\nabla_iP_j=\nabla_jP_i$. Integrating
+$\sum e^{4A}\inner{\nabla_iP_j}{\nabla_i(\Phi P_j)}$ by parts in the index $j$, after exchanging $i$ and $j$ in the first factor, gives
+\begin{equation}\label{eq:bochner}
+\begin{aligned}
+  0=\int_Xe^{4A}\Bigl[&\sum_{i,j}\inner{\Phi\nabla_iP_j}{\nabla_iP_j}+\tfrac\theta2\abs{\nabla B}^2
+  +\sum_i\inner{\Phi P_i}{dP\bigl((\Ric_g-4\nabla^2A)e_i\bigr)}\\
+  &-\sum_{i,j}\inner{\Phi P_i}{R^h(P_i,P_j)P_j}\Bigr]\dvol_g ,
+\end{aligned}
+\end{equation}
+where $\inner{R^h(u,v)v}u\ge0$. The trace-reversed Einstein equation is
+\begin{equation}\label{eq:einsteinmap}
+  \Ric_g-4\nabla^2A=36\,dP^t\Phi\,dP+L\,g+4\,dA\otimes dA,\qquad L=\theta\,(16-\tr B^2),
+\end{equation}
+in the internal directions and $L=\ell e^{-2A}-\Delta A-4\abs{dA}^2$ in the external ones. Hence
+$\int e^{4A}L\,\dvol_g=\ell\int e^{2A}\,\dvol_g$.
+
+At a point choose singular frames of $dP$. Let $s_i\ge0$ be the eigenvalues of $B$, $\kappa_{ij}\ge0$ the sectional curvatures of $h$ in the target frame, so $\sum_j\kappa_{ij}=36$, and $v_i=s_i(1-\theta+\theta s_i)$. The terms of
+\eqref{eq:bochner} without derivatives of $dP$ and $A$ are
+\begin{equation}\label{eq:alg0}
+  36\sum_iv_i^2+L\sum_iv_i-\sum_{i,j}\kappa_{ij}v_is_j .
+\end{equation}
+From $\sum_{i<j}\kappa_{ij}(s_i-s_j)(v_i-v_j)=36\sum s_iv_i-\sum\kappa_{ij}v_is_j$, from $v_i-s_i=\theta s_i(s_i-1)$, and from
+$\sum_{i<j}(s_i^2-s_j^2)(v_i-v_j)=16\sum s_i^2v_i-\sum_js_j^2\sum_iv_i$ one finds that \eqref{eq:alg0} equals
+\[
+  -2L+\sum_{i<j}\bigl[\kappa_{ij}+\theta(s_i+s_j)\bigr](s_i-s_j)(v_i-v_j)
+  +\theta\sum_i(s_i-1)^2\bigl[2+(20-16\theta)s_i+20\theta s_i^2\bigr].
+\]
+Since $v$ is increasing in $s\ge0$ and $\theta\le1$, the two sums are nonnegative, and the second is at least $2\theta\sum(s_i-1)^2$. The first two terms of \eqref{eq:bochner} are nonnegative, and so is the contribution $4\inner{\Phi\,dP(\nabla A)}{dP(\nabla A)}$ of the last term in \eqref{eq:einsteinmap}. Therefore
+\begin{equation}\label{eq:rigid}
+  \ell\int_Xe^{2A}\,\dvol_g\ \ge\ \theta\int_Xe^{4A}\sum_i(s_i-1)^2\,\dvol_g .
+\end{equation}
+This gives $\ell\ge0$. If $\ell=0$, all $s_i$ equal one, so $P$ is a local isometry of compact connected manifolds and hence a covering. Then $\Phi=I$, and the term $4\abs{\nabla A}^2$ must vanish, so $A$ is constant.
+\end{proof}
+
+The theorem determines the internal space from the target, not the target itself: $Z=\OP$ gives three families and $Z=\Gr$ gives six for the tangent twist. The case $\ell>0$ is not covered. For $\eta=9$ there is, besides $\ell=0$, a homothetic
+solution with $\ell=72/25$ [S, Sec.~29]. The quartic term also has a defect. Relative to the gravitational light cone, short waves of the map have squared speeds $1+\eta/18$ and $1+\eta/9$ in the internal
+directions [S, Sec.~20 and App.~I.3]. Other energy laws without this defect are given in [S, App.~I.3], and for them the conclusion is proved there only without a warp factor.
+
+\subsection{Flat scalar fields}
+Replace the curved target by $\RR^m$. We first prove Theorem~\ref{thm:F}. Tangent vectors of $\Gr$ are quaternionic $2\times2$ matrices. Up to scale the metric is $\Real\tr(A^*B)$ and the curvature is
+\begin{equation}\label{eq:Rgr}
+  R(A,B)X=(AB^*-BA^*)X-X(A^*B-B^*A) .
+\end{equation}
+The second fundamental form of the immersion into $\RR^{27}$ by projectors is, up to scale,
+$h_0(A,B)=\bigl(-(A^*B+B^*A),\,AB^*+BA^*\bigr)$. Its values span a space of dimension $6+6-1=11$.
+
+\begin{lemma}\label{lem:kernel}
+Let $X=U\diag(x_1,x_2)V$ with $U,V\in\mathrm{Sp}(2)$ and real $x_1>x_2>0$. Let $N$ be a real linear space of quaternionic $2\times2$ matrices with $\dim N\ge6$ and $R(A,B)X=0$ for all $A,B\in N$. Then $N=UD_0V$, where $D_0$ consists of the matrices $\diag(a,d)$ with imaginary $a,d$.
+\end{lemma}
+\begin{proof}
+By equivariance let $U=V=1$. Comparing the entries of \eqref{eq:Rgr} shows that $R(A,B)X=0$ exactly if the matrices $AB^*-BA^*$ and $A^*B-B^*A$ are diagonal and equal. Give $A$ the rows $(a,b)$ and $(\bar c,d)$, and $B$ the rows $(a',b')$ and $(\bar c',d')$. The conditions are
+\begin{gather}
+  \Imag(a\bar a'+b\bar b')=\Imag(\bar aa'+c\bar c'),\qquad\Imag(\bar cc'+d\bar d')=\Imag(\bar bb'+\bar dd'),\label{eq:diagonal}\\
+  ac'+b\bar d'=a'c+b'\bar d,\qquad\bar ab'+cd'=\bar a'b+c'd .\label{eq:offdiagonal}
+\end{gather}
+Let $N_0$ be the space of diagonal members of $N$. On $N_0$, \eqref{eq:diagonal} says that $\Imag(a\bar a')=\Imag(\bar aa')$, so the entries $a$ are all imaginary or all on one real line. The same holds for $d$. If $N=N_0$, then $\dim N\ge6$ forces $N=D_0$.
+
+Suppose $0\ne N_0\ne N$. For $\diag(a,d)\in N_0$ and every pair $(b,c)$ that occurs in $N$, \eqref{eq:offdiagonal} gives $ac=b\bar d$ and $\bar ab=cd$. Taking norms, $\abs a=\abs d$ and $\abs b=\abs c$. Hence $a$ determines the element of $N_0$ and $\dim N_0\le3$, while $b$ determines the
+class in $N/N_0$ and $\dim N/N_0\le4$. If $\dim N_0\ge2$, two independent members with entries $a_1,d_1$ and $a_2,d_2$ give $(a_2a_1^{-1})\,b=b\,(\bar d_2\bar d_1^{-1})$, where $a_2a_1^{-1}$ is not real, and this confines $b$ to a real two-plane. In all cases $\dim N\le5$, a contradiction.
+
+Suppose $N_0=0$. The members of $N$ with imaginary $a$ and $d$ form a subspace $N_1$ with $\dim N_1\ge4$. For two of them \eqref{eq:diagonal} gives $\Imag(b\bar b')=\Imag(c\bar c')$ and $\Imag(\bar bb')=\Imag(\bar cc')$. This means $b\wedge b'=c\wedge c'$, because
+$b\wedge b'\mapsto\bigl(\Imag(b\bar b'),\Imag(\bar bb')\bigr)$ is an isomorphism $\Lambda^2\HH\to\Imag\HH\oplus\Imag\HH$. The wedges of $1$ with the imaginary units have opposite components and those of two
+imaginary units equal ones. Since $N_0=0$, the pair $(b,c)$ determines the element. If $b=0$ for a nonzero
+element, then $c\ne0$, all $c'$ are real multiples of $c$, all $b\wedge b'$ vanish, and $\dim N_1\le2$, a contradiction. So $b$ is a linear coordinate on $N_1$, $\dim N_1=4$, and $c=\varepsilon b$ with a constant sign $\varepsilon$, because a linear map that induces the identity on
+$\Lambda^2\RR^4$ is $\pm1$. The first equation of \eqref{eq:offdiagonal} now says that $\varepsilon a(b)\,b'+b'd(b)$ is symmetric in $b,b'$. As $a(b)$ and $d(b)$ are imaginary, it is also of the form $\Theta_bb'$ with $\Theta_b$ skew. A trilinear form that is symmetric in the first two and skew in the last two arguments
+vanishes, so $a=d=0$ on $N_1$. Since $b$ takes all values on $N_1$, any element of $N$ can be reduced modulo $N_1$ to one with $b'=0$ and entries $a',c',d'$. The first equation of \eqref{eq:diagonal} for this element and all $(0,b,\varepsilon b,0)$ gives $\Imag(b\bar c')=0$ for all $b$, so $c'=0$. The element lies in $N_0=0$. Hence $N=N_1$ has dimension four, a contradiction.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:F}]
+At a point of such an immersion the second fundamental form would be a symmetric bilinear form $h$ with values in a space of dimension at most ten that satisfies the Gauss equation
+\[
+  \inner{R(A,B)C}D=\inner{h(A,D)}{h(B,C)}-\inner{h(A,C)}{h(B,D)} .
+\]
+For $X$ as in Lemma~\ref{lem:kernel} the kernel $N$ of $h(X,\cdot)$ has dimension at least six, and the Gauss equation gives $R(N,N)X=0$. So $N=UD_0V$. Fix an imaginary unit $\mathrm i\in\HH$ and put
+$X(t)=U\diag(x_1e^{\mathrm it},x_2e^{\mathrm it})V$. The lemma applies to each $X(t)$, with $U$ replaced by $U\diag(e^{\mathrm it},e^{\mathrm it})$, and $X'(t)$ lies in the kernel of $h(X(t),\cdot)$. Hence $h(X(t),X(t))$ is constant. With $Z=X'(0)=X(\pi/2)$ we get $h(X,Z)=0$ and $h(X,X)=h(Z,Z)$, so
+\[
+  \abs{h(X,X)}^2=\inner{R(X,Z)Z}X .
+\]
+The form $h_0$ satisfies the Gauss equation too, and $h_0(X(t),X'(t))=0$ by its definition. So the same equality holds for $h_0$. The matrices $X$ considered here are dense, therefore $\abs{h(X,X)}^2=\abs{h_0(X,X)}^2$ for all $X$. The four-linear form
+$\inner{h(A,B)}{h(C,D)}-\inner{h_0(A,B)}{h_0(C,D)}$ is symmetric in all arguments by the two Gauss equations and vanishes on the diagonal, so it is zero. Then the values of $h$ and of $h_0$ span spaces of the same dimension, which is eleven. This is a contradiction.
+\end{proof}
+
+Consider $m$ real scalars $Q:X\to\RR^m$ with $B^k{}_l=g^{kn}\,\partial_nQ\cdot\partial_lQ$ and the density $\frac12\Rcal-U_Q$,
+\begin{equation}\label{eq:ambient}
+  U_Q=\tfrac\sigma2\tr B+\tfrac\eta2(\tr B^2-2\tr B+16)+U(Q),\qquad\sigma>2\eta\ge0 .
+\end{equation}
+
+\begin{corollary}\label{cor:count}
+Let $X$ be $\OP$ or $\Gr$ with its symmetric metric $g$, $\Ric_g=\rho g$, and suppose that $g_4\oplus g$ with $\Ric(g_4)=\ell g_4$ and $\ell<\rho$, together with $Q:X\to\RR^m$, solves the field equations for some $U$, all other fields being at rest. Then a constant multiple of $Q$ is an isometric immersion. Hence $m\ge26$ for $\OP$ and
+$m\ge27$ for $\Gr$.
+\end{corollary}
+\begin{proof}
+The trace-reversed Einstein equations give $(\sigma-2\eta)s+2\eta s^2=\rho-\ell$ for every eigenvalue $s$ of $B$. The left side is increasing in $s\ge0$, so $B=sI$ with a constant $s>0$, and $Q/\sqrt s$ is an isometric immersion. The least dimension for $\OP$ is $26$, also locally
+\cite{AgaokaKaneda04}. For $\Gr$ use Theorem~\ref{thm:F}.
+\end{proof}
+
+For $\OP$ with $m=26$ there are solutions with a flat exterior and suitable $U$. An example is $Q=p-I/3$ with $\sigma=36$, $\eta=9$ [S, Secs.~20 and~29], where the flat kinetic metric on $\Alb_0$ is
+$\abs Q^2=\frac12\tr(Q\circ Q)$. In this norm $p$ induces the metric with $\Ric=36g$, so $B=I$. In the norm $\tr(Q\circ Q)$ used for Theorem~\ref{thm:D} the same solution is $Q=(p-I/3)/\sqrt2$. So with $26$ flat scalars three families occur on a direct product and six do not. A round $S^{16}$, with
+Euler number two, needs only $17$ scalars, and it has to be excluded by Theorem~\ref{thm:C}. The next result shows that $26$ is not singled out by stability.
+
+\begin{proposition}\label{prop:six}
+Let $\sigma=36$, $\eta=9$, let $Q$ be a traceless Hermitian quaternionic $4\times4$ matrix with $\abs Q^2=\frac12\Real\tr Q^2$, so $m=27$, and for $\beta>0$ let
+\[
+  U(Q)=\tfrac{9\beta}{10}\bigl|Q^2-\tfrac5{36}I\bigr|^2-\tfrac{5184}5\bigl(\abs Q^2-\tfrac5{18}\bigr).
+\]
+Then $\Gr$ with $Q=\frac{\sqrt5}3(\Pi-\frac12I)$, where $\Pi$ is the projector onto the plane, and with the metric induced by $Q$, solves the field equations with a flat exterior. The tangent twist gives $N=6$. For $\beta>82944/5$ the
+solution is linearly stable.
+\end{proposition}
+\begin{proof}
+For the metric $\Real\tr(A^*A)$, which $\Pi$ induces, \eqref{eq:Rgr} gives $\Ric=20$, and $\Pi-\frac12I$ is an eigenfunction of the Laplacian with eigenvalue $-32$. The factor $\frac59$ in the metric changes this to $\Ric_g=36g$ and $\Delta Q=-(288/5)Q$. Since $B=I$, the
+scalar equation is $36\,\Delta Q=\nabla U$. On the image $Q^2=(5/36)I$ and $\abs Q^2=5/18$, so $\nabla U=-(10368/5)Q$ and $U=0$. Both the scalar equation and the Einstein equations, with $\rho=36$, $\ell=0$, $s=1$, hold.
+
+The stability statement is proved in [S, Sec.~29], using the reduction of the gravitational constraints in [S, App.~I.3]. The second variation of the static energy is there the sum of the nonnegative form of the map model with $\eta=0$ and
+\[
+  \int_X\Bigl(9\abs{q+6\,\mathcal S}^2+36\abs{\nabla^\perp\nu}^2+\bigl(\beta-\tfrac{10368}5\bigr)\abs\nu^2-252\abs{\mathcal S}^2\Bigr)\dvol,\qquad
+  \abs{\mathcal S}^2\le\tfrac{288}5\abs\nu^2,
+\]
+where $q$ is the metric perturbation in coordinates that follow the map, $\nu$ the normal perturbation of $Q$, $\nabla^\perp$ the normal covariant derivative and $\mathcal S$ the shape operator of $\nu$. This is positive for $\beta>\frac{10368}5+252\cdot\frac{288}5=\frac{82944}5$.
+\end{proof}
+
+The analogous solution on $\OP$ with $m=26$ is stable for $\beta>13824$ in the corresponding potential [S, Sec.~29]. In both cases the statement is linear. The effective four-dimensional potential of the size and of $Q$ is unbounded below in both cases, so neither solution is absolutely stable.
+
+One may ask whether the fermions determine $m$. The twist bundle $E=\Delta^+_{26}(TX\oplus W)$ has complex rank $4096$. Suppose that $m$ scalar directions act on it without zero modes.
+
+\begin{proposition}\label{prop:axes}
+Consider complex-linear maps $A_x(q):E_x\to F_x$ that depend real-linearly on $q\in\RR^m$ and are invertible for every $q\ne0$. At a single point $x$ they exist exactly for $m\le26$. If they exist on all of $X$, continuously in $x$, for some complex vector bundle $F$ and with trivial $W$, then $m\le10$ for $X=\OP$ and $m\le12$ for $X=\Gr$. Both
+values are attained.
+\end{proposition}
+\begin{proof}
+Complex matrices of size $2^b$ times an odd number admit such families exactly for $m\le2b+2$ \cite{AdamsLaxPhillips}, and here $b=12$. For the second statement let $\lambda$ be the complexified tautological line bundle on
+$\RR\mathrm P^{m-1}$. One fixed $q$ gives $F\cong E$, and since $A_x(-q)=-A_x(q)$, varying $q$ over the unit sphere gives $E\otimes\lambda\cong F$ on $X\times\RR\mathrm P^{m-1}$. The index of the family of Dirac operators of $X$ twisted by $E\otimes\lambda$ \cite{AtiyahSinger} yields
+$I\,(\lambda-1)=0$ in $K(\RR\mathrm P^{m-1})$ with $I=\int_X\Ahat(TX)\ch(E)$. The order of $\lambda-1$ is $2^{\lfloor(m-1)/2\rfloor}$ \cite{Adams}. For trivial $W$ one has $\ch E=16\,\ch(\Sigma^+_X\oplus\Sigma^-_X)$, so $I$ is sixteen times the signature of $X$, which is
+$\pm1$ for $\OP$ and $\pm2$ for $\Gr$. Hence $2^{\lfloor(m-1)/2\rfloor}$ divides $16$ or $32$. Clifford multiplication by the ten fixed directions of $W$ attains $m=10$.
+
+It remains to construct twelve directions on $X=\Gr$. Let $\beta\in K(X)$ be the pullback of a generator of the reduced group $\widetilde K(S^{16})\cong\ZZ$ under the map that collapses the complement of a
+ball. Choose a tangent vector field with isolated nondegenerate zeros, all inside one ball. Outside the ball Clifford multiplication by the field identifies $\Sigma^+_X$ with $\Sigma^-_X$. On the boundary of the ball the field has
+degree $\chi(X)=6$, and Clifford multiplication by unit vectors represents a generator of $\pi_{15}(U(128))\cong\ZZ$ \cite{AtiyahBottShapiro}. Hence $[\Sigma^+_X]-[\Sigma^-_X]=\pm6\beta$. Regluing $\Sigma^-_X$ over the ball gives a complex bundle $G$ of rank $128$ with
+$[G]=[\Sigma^-_X]\pm3\beta$, with the same sign. Then $2[G]=[\Sigma^+_X]+[\Sigma^-_X]$. Complex bundles of rank at least eight on a space of dimension sixteen are isomorphic if their classes in $K(X)$ agree, so
+$G\oplus G\cong\Sigma^+_X\oplus\Sigma^-_X$. For trivial $W$ this gives
+\[
+  E\cong(\Sigma^+_X\oplus\Sigma^-_X)\otimes\CC^{16}\cong G\otimes\CC^{32}.
+\]
+Identify $\CC^{32}$ with the half-spin space $\Delta^+_{12}$ of $\Spin{12}$, let $c(q):\Delta^+_{12}\to\Delta^-_{12}$ be Clifford multiplication by $q\in\RR^{12}$, and put $F=G\otimes\Delta^-_{12}$ and $A_x(q)=1\otimes c(q)$.
+\end{proof}
+
+The construction for $\Gr$ is topological. The maps $A_x(q)$ are not claimed to be parallel or invariant under the isometries, and they are unrelated to the scalars of Corollary~\ref{cor:count}. The same argument
+fails on $\OP$, whose Euler number is odd. The number $26$ is thus the limit at one point, but it is not attained over either space.

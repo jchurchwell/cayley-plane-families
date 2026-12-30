@@ -1,0 +1,15 @@
+Spin(9) constituents of one spin module: [44, 84, 128]
+Invariant forms by degree: [1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1]
+r | total parity (+,-) | net | first spinor only (+,-) | parallel states
+1 | (0, 0) | 0 | (0, 0) | 0
+2 | (3, 0) | 3 | (2, 1) | 3
+3 | (1001, 1001) | 0 | (1385, 617) | 14
+4 | (784178, 784178) | 0 | (980786, 587570) | 286
+All dimension and equivariant index tests passed.
+Independent curvature test
+Ricci eigenvalue, scalar curvature, |R|^2: 36 576 9216
+r = 2   nonzero Clifford monomials = 0   normalized squared norm = 0
+r = 3   nonzero Clifford monomials = 1584   normalized squared norm = 1152
+r = 4   nonzero Clifford monomials = 3168   normalized squared norm = 2304
+r = 5   nonzero Clifford monomials = 4752   normalized squared norm = 3456
+r = 6   nonzero Clifford monomials = 6336   normalized squared norm = 4608

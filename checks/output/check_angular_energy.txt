@@ -1,0 +1,28 @@
+-Tr_26 (D^2) of the 24 rotations (min,max): 24.0 24.0
+Gram matrix diagonal: True
+theta=0.0000 q=[-0.4082 -0.4082  0.8165]  Yukawa spectrum ok True ; vector squared masses ok True ; sums 1.0000000000000002 1.0000000000000009 1.0000000000000007 1.0000000000000013
+theta=0.2618 q=[-0.5774 -0.2113  0.7887]  Yukawa spectrum ok True ; vector squared masses ok True ; sums 1.0000000000000004 1.0000000000000018 1.0000000000000009 1.0000000000000016
+theta=0.5236 q=[-0.7071 -0.      0.7071]  Yukawa spectrum ok True ; vector squared masses ok True ; sums 0.9999999999999998 0.9999999999999996 0.9999999999999999 0.9999999999999999
+theta=0.3700 q=[-0.6363 -0.1249  0.7612]  Yukawa spectrum ok True ; vector squared masses ok True ; sums 0.9999999999999999 1.0000000000000002 1.0000000000000004 1.0000000000000009
+prod(u+q^2): True
+prod(u+(qi-qj)^2): True
+sum q^6 = R^6/4+3z: True
+Spin(9)          fermion 0.001855413262 gauge -0.002469040762
+midpoint         fermion 0.001906417622 gauge -0.002386857709
+Spin(8), det 0   fermion 0.001961206324 gauge -0.002310351169
+differences 0.000105793062 0.000158689593 sum 0.000264482655
+massive pair M=1,y=1/2,g=1/10: pair -4.6222969e-8 gauge 1.5868959e-8 total -3.0354009e-8
+coupling condition y^6 R^2 = 0.015625  60 g^4 M^2 = 0.006  M > yR/sqrt6 = 0.20412
+monotone: massless fermion, gauge, sum up: [True, True, True]  massive total down: True
+mu independence: sum m^4 at three angles, pair: ['59.0381944444444', '59.0381944444444', '59.0381944444444']
+curvature Spin(9): closed 0.00495712304 integral 0.00495712304  Spin(8): closed -0.00479711207 integral -0.00479711207
+integral formula: 0.997789625204 0.997789625204
+Spin(9)+ d=1.000 |grad d|^2=0.000000 9(1-d^2)=-0.000000 Hessian of d on S25 (incl. two zeros from projection): {-9.0: 9, 0.0: 18}
+Spin(9)- d=-1.000 |grad d|^2=0.000000 9(1-d^2)=-0.000000 Hessian of d on S25 (incl. two zeros from projection): {0.0: 18, 9.0: 9}
+det 0 d=-0.000 |grad d|^2=9.000000 9(1-d^2)=9.000000 Hessian of d on S25 (incl. two zeros from projection): {-5.19615242: 8, 0.0: 11, 5.19615242: 8}
+|grad C|^2/(tr Q^2)^2 on a dense input: 0.16666666666666669
+26 against the long coroot (1,1,0,0): {0: 14, 1: 6, -1: 6} ; i^6 = (-1+0j)
+h^(6) = -48/h**2 , h^(8) = -288/h**4
+leading slope of the pair: y^6/M^2/pi^2 * 1/640 = 1/640: True
+vector slope bound: g^4/(pi^2 R^2) * 3/32  = 3/32: True  ratio 640*3/32 = 60
+20 dimensions: [phi]= 9  6*9=54, 20-54 = -34  [y] = 20-9-19 = -8  y^6 Lambda^14:  -34

@@ -1,0 +1,33 @@
+\begingroup
+\fontsize{9}{10.799999999999999}\selectfont
+\begin{tikzpicture}
+\definecolor{fig112B3C}{RGB}{17,43,60}
+\definecolor{figFFFFFF}{RGB}{255,255,255}
+\definecolor{figDCE6EA}{RGB}{220,230,234}
+\definecolor{fig7B8189}{RGB}{123,129,137}
+\definecolor{fig4D535B}{RGB}{77,83,91}
+\definecolor{figAD4527}{RGB}{173,69,39}
+\definecolor{fig006C70}{RGB}{0,108,112}
+\definecolor{fig7E96A3}{RGB}{126,150,163}
+\begin{axis}[width=227.62204724409449pt,height=177.54519685039369pt,scale only axis=false,axis lines=left,unbounded coords=jump,filter discard warning=false,
+axis background/.style={fill=figFFFFFF,fill opacity=1},axis line style={draw=fig7B8189,line width=0.7528125pt},tick style={draw=fig7B8189},tick label style={text=fig4D535B,font={\fontsize{8.25}{10.5}\selectfont\ifdefined\addfontfeatures\addfontfeatures{Numbers=Monospaced}\fi}},label style={text=fig4D535B},grid=major,grid style={draw=figDCE6EA,line width=0.7528125pt},
+xmin=0,xmax=30,
+xtick={0,10,20,30},xticklabels={{0},{10},{20},{30}},
+ymin=-5,ymax=2,
+ytick={-4,-2,0,2},yticklabels={{\ensuremath{-}4},{\ensuremath{-}2},{0},{2}},
+xlabel={Angle $\theta$ (degrees)},ylabel={Change (units of $10^{-8}$)},
+]
+\addplot+[color=figAD4527,line width=0.90337503589689716pt,draw opacity=1,line cap=butt,line join=miter,miter limit=4,mark=none] table[x=x,y=y] {fig09-b-pane1-series10.dat};
+\addplot+[color=fig006C70,line width=0.90337503589689716pt,draw opacity=1,line cap=butt,line join=miter,miter limit=4,mark=none] table[x=x,y=y] {fig09-b-pane1-series11.dat};
+\addplot+[color=fig112B3C,line width=1.2045000179484486pt,draw opacity=1,line cap=butt,line join=miter,miter limit=4,mark=none] table[x=x,y=y] {fig09-b-pane1-series12.dat};
+\addplot+[color=fig112B3C,line width=1.2045000179484486pt,draw opacity=1,line cap=butt,line join=miter,miter limit=4,only marks,mark size=1.88203125pt,mark=*] table[x=x,y=y] {
+x y
+30 -3.0354009350000002
+};
+\draw[draw=fig7E96A3,line width=0.60225000897422432pt,draw opacity=1] (axis cs:0,0) -- (axis cs:30,0);
+\node[anchor=base east,text=fig112B3C,text opacity=1] at (axis cs:14.5,1) {gauge};
+\node[anchor=base west,text=fig112B3C,text opacity=1] at (axis cs:20.5,-1.8) {total};
+\node[anchor=base east,text=fig112B3C,text opacity=1] at (axis cs:15,-3.2000000000000002) {fermion};
+\end{axis}
+\end{tikzpicture}
+\endgroup

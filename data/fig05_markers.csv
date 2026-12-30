@@ -1,0 +1,11 @@
+flux_k,charge_a,floor_exact,floor_normalized,index_N_mod_2520,status,reason
+-33,33,33,33.000000,243,never attained by a smooth connection,Appendix C.2: equality at k<0 forces k=-1
+-32,32,32,32.000000,384,never attained by a smooth connection,Appendix C.2: equality at k<0 forces k=-1
+-17,17,17,17.000000,699,never attained by a smooth connection,Appendix C.2: equality at k<0 forces k=-1
+-16,16,16,16.000000,768,never attained by a smooth connection,Appendix C.2: equality at k<0 forces k=-1
+-1,1,1,1.000000,3,attained,"canonical connection only, N=3"
+0,0,0,0.000000,0,attained,"flat connection on the trivial bundle, N=0"
+15,-15,225/11,20.454545,675,attainment open,first-order equation of Appendix C.3 unsolved
+16,-16,240/11,21.818182,600,attainment open,first-order equation of Appendix C.3 unsolved
+31,-31,465/11,42.272727,195,attainment open,first-order equation of Appendix C.3 unsolved
+32,-32,480/11,43.636364,48,attainment open,first-order equation of Appendix C.3 unsolved

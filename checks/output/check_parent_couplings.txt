@@ -1,0 +1,17 @@
+ok   signature 3 plus, 11 minus
+ok   one chirality has 64 components
+ok   pairing: transpose rule for all 14 directions
+ok   vector: antisymmetric between two spinors, so the family matrix is symmetric
+ok   three-form: symmetric between two spinors, so the family matrix is alternating
+ok   five-form: antisymmetric between two spinors, so the family matrix is symmetric
+ok   seven-form: symmetric between two spinors, so the family matrix is alternating
+ok   14 + 2002 = 64*63/2 and 364 + 1716 = 64*65/2
+ok   Lorentz scalars in the five-form: {0: 252, 4: 10}, that is 126 + conjugate and a 10
+ok   pieces with 1, 2 or 3 external slots are no scalars
+ok   nine independent local maps between the triples
+ok   ONE five-form alone: up and down matrices are proportional, no mixing
+ok   five entries: one family mixes with nothing
+ok   CP example: -25920, with a real coefficient 0
+ok   control: random pairs with a phase violate CP in 100 % of 1000 cases, so the example is nothing special
+one matrix for all quarks would need m_c/m_t = m_s/m_b; measured about 0.004 to 0.007 against 0.02
+ALL PASS 15

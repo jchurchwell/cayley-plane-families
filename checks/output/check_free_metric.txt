@@ -1,0 +1,5 @@
+1. identity (*): largest relative error 8.2e-16 in 4000 random cases; R - 2a sum (s-1)^2 is never below 1.3e+00
+2. L = -a*(Q - 16)
+   constant rescalings: [{l: 0, x: 1}, {l: 144*a/25, x: 4/5}]
+3. 9+1 relations hold True  second variation {0.4: 9, 1.2: 126, 2.0: 1}  iteration from a random metric ends at 1: 9.9e-324  largest trace 16.0
+3. 5+5 relations hold True  second variation {0.4: 25, 1.2: 110, 2.0: 1}  iteration from a random metric ends at 1: 2.0e-323  largest trace 0.0

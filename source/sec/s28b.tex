@@ -1,0 +1,510 @@
+\cayhead{IX}{SELECTION}
+\section{What would select the plane?}\label{sec:select}
+Every count of three in this paper starts from a choice of the plane or of its Jordan algebra. This
+section asks what could replace that choice. Three results narrow it. None removes it.
+
+\subsection{Two spaces carry the product of the fermions}
+The symmetric square of the particle spinor is $\Sym^2\rep{16}=\rep{10}\oplus\rep{126}$. The first part is a
+product of two spinors with ten outputs. Suppose a hidden space carries a real copy of this product in
+its own tangent directions. Explicitly we ask for three things.
+\begin{enumerate}
+\item At every point the complexified tangent space is identified isometrically with the spinor space
+  $\CC^{16}$, locally and without a preferred choice.
+\item The ten quadratic forms of the product give a ten-plane of forms on the tangent space that does not
+  depend on the identification and is closed under complex conjugation.
+\item Parallel transport of the metric preserves this ten-plane.
+\end{enumerate}
+No Jordan algebra, family number, exceptional group or homogeneous metric is assumed.
+
+\begin{theorem}\label{thm:product}
+A compact, simply connected manifold with these properties is, up to scale, the Cayley plane $\OP$ or the
+Grassmannian $\mathrm{Gr}_2(\HH^4)$ of quaternionic planes in $\HH^4$.
+\end{theorem}
+
+The proof has three steps. The unitary maps that preserve the ten-plane form $U(1)\cdot\Spin{10}$, because $\mathfrak u(1)\oplus\so{10}$ is a
+maximal subalgebra of $\mathfrak u(16)$ and the outer automorphism of $\so{10}$ exchanges $\rep{16}$ and $\repbar{16}$. The ten Clifford
+generators with square $+1$ can be written as real $32\times32$ matrices. Complex conjugation $J$ then commutes with them. It exchanges
+the two chiral halves, because the product of all ten generators has square $-1$. An antiunitary map of one half that preserves the ten-plane is therefore a phase times $gJ$, where $g$ is a product of an odd
+number of unit vectors. The phase does not change the square, which is $g^2$. If it is $\pm1$, then $g$ is up to sign the product of an odd number $t$ of orthonormal
+vectors, the map reflects $t$ of the ten outputs up to a common sign, and $g^2=(-1)^{t(t-1)/2}=(-1)^{(t-1)(t-2)/2}$ for odd $t$. Sixteen real
+directions need the square $+1$ and therefore exist only for $t=1,9$ and $t=5$. The connected symmetry algebras are $\so{9}$ and $\so{5}\oplus\so{5}$. For
+each of them the first Bianchi identity leaves one curvature tensor up to scale. The linear systems have 666
+and 210 unknowns, and exact integer arithmetic gives each a kernel of dimension one
+(\script{check_curvature_kernel.py}). The curvature is thus $R=sR^0$, where the model tensor $R^0$ is determined by the ten-plane and is parallel. It has a nonzero Einstein Ricci tensor, so by
+the second Bianchi identity (Schur's lemma) the function $s$ is constant, and the curvature is parallel. Compactness and simple connectivity together make the scale positive. Both spaces occur in the classification
+of manifolds with a parallel even Clifford structure~\cite{MoroianuSemmelmann2011}, with ranks nine and
+five. Manifolds of the first type are studied in~\cite{r11}.
+
+Both spaces are spin. With the tangent twist of Section~\ref{sec:20} the family number is the Euler
+number, which is three for the plane and six for the Grassmannian. Three is therefore not the only answer
+that the product allows. Simple connectivity matters too. Exchanging a quaternionic plane with its
+orthogonal complement acts freely on the Grassmannian. The quotient has Euler number three but no spin
+structure.
+
+No symmetry of higher order can be used in this way. An isometry that is connected to the identity has the Euler number as
+its Lefschetz number, so it leaves a point fixed when that number is not zero. The isometry group of the plane is
+connected, and that of the Grassmannian has two components. The plane therefore has no free quotient, and a free
+quotient of the Grassmannian has two sheets. There are two of them up to isometry. The space forms of Grassmann manifolds were classified by
+Wolf~\cite{Wolf1963}. One uses the exchange, the other the exchange followed by the
+reversal of one of the four quaternionic axes (\script{check_free_symmetries.py}). Both have Euler number three and no spin
+structure. We continue with the first.
+
+\runin{Three plus three.} The exchange divides the six harmonic forms on the Grassmannian into two triples. The forms of
+degree 0, 8 and 16 in the first triple do not change, and those of degree 4, 8 and 12 in the second change sign. All six
+degrees are even, so all six families have the same handedness, and they are independent. If a plane and its complement
+are identified, one triple is left. To divide a space by a free symmetry in order to reduce the number of families is a
+known method~\cite{CandelasHorowitzStromingerWitten1985}. Two points speak for a closer look here. The product of the two
+spinor factors in $E$ is defined on the quotient, because their signs cancel. The potential with 27 scalars
+discussed below is even, so its solution also exists on the quotient, for scalars that change sign around the
+closed loop. This sign line is part of the geometry. The ten forms of the product are two sets of five, which the
+exchange swaps, and so their determinant changes sign along the loop.
+
+The complex fermion with the tangent twist is also consistent there. Appendix~\ref{app:A} shows that its determinant has
+no local and no global anomaly when only the joint spin structure exists. Grand unification on spacetimes without a spin
+structure uses the same cancellation of signs~\cite{WangWenWitten2019}.
+
+The loop can also break the particle group, as in other models with a space that is not simply
+connected~\cite{CandelasHorowitzStromingerWitten1985}. Let a sign act on four of the ten particle directions around it. It
+splits the $\rep{16}$ into $8+8$ and leaves the 21 generators of $\mathrm{SO}(6)\times\mathrm{SO}(4)$. One half then takes
+the first triple and the other half the second, so three complete families remain. If the $\rep{126}$ has a value along a
+pure spinor that the loop preserves, the 12 generators of the Standard Model are left (\script{check_half_space_spin.py}).
+The $\rep{54}$ of Section~\ref{sec:17} is not needed for this. The algebra of this step is known. Furey and Hughes break
+$\Spin{10}$ to the same 21 generators by requiring invariance under a reflection of the octonions~\cite{FureyHughes2022}, and
+Furey obtains the Standard Model from $\SU{5}$ in the same way~\cite{Furey2023}. Here the reflection becomes a sign on a
+closed loop.
+
+The quantum energy does not favor it. The allowed loops reverse 0, 4 or 8 of the ten directions. They look alike in every
+small region, so the differences of their one-loop energies are finite. With the $\rep{126}$ alone, the order is
+$E_0<E_8<E_4$ for all masses in the potential of Section~\ref{sec:17} without the $\rep{54}$. The complete fermion does not
+contribute. Without masses the gauge fields give $E_4-E_0=10.10\,L^{-4}$ and $E_8-E_0=6.73\,L^{-4}$, where
+$\Ric=36g/L^2$. For the second quotient the numbers are 27.05 and 18.03, and the order was the same at every mass that we
+tried (\script{check_loop_energy.py}).
+
+\runin{Gravity and the halves.} One can also compare a quotient with its own cover, now with gravity and the 27 scalars at
+one loop. The two spaces have different volumes, so we compare energies per hidden volume. Local terms then cancel. With
+the $\rep{54}$ and the $\rep{126}$ and no reversed axis, both quotients have the lower density for all masses in the
+potential of Section~\ref{sec:17} (\script{check_gravity_halves.py}). With four reversed axes and the $\rep{126}$ alone,
+the cover is lower when the two mass parameters are one. This does not explain three families. A boson that keeps its sign
+around the loop always lowers the density of a quotient, whatever the number of families. The total vacuum energies of two
+different volumes cannot be compared without a further condition on the vacuum energy, and we know of no process that
+leads from one space to the other.
+
+The two quotients also differ in their lowest waves. The first positive eigenvalue of the Laplacian on functions is
+$57.6\,L^{-2}$ on the Grassmannian, with 27 functions. The first quotient keeps none of them and starts at $86.4\,L^{-2}$.
+The second keeps 12 and starts at $57.6\,L^{-2}$. A larger gap is therefore not a property of three families.
+
+Each quotient $Y$ also carries a half unit that its cover does not have. Let $\alpha$ be the class of the sign line in
+$H^1(Y;\mathbb Z_2)$. The integral group $H^4(Y;\mathbb Z)$ is $\mathbb Z_2$, its generator $z$ reduces to $\alpha^4$, and
+$p_1(TY)=z$. Real four-form fluxes therefore vanish, but in the symmetric metric $z$ has the phase $-1$ on a
+three-cycle. If a loop reverses $m=0,4,8$ particle directions, the flat bundle $W_m$ of the $\rep{10}$ has the spin class
+$q_1(W_m)=\binom m4z$, and
+\[
+  q_1(TY\oplus TY\oplus W_m)=\bigl(1+\tbinom m4\bigr)z,\qquad q_1\bigl((TY\oplus W_m)-TY\bigr)=\tbinom m4z.
+\]
+The first class vanishes only for $m=4$, and the second only for $m=0$ and $m=8$. The action used here requires neither
+condition: with $m=0$ the complete fermion exists and its anomaly test is passed. In the Green--Schwarz mechanism the
+difference appears. So the half unit does not select the loop that gives the Standard Model unless there is a physical
+reason for the sum. The cover satisfies both conditions, hence neither would explain the quotient.
+
+In degree eight the two quotients differ: $\alpha^8\neq0$ on the first and $\alpha^8=0$ on the second. Since $\alpha$ is the only
+nonzero class of degree one, they are not homotopy equivalent (\script{check_half_phase.py}).
+
+\runin{Comparison with a heterotic model.} Bouchard and Donagi obtain the same net matter from a bundle of index six on a
+Calabi--Yau threefold, divided by a free symmetry of order two~\cite{BouchardDonagi2005}. The split into $3+3$ and the loop
+with four reversed particle axes are the same. Any model with three families of this kind has the same net list, so the
+agreement does not make the two theories equivalent. The loops are also different. On both quotients $Y$ the class $\alpha$ has
+$\alpha^3\neq0$. On the threefold $\alpha^2\neq0$ and $\alpha^3=0$. The published action on the two elliptic
+surfaces~\cite{DonagiOvrutPantevWaldram2000} gives a line bundle $M$ on the cover whose norm is the complex sign line. With
+$\pi$ the covering map and $\pi^*\alpha=0$, the projection formula gives $\alpha^3=\pi_!(\pi^*\alpha\,c_1(M))=0$. Hence no map
+from $Y$ to the threefold carries one cover to the other. Dualities of the full quantum theories are not tested by this.
+
+\runin{Masses from the shape.} The action used here has no coupling that gives the families a mass. One can ask what the
+geometry would give if such a coupling were added. An ordinary scalar wave gives zero in the symmetric metric, because its
+overlap with one form of each triple is constant and changes sign. If a parallel form that changes sign is inserted by
+Clifford multiplication, there is one choice, up to scale, in each of the degrees 4, 8 and 12. The three masses are then in
+the ratios
+\[
+  2:5:10\ \ (\text{degree }4),\qquad 0:5:7\ \ (\text{degree }8),\qquad 2:5:10\ \ (\text{degree }12)
+\]
+(\script{check_same_families.py}). The measured charged leptons have about $0.003:0.6:10$. All such insertions are also diagonal
+in the same basis, so there is no quark mixing if both quark sectors use them. A pure insertion is therefore excluded as a
+complete description. Sums of the three give any three masses, and more general operators give any mass matrix. So the ratios
+test an added coupling and are not a prediction of the model.
+
+\runin{What the parent symmetry fixes.} Two equal spinors of $\Spin{3,11}$ couple antisymmetrically to a vector or to a
+five-form, $2016=14+2002$. The parts of the five-form without a preferred direction of spacetime are one $\rep{10}$ and the
+$\rep{126}$ with its conjugate. These are the two fields of the well studied small models of fermion
+masses~\cite{BabuBajcSaad2016}, so one parent field contains both. The symmetry fixes how the particle indices are
+contracted. It does not fix the families: between the two triples nine real couplings are allowed for each such channel,
+if a further sign line is added for the Higgs field. A single real five-form with one common profile has one family matrix.
+The up and down quarks then line up, there is no mixing, and this case is excluded. Two independent matrices can give
+mixing of three families and CP violation. Nothing here predicts a mass (\script{check_parent_couplings.py}).
+
+\runin{A test that this kind of coupling fails.} The hidden Hodge star can supply the second matrix: with
+$S=\diag(1,-1,1)$ on each triple, the rule $B=SAS$ is allowed and gives mixing. Two different scalar waves are not enough
+for this. The coupling itself must vary over the hidden space, and the action used here contains no such term. The masses
+then test the rule. Let $U$, $D$ and $E$ be the matrices of the up quarks, the down quarks and the charged leptons. One
+real $\rep{10}$ and one $\rep{126}$, each with one wave, give
+\[
+  U=rA+xB,\qquad D=A+yB,\qquad E=A-3yB,\qquad\abs r=1 .
+\]
+Write $t,c$ and $b,s$ and $\tau,\mu$ for the two largest singular values of $U$, $D$ and $E$, and $V$ for the quark mixing
+matrix. If $t>b$, then for arbitrary complex $A$ and $B$
+\[
+  \mu\le p+\frac{b+\tau}{t-b}\,(c+p),\qquad p^2=s^2+(b^2-s^2)\bigl(\abs{V_{cb}}^2+\abs{V_{ub}}^2\bigr).
+\]
+Indeed $E-D=z(U-rD)$ for a number $z$ with $\abs z\le(b+\tau)/(t-b)$. Let $P$ project onto the plane perpendicular to the
+top direction of $U$. Then $\norm{PU}=c$, $\norm{PD}\le p$, and $\mu\le\norm{PE}$ since $E-PE$ has rank at most one. With the
+values of~\cite{BabuBajcSaad2016} at $2\cdot10^{16}$~GeV the right side is $63.6$~MeV, and a numerical maximum over all such
+matrices is $61.3$~MeV. The muon needs $99.4$~MeV. That a real $\rep{10}$ with one $\rep{126}$ is not realistic was
+known~\cite{BajcMelfoSenjanovicVissani2005,BabuBajcSaad2016}. The inequality shows that no choice of the two family
+matrices, and so no rule that relates them, repairs it at that scale. The limit weakens at lower scales and does not exclude
+the relation below about $10^5$~GeV if only the known particles contribute. It says nothing about the number of families.
+
+The relation changes if each particle representation has two waves. With two free matrices in the $\rep{126}$ all masses
+and mixings of the quarks and charged leptons can be matched, and nothing is predicted. With the star rule in both
+representations and a real matrix, 14 real numbers remain for 13 measured ones, and the count misleads. Take $U$, $D$ and $E$
+each as a complex combination of one matrix $A$ and $SAS$, where $A$ may even be complex. No such triple has the values of~\cite{BabuBajcSaad2016} at
+$2\cdot10^{16}$~GeV, nor any values that differ from them by up to one percent each. Appendix~J.3 gives the proof. An explicit
+choice misses no value by more than $12.6$ percent, and what lies between these two numbers is open. The published errors are
+larger than one percent for the light quarks. Measured in these errors, the best fit found has $\chi^2=46.7$. It matches
+twelve values and gives a down quark of $0.39$~MeV instead of $1.14\pm0.11$~MeV. This last statement rests on local searches.
+More Higgs fields change nothing as long as they use the same two matrices. A partner that also conjugates $A$ and corrections
+from heavy particles are not included (\script{check_mass_limit.py}, \script{check_two_wave_limit.py}).
+
+The star can also act on one side only, which gives a third matrix $\tfrac12(SA+AS)$ from the same $A$. Suppose each of the three
+contributions, one from the $\rep{10}$ and two from the $\rep{126}$, has the form $XAX$ with $X=\xi+\eta S$, one real $A$ and its own
+complex $\xi,\eta$. Then all 13 values can be matched exactly. This is not a prediction: 16 real numbers enter, and near the solution all 13
+values can be changed independently. The form $XAX$ is a choice that no field equation here requires
+(\script{check_third_matrix.py}).
+
+The geometry offers one natural choice of $A$. The space has a single invariant four-form, up to a factor, and it is odd under the
+quotient map. Clifford multiplication by it takes the three even parallel forms to the three odd ones, with factors in the ratio
+$2:5:10$. In a suitable basis $A$, $SAS$ and $SA+AS$ are then all diagonal, so two masses in every sector have the ratio $5$, or both vanish, and
+the quarks do not mix. The closest pair in the data, the tau and the muon, has the ratio $17$. This rules out that choice and not
+the space, since other invariant local operators can give any real $A$.
+
+The same matrices say something about neutrinos. With the usual factor $-3$ their Dirac matrix is $N=\overline{3D+E}-3U$. At
+$2\cdot10^{16}$~GeV its largest singular value is therefore at least $3m_t-3m_b-m_\tau>216$~GeV, and the other two are at most
+$3m_c+3m_b+m_\tau<5.5$~GeV. The observed masses need an additional heavy Majorana matrix. The interaction used here is odd under
+the quotient map and does not contain one, so the matrix and the mixing of the leptons are not predicted
+(\script{check_geometric_seed.py}).
+
+Suppose such a matrix is added by hand. At the exact fit above, equal heavy masses give a ratio of the two splittings of squared masses near
+$2\cdot10^{-13}$ and $\theta_{13}=0.44^\circ$. The measured values are near $0.03$ and $8.6^\circ$~\cite{r14}. A real heavy matrix with masses
+in the ratio $1:89:30130$, found by a search, reproduces that ratio and all three angles. So a free heavy matrix can be matched to the data
+and predicts nothing. These numbers use one fit and leave out the change with energy
+(\script{check_heavy_neutrinos.py}).
+
+The absence of a heavy mass is protected in the four-dimensional theory of the light fields. If all scalars couple only one left-handed and
+one conjugate right-handed fermion field, then multiplying the first by $i$ and the second by $-i$ changes no term, and ordinary quantum
+corrections cannot create a heavy mass. The assumed symmetries of the full model do allow a second coupling that is even under the
+quotient map. It leaves the charged matrices unchanged at leading order, and its strength is free. So the model excludes
+a heavy mass or leaves its size open, depending on which couplings are admitted.
+
+Furey and Hughes propose that mass terms come only from non-degenerate trilinear forms~\cite{FureyHughes2025}. Applied to one
+pair of families, this restricts the kinds of Higgs fields and leaves all nine family couplings free. Applied to three families
+at once, it allows no coupling: for any matrix $M\in\RR^{3\times3}$ and any $r\neq0$ there is an $l\neq0$ orthogonal to $Mr$, and the
+form then vanishes for every Higgs value. So the rule does not fix the masses here.
+
+None of this requires the identification. Every solution of the local equations on the quotient lifts to the Grassmannian,
+where it has six families. The quotient allows three families and does not explain them.
+
+\subsection{What removes the count of six}
+The two spaces differ in how the product knows lengths. In the plane the metric is one of the ten forms, so
+the product of a unit direction with itself never vanishes. In the Grassmannian all ten forms are trace
+free, and some directions have product zero with themselves. The rule that \emph{the product of a hidden
+direction with itself determines its length} leaves the plane alone, and the Jordan product can then be
+rebuilt from the ten forms.
+
+The rule refers to the $\rep{10}$. With the $\rep{126}$ in its place it excludes neither space, because the
+$\rep{126}$ part of the product of a direction with itself never vanishes and fixes the length in both. What
+changes is the place of the metric. It lies entirely in the $\rep{10}$ for the plane and entirely in the
+$\rep{126}$ for the Grassmannian. There is a reason to look at the $\rep{10}$ first. The gravitational connection of the parent theory couples to the
+fermions through one vector index~\cite[Eq.~(17)]{r8}, and that coupling contains the $\rep{10}$ only. This is a
+motivation and not a proof. Models with $\Spin{10}$ use both parts. If products of different directions are
+also allowed, each of the two spaces recovers its metric.
+
+\subsection{The field equations select the target, not the plane}
+Consider the map energy $U_P$ of Section~\ref{sec:18} with $\sigma=36$, $0<\eta\leq18$ and $\Lambda=0$.
+Leave the hidden metric and the map free. The target $(Z,h)$ is a closed connected manifold of dimension
+sixteen with $\Ric_h=36h$ and nonnegative sectional curvature. All other fields are at rest and contribute
+no stress.
+
+\begin{theorem}\label{thm:rigid}
+Let $e^{2A(y)}g_4+g(y)$ be a smooth solution on a closed connected $X^{16}$ with an Einstein exterior,
+$\Ric(g_4)=\ell g_4$. Then $\ell\geq0$. If $\ell=0$, the warp factor $A$ is constant and the map
+$P:(X,g)\to(Z,h)$ is a Riemannian covering.
+\end{theorem}
+
+For a simply connected target the hidden space is thus the target itself, with its own metric. We did not
+assume that $g$ is Einstein, that $P$ has full rank or that $X$ has the topology of $Z$. For the proof put $a=\eta/18$,
+$K=(1-a)I+aB$ and $P_i=\mathrm dP(e_i)$ in an orthonormal frame of $g$. The map equation says that $K\,\mathrm dP$
+has no divergence in the measure $e^{4A}\dvol_g$, and $\mathrm dP$ is closed. The weighted Weitzenb\"ock identity
+therefore gives
+\[
+\begin{aligned}
+  0=\int_Xe^{4A}\Bigl[&\textstyle\sum_{i,j}\inner{K\nabla_{\!i}P_j}{\nabla_{\!i}P_j}+\tfrac a2\abs{\nabla B}^2
+  +\sum_i\inner{KP_i}{\mathrm dP\bigl(({\Ric_g}-4\nabla^2A)e_i\bigr)}\\
+  &\textstyle-\sum_{i,j}\inner{KP_i}{R^h(P_i,P_j)P_j}\Bigr]\dvol_g .
+\end{aligned}
+\]
+Here $R^h$ is the curvature of the target, with $\inner{R^h(u,v)v}{u}\geq0$. The program
+\script{check_rigidity.py} tests the identity on a curved torus mapped to an ellipsoid. The trace-reversed
+Einstein equation is
+\[
+  {\Ric_g}-4\nabla^2A=36\,\mathrm dP^{\,t}K\,\mathrm dP+Lg+4\,\mathrm dA\otimes\mathrm dA,\qquad
+  L=a\bigl(16-\tr B^2\bigr),
+\]
+in the internal directions, and $L=\ell e^{-2A}-\Delta A-4\abs{\nabla A}^2$ with $\Delta=\divg\nabla$ in the
+external ones. Hence $\int_Xe^{4A}L\,\dvol_g=\ell\int_Xe^{2A}\,\dvol_g$. In a singular frame of $P$ write $s_i$ for
+the eigenvalues of $B$, $\kappa_{ij}\geq0$ for the sectional curvatures of the target and
+$v_i=s_i(1-a+as_i)$. The terms without derivatives of $\mathrm dP$ and $A$ combine to $-2L$ plus
+\[
+  \sum_{i<j}\bigl[\kappa_{ij}+a(s_i+s_j)\bigr](s_i-s_j)(v_i-v_j)
+  +a\sum_i(s_i-1)^2\bigl[2+(20-16a)s_i+20as_i^2\bigr]\;\geq\;0 .
+\]
+The derivative terms are nonnegative, and so is $4\inner{K\,\mathrm dP(\nabla A)}{\mathrm dP(\nabla A)}$ from the last
+term of the Einstein equation. Therefore
+\begin{equation}\label{eq:rigid}
+  \ell\int_Xe^{2A}\,\dvol_g\;\geq\;a\int_Xe^{4A}\sum_i(s_i-1)^2\,\dvol_g .
+\end{equation}
+At $\ell=0$ every $s_i$ equals one, so $P$ is a local isometry, and the term with $\nabla A$ makes $A$ constant.
+
+The mechanism is known. Extra dimensions held by a scalar map into a second copy of the space were studied
+in~\cite{GellMannZwiebach1984,OmeroPercacci1980}. Without the quartic term ($\eta=0$) the size stays free.
+DeTurck and Koiso proved that on a compact Einstein manifold with positive Ricci curvature and nonnegative sectional curvature the Ricci
+tensor determines the Levi-Civita connection~\cite{DeTurckKoiso1984}. The statement here adds the warp factor,
+the quartic map term, maps that may lose rank and a free topology.
+
+The theorem holds for every target with the stated curvature. The target $\OP$ gives three families, and
+$\mathrm{Gr}_2(\HH^4)$ gives six. The choice has moved from the hidden space to the target. The curved exterior
+$\ell>0$ is not covered: at $\eta=9$ the same equations also have a solution with inverse size $x=4/5$ and
+$\ell=72/25$. The limit of Section~\ref{sec:20} applies here too. Relative to the gravitational cone, short waves
+of the map have squared speeds $1+\eta/18$ and $1+\eta/9$ in the hidden directions. Appendix~\ref{app:I} gives
+energy laws with a stable size and without fast waves. For them the conclusion holds without a warp factor. With one it is open.
+
+\subsection{What a count of flat scalars would do}
+The map model prescribes a curved target. The ambient action of Section~\ref{sec:20} has instead a field $Q$
+with 26 real components and a flat kinetic metric. For this action the number of components decides between
+the two spaces.
+
+\begin{theorem}\label{thm:ten}
+No nonempty open subset of $\mathrm{Gr}_2(\HH^4)$ with its symmetric metric, at any scale, has a smooth
+isometric immersion into $\RR^{26}$.
+\end{theorem}
+
+In $\RR^{27}$ the whole space has one, given by its projectors. For the plane the least dimension is 26, also
+locally~\cite{AgaokaKaneda2004}. A survey table of known bounds~\cite[p.~21]{Agaoka2017} leaves 26 or 27 for this
+Grassmannian. The kernel argument that we use is due to Agaoka and Kaneda~\cite{AgaokaKaneda1984}. We do not
+know whether the step that excludes 26 is already in the literature.
+
+\begin{proof}
+Write tangent vectors as quaternionic $2\times2$ matrices. Up to scale the curvature is
+$R(A,B)X=(AB^*-BA^*)X-X(A^*B-B^*A)$. The second fundamental form $h_0$ of the immersion into $\RR^{27}$ spans
+eleven normal directions. Suppose that a symmetric form $h$ solves the Gauss equation with at most ten. For
+$X=U\diag(x_1,x_2)V$ with $x_1>x_2>0$ and unitary $U,V$, the kernel $N$ of $h(X,\cdot)$ has dimension at least
+six, and the Gauss equation gives $R(N,N)X=0$.
+
+We claim that $N=UD_0V$, where $D_0$ consists of the matrices $\diag(a,d)$ with imaginary $a,d$. Take $U=V=1$.
+For $A,B\in N$ the matrices $AB^*-BA^*$ and $A^*B-B^*A$ are then diagonal and equal. Give $A$ the rows $(a,b)$ and
+$(\bar c,d)$, and let $N_0\subset N$ be the diagonal members. On $N_0$ the entries $a$ are all imaginary or
+all on one real line, and so are the entries $d$. If $N=N_0$, dimension six forces $N=D_0$. If $0\ne N_0\ne N$,
+then $ac=b\bar d$ and $\bar ab=cd$ for all $\diag(a,d)$ in $N_0$ and all pairs $(b,c)$ that occur in $N$. Hence
+$\abs a=\abs d$ and $\abs b=\abs c$, so $\dim N_0\le3$ and $\dim N/N_0\le4$. Two independent members of $N_0$
+confine $b$ to a real two-plane. In both cases $\dim N\le5$. If $N_0=0$, the members with imaginary $a$ and $d$
+form a subspace of dimension at least four. On it $b\wedge b'=c\wedge c'$, so $c=b$ throughout or $c=-b$
+throughout, and the off-diagonal condition gives $a=d=0$. On this subspace $b$ takes all values, so its dimension is four, and from any member of $N$ one can subtract an element of it to reach $b=0$. The diagonal condition with all members of the subspace then
+gives $\mathrm{Im}(b'\bar c)=0$ for all $b'$, so $c=0$. The result is diagonal and lies in $N_0=0$. Hence $\dim N=4$, a contradiction. This proves the claim.
+
+Fix an imaginary unit $i$. The path $X(t)=U\diag(x_1e^{it},x_2e^{it})V$ has $X'(t)$ in the kernel of
+$h(X(t),\cdot)$. Hence $h(X(t),X(t))$ is constant. With $Z=X'(0)=X(\pi/2)$ this gives $h(X,Z)=0$ and
+$h(X,X)=h(Z,Z)$, so $\abs{h(X,X)}^2=\inner{R(X,Z)Z}{X}=\abs{h_0(X,X)}^2$. By density this holds for every $X$. The
+Gauss equation makes $\inner{h(A,B)}{h(C,D)}-\inner{h_0(A,B)}{h_0(C,D)}$ symmetric in all four arguments, so it
+vanishes. Then $h$ spans as many normal directions as $h_0$, which is eleven. This is a contradiction.
+\end{proof}
+
+The program \script{check_ten.py} tests the claim by random search and fits the Gauss equation numerically.
+
+\runin{Consequence for the ambient action.} Take $m$ real scalars with a flat kinetic metric and the energy
+$\tfrac\sigma2\tr B+\tfrac\eta2(\tr B^2-2\tr B+16)+U(Q)$ with $\sigma>2\eta\ge0$ and any $U$. Other fields are at
+rest. Let $X$ be the plane or the Grassmannian with its symmetric metric $g$. On a product with $\Ric(g_4)=\ell g_4$ and $\Ric_g=\rho g$ the Einstein equation requires
+$(\sigma-2\eta)s+2\eta s^2=\rho-\ell$ for every eigenvalue $s$ of $B$. The left side increases with $s$. For
+$\ell<\rho$ all eigenvalues are therefore equal, and $Q/\sqrt s$ is an isometric immersion into $\RR^m$. With
+$m=26$ the Grassmannian is excluded without the rule about lengths, and the plane is a solution
+(Section~\ref{sec:20}). With $m=27$ both spaces are solutions for suitable $U$, and with $m=25$ neither is. The two
+laws without fast waves in Appendix~\ref{app:I} also force equal eigenvalues, so the count is the same for them. A small smooth warp of the excluded product does not help either.
+
+\runin{Small warps.} Let $e^{2A}g_4+g$ be solutions with 26 scalars on the Grassmannian, and let $\ell$, $A$ and $g$ approach the values of the excluded product, with four derivatives. The internal
+Einstein equation gives $(\sigma-2\eta)B+2\eta B^2$ in terms of $\Ric_g$, $A$ with its first two derivatives and $\ell$. The left side is an increasing function of $B$, so $B$ approaches $sI$ with two derivatives. The metric
+$gB$ that $Q$ induces then approaches $sg$ in the same sense, and its curvature tensor approaches the symmetric one. This is impossible by the following statement: the curvature tensor $R$ of the
+Grassmannian is not a limit of tensors $R_n$ given by symmetric forms $h_n$ with ten normal directions. If the $h_n$ are bounded, a subsequence converges to a form that solves the Gauss equation
+for $R$, against Theorem~\ref{thm:ten}. Otherwise pass to a subsequence with $\norm{h_n}\to\infty$ and $h_n/\norm{h_n}\to H$ with $\norm H=1$. The Gauss tensor of $H$ is zero. For
+$X=U\diag(x_1,x_2)V$ as in the proof above choose six-planes in the kernels of $h_n(X,\cdot)$, and let $N$ be a limit of them. Then $R(N,N)X=0$ and $H(X,N)=0$. By the claim in that proof $N=UD_0V$. The
+path $X(t)$ now gives $H(X,Z)=0$ and $H(X,X)=H(Z,Z)$, and $\abs{H(X,X)}^2=0$ because the Gauss tensor of $H$ vanishes. By density and polarization $H=0$, a contradiction. Large warps are open.
+
+\runin{What the count leaves open.} One assumption has been replaced by another. The number 26 was chosen
+because it is the dimension of the traceless part of the Albert algebra. The ten-plane of
+Theorem~\ref{thm:product} is still needed. A round $S^{16}$ requires only 17 flat scalars, solves the same
+equations for a suitable $U$ and has two families. The scalars must also have a flat kinetic metric, since a
+map into a curved target admits six. Nor does the number 26 follow from the sum $16+10$ of the tangent and
+particle directions. If $W$ is the normal bundle of the plane in $\RR^{26}$, then $TX\oplus W$ is trivial and the
+net number of chiral fermions is $4096\,\Ahat(\OP)=0$.
+
+\subsection{Neither the fermions nor stability fix the count}
+The twist $E=\Deltaplus(TX\oplus W)$ of Section~\ref{sec:20} has 4,096 complex components, and it is tempting to
+look for the 26 there. Suppose that $m$ scalar directions act on $E$ without a zero mode. This means a family of
+matrices $A_x(q):E_x\to F_x$, linear in $q\in\RR^m$ and continuous in $x\in X$, that is invertible for every
+$q\neq0$. The bundle $F$ is arbitrary, and the particle forces are ignored.
+
+\begin{proposition}\label{prop:axes}
+At a single point of $X$ such a family exists exactly for $m\leq26$. Over the whole of $X$, with $W$ trivial, it
+requires $m\leq10$ on $\OP$ and $m\leq12$ on $\mathrm{Gr}_2(\HH^4)$. Both values are reached.
+\end{proposition}
+
+\begin{proof}
+The first statement is a theorem of Adams, Lax and Phillips~\cite{AdamsLaxPhillips1965}: complex matrices of size
+$2^b$ times an odd number allow at most $2b+2$ directions, and here $b=12$. For the second let $\lambda$ be the
+complexified tautological line bundle of $\RR P^{m-1}$. One fixed $q$ gives $F\cong E$. Varying $q$ over the unit
+sphere gives $E\otimes\lambda\cong F$ on $X\times\RR P^{m-1}$, because $A_x(-q)=-A_x(q)$. The Dirac operator of $X$
+twisted by $E\otimes\lambda$ is a family over $\RR P^{m-1}$. Its index~\cite{AtiyahSinger1971} obeys
+$I\,(\lambda-1)=0$ with $I=\int_X\Ahat(TX)\ch(E)$. The class $\lambda-1$ has order $2^{\lfloor(m-1)/2\rfloor}$ in complex
+$K$-theory~\cite{Adams1962}, so this power of two divides $I$. The two chiral halves of $E$ enter $I$ with the same
+sign, and $I=16\int_X\Ahat(TX)\ch(\Sigma_X^+\oplus\Sigma_X^-)$ is sixteen times the signature of $X$. The
+signatures are one and two up to sign, so $I$ is 16 on the plane and 32 on the Grassmannian. Clifford
+multiplication by the ten fixed directions of $W$ reaches ten.
+
+On the Grassmannian take a tangent vector field with nondegenerate zeros, all inside one ball. Outside the ball Clifford multiplication by the field
+identifies $\Sigma_X^+$ with $\Sigma_X^-$. On the boundary the field has degree $\chi(X)=6$. Hence
+$[\Sigma_X^+]-[\Sigma_X^-]=\pm6\beta$ in $K(X)$, where $\beta$ comes from a generator of the reduced $K$-group of $S^{16}$~\cite{AtiyahBottShapiro1964}. Regluing
+$\Sigma_X^-$ over the ball gives a bundle $G$ of rank 128 with $[G]=[\Sigma_X^-]\pm3\beta$, so $2[G]=[\Sigma_X^+]+[\Sigma_X^-]$. In this rank
+equal classes mean isomorphic bundles. Therefore $E\cong(\Sigma_X^+\oplus\Sigma_X^-)\otimes\CC^{16}\cong G\otimes\CC^{32}$, and Clifford multiplication from
+one half-spin space of $\Spin{12}$ to the other acts on $\CC^{32}$ with twelve directions. The Euler number of the plane is odd, so the argument
+fails there.
+\end{proof}
+
+The number 26 is thus the sharp limit at one point, but 26 fixed
+directions cannot act in this way at every point of either space. The fermions do not supply the number of scalar
+fields.
+
+\runin{Six families with 27 scalars.} Keep the gravity, the fermions and the derivative terms of the ambient action
+with $\sigma=36$, $\eta=9$, $\Lambda=0$. Let $Q$ be a traceless Hermitian quaternionic $4\times4$ matrix with
+$\abs Q^2=\tfrac12\Real\tr Q^2$. It has 27 real components. For $\beta>0$ take the potential
+\[
+  U(Q)=\tfrac{9\beta}{10}\bigl|Q^2-\tfrac5{36}I\bigr|^2-\tfrac{5184}5\bigl(\abs Q^2-\tfrac5{18}\bigr),
+\]
+which is bounded below. Let $P$ be the projector onto a quaternionic plane. The field $Q=\tfrac{\sqrt5}3(P-\tfrac12I)$ on
+$\mathrm{Gr}_2(\HH^4)$ with the metric that it induces has $B=I$, $\Ric_g=36g$ and $\Delta Q=-\tfrac{288}5Q$. It
+solves all field equations with a flat exterior, uses all 27 components and has six families.
+
+For linear stability let $h$ be the disturbance of the hidden metric in coordinates that follow the map, $N$ the
+disturbance of $Q$ normal to the image, $\nabla^\perp$ the normal covariant derivative, and $\Acal$ the shape operator of $N$. The result rests on the
+reduction of the gravitational constraints in Appendix~\ref{app:I}.3. This reduction uses only the Einstein condition,
+nonnegative parallel curvature and the absence of harmonic one-forms, and $N$ does not enter the constraints. The second variation of the
+static energy is then the nonnegative form of the map model at $\eta=0$ plus the integral of
+\[
+  9\abs{h+6\Acal}^2+36\abs{\nabla^\perp N}^2+\bigl(\beta-\tfrac{10368}5\bigr)\abs N^2-252\abs{\Acal}^2,
+  \qquad\abs{\Acal}^2\leq\tfrac{288}5\abs N^2.
+\]
+It is positive for $\beta>82944/5$. At that value a joint change of size and amplitude becomes massless, and below it
+the change grows. The plane passes the same test with 26 components. There
+$U=\tfrac\beta2\abs{Q^2-\tfrac13Q-\tfrac29I}^2-864(\abs Q^2-\tfrac13)$ supports $Q=p-\tfrac13I$, and $\beta>13824$
+suffices. The fast waves of Section~\ref{sec:20} occur in both cases. The program \script{check_scalar_count.py}
+checks the matrices, the index bounds, both solutions and both thresholds.
+
+Linear stability therefore does not select three, and the rest of the action does not fix the number 26. Beyond
+small disturbances neither vacuum is absolutely stable: at $Q=0$ the curvature of a shrinking hidden space lowers the
+four-dimensional potential like $-288x^9$, without limit. The two thresholds do not favor the plane either. They belong
+to the same number $\beta$ in two different potentials. In terms of $s=\abs Q^2/\abs{Q_0}^2$, where $Q_0$ is the vacuum
+field, both read $U_{ss}>1152$ at $s=1$.
+
+No other energy law and no other force on the size alone makes these vacua the lowest state. Keep the size and let $Q$ be
+constant, equal to the vacuum field at one point. The potential $U(Q)$ is the same and the gradients are gone. Let $F(u)$
+be the gradient energy at $B=u$. The four-dimensional potential is then lower by $\int_0^1F'(u)\,du$, which is positive if
+gradients cost energy. It is 216 for the present law and about 225 for the determinant law of Appendix~\ref{app:I}. The
+field can be deformed to a constant because its target is a flat space. The flat target that gives the count of 26 a
+meaning therefore also rules out absolute stability. This compares energies. It does not show that the vacuum decays, or
+how fast.
+
+\runin{A negative result on lifetimes.} We looked for a difference in the decay of the two vacua and found none that
+can be trusted. Take the determinant law with the same stiffness $K=U_{ss}$ at $s=1$ on both spaces, and let only the
+size and the amplitude of the field vary. The lowest pass out of the vacuum is lower for the plane at $K=1250$ and lower
+for the Grassmannian at $K=1440$. Just above the threshold, at $K=1156$, the equations of tunnelling with
+gravity~\cite{ColemanDeLuccia1980} have numerical solutions for both spaces, in which the hidden space contracts. The
+exponent is 6 percent smaller for the plane. If the potential of the plane is changed so that both agree along the whole
+amplitude, the exponent of the plane is 0.35 percent larger. The order thus depends on a choice that the model does not
+make. No lifetime follows from these numbers. The hidden length, the prefactor and the leading channel are unknown, and at
+$K=1250$ and $K=1440$ we have no such solution. A decay of the scalar field alone would not change the number of families
+either, because for the geometric twist that number is the Euler number of the hidden space. The program
+\script{check_decay.py} gives the numbers.
+
+\runin{A condition that gives 26.} Take the determinant law of Appendix~\ref{app:I} on static products without a warp
+factor, with $\Ric_g=36g$ and a flat exterior, and let the potential be a polynomial of degree at most four on $\RR^m$.
+Suppose first that it depends on $\abs Q$ alone. The field equations then make $\abs Q^2=1/u$ constant, and
+$u\geq\tfrac{12}5$. For a unit vector $v$ put $f=v\cdot Q$, move $Q$ with the velocity $v-ufQ$, which keeps its length,
+and replace $g$ by $e^{-24ft/5}g$. Together with a change of the hidden coordinates this disturbance obeys the linear
+constraints of gravity. The second derivatives of the static energy, summed over an orthonormal basis of vectors $v$,
+give per unit volume
+\[
+  -576\Bigl[(m-17)\,u+\bigl(u-\tfrac{12}5\bigr)\bigl(13u+\tfrac{12}5\bigr)/u\Bigr].
+\]
+This is negative unless $m=17$ and $X$ is the round sphere. A stable product on any other $X$ thus needs a potential that
+distinguishes directions.
+
+Now suppose in addition that the symmetry group of the potential in $O(m)$ allows only one quartic polynomial, $\abs
+Q^4$. Then the potential contains a cubic form $C\neq0$ that is harmonic and has $\abs{\nabla C}^2$ proportional to $\abs
+Q^4$. By a theorem of Cartan, extended by Tkachev~\cite{Tkachev2010}, such forms exist for $m\geq3$ only in the
+dimensions 5, 8, 14 and 26, and $m\geq17$ leaves 26. The same relation defines the $F_4$ family of
+Cvitanovi\'c~\cite[Ch.~19]{Cvitanovic2008}. The round sphere, with $m=17$ and two families, also satisfies the condition
+and has to be excluded by the product of Theorem~\ref{thm:product}. We know of no physical reason for a single quartic
+polynomial. The six-family solution with 27 scalars does not satisfy it, and nothing else in the model forbids that
+solution. If the potential must be even in $Q$, the plane in its standard position is unstable, while the
+Grassmannian can be stable. The program \script{check_radial.py} checks the formula, also numerically on a product of two spheres.
+
+\runin{Quantum corrections do not supply the condition.} With $s=\abs Q^2$ and $A=\abs{Q^2-\tfrac12sI}^2$ the potential
+of the Grassmannian can be written $a(s-\tfrac5{18})^2+bA-\tfrac{5184}5(s-\tfrac5{18})$. The two strengths are
+independent: the same solution is linearly stable for all $a>7464.96$ and $b>5963.85$, and the choice above is $b=2a$. We
+computed the scalar and metric fluctuations at one loop around a constant field, in harmonic gauge, in the variables $Q$
+and at high momentum. For no ratio of $a$ to $b\neq0$ is the quartic term reproduced up to a factor. In the example with 26
+scalars the quartic term is reproduced, because $F_4$ has only one quartic invariant, but a new term of degree six
+appears. If one demands that the quartic term keep its form at every momentum, then it depends on $\abs Q$ alone, and a
+cubic term, if there is one, is again the exceptional one with $m=26$. This demand is a further assumption. An effective
+theory can contain all terms that its symmetry allows, and the form of the quartic term depends on the choice of field
+variables. The program \script{check_quartic_ratio.py} gives the numbers.
+
+\runin{A radial quartic term is not enough.} The condition above counts all quartic polynomials that the symmetry allows.
+It is weaker to ask only that the quartic term of the potential be a multiple of $\abs Q^4$, with any cubic term. This does
+not give 26. Let $x$ and $y$ take values in the real forms of the primitive second and fourth exterior powers of
+$\mathbb C^8$, the representations of dimension 27 and 42 of $\mathrm{Sp}(4)$. The potential
+\[
+  U=kr^2+\bigl(k-\tfrac d2\bigr)(s-s_0)+\tfrac k{4t^2}(s-s_0)^2-\tfrac{\sqrt3\,k}{2t}\langle y,x\wedge x\rangle,\qquad
+  s=\abs x^2+\abs y^2,\quad d=\tfrac{10368}5,
+\]
+with $t^2=\tfrac5{18}/(\tfrac72+\tfrac d{2k})$, $r^2=(2+\tfrac d{2k})t^2$ and $s_0=r^2+t^2$ supports the Grassmannian with
+six families in 69 scalars. For $k=10368$ the determinant law passes the same test of linear stability. The program
+\script{check_half_space.py} builds the solution and the quadratic form.
+
+With 26 flat scalars and the assumptions above three families survive and six do not. Nothing in the model itself fixes
+the number 26.
+
+\subsection{Two ideas that do not help}
+\runin{Vacuum cancellation.} Boyle and Turok cancel the leading vacuum terms of the Standard Model by adding
+scalar fields of dimension zero, and find that this needs 48 fermions~\cite{BoyleTurok2021}. For $s$ ordinary
+scalars, $f$ Weyl fermions and $v$ gauge vectors one of their sums is proportional to $s+3f+12v$. It is
+positive, so ordinary fields alone cannot satisfy the condition for any number of families.
+
+\runin{Homogeneity with three given.} Once three is put in, homogeneity restricts the space strongly but does
+not single out the plane. Among simply connected homogeneous spaces of equal rank with
+Euler number three, the spin manifolds are $\HPn{2}$, $G_2/\mathrm{SO}(4)$ and $\OP$. Dimension sixteen leaves $\OP$.
+The first two have eight dimensions, so an index of three is no evidence for the plane. Other coset spaces lead to three by other routes, for
+example $E_7/\mathrm{SU}(5)\times\mathrm{SU}(3)\times\mathrm{U}(1)$ with families as partners of Goldstone fields~\cite{KugoYanagida1984}.
+
+\runin{Three-dimensional gravity.} Van der Bij relates the number of families to the gravitational term of a universe with one
+small circular direction~\cite{VanDerBij2007,VanDerBij2010}. Whether this can be carried over to the present model, and whether it would
+exclude zero there, has not been tested.
+
+\subsection{The missing premise}
+Why should a hidden direction know its length from its product with itself? A physical reason for that rule,
+applied to the $\rep{10}$, would give the plane and three families under the assumptions of
+Theorem~\ref{thm:product}. In the ambient model a reason for exactly 26 scalars with a flat kinetic metric would
+do the same for static products. We know of neither.

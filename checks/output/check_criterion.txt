@@ -1,0 +1,9 @@
+trace metric on the 16 rotations at p=e1: 2*identity True
+sectional curvatures of the trace metric: [0.0, 0.5, 2.0]  Ric/g_trace = 18.0  => g_trace = 2 g0 with Ric(g0)=36 g0; pullback of the trace form by Q is 2 a^2 g0
+s=0.00 h=3.6422 eigenvalues [ 0.666667  0.103734 -0.7704  ] expected [ 0.666667  0.103734 -0.7704  ]; projected rank 16 (min sing 0.796); factors [0.5629, 1.4371]; part of dQ outside E: 0.272
+s=0.20 h=2.8467 eigenvalues [ 0.666667  0.008267 -0.674934] expected [ 0.666667  0.008267 -0.674934]; projected rank 16 (min sing 0.914); factors [0.6584, 1.3416]; part of dQ outside E: 0.312
+s=0.35 h=1.3376 eigenvalues [ 0.666667 -0.172817 -0.49385 ] expected [ 0.666667 -0.172817 -0.49385 ]; projected rank 16 (min sing 1.117); factors [0.8395, 1.1605]; part of dQ outside E: 0.386
+s=0.60 h=0.0000 eigenvalues [ 0.666667 -0.333333 -0.333333] expected [ 0.666667 -0.333333 -0.333333]; projected rank 16 (min sing 1.098); factors [1.0]; part of dQ outside E: 0.000
+H_5(H): dim 45 derivation algebra dim 55 (sp(5) = 55)
+H_5(H) at p-I/5: orbit dim 16 stabilizer dim 39 Casimir blocks on J0 (value: dimension) {-0.0: 1, 0.75: 16, 1.0: 27}  -> the only invariant 16-plane is the tangent of HP^4, family count 5
+spin factor R+R^17: J0 = R^17 = 1 + 16 under SO(16): the only invariant 16-plane is the tangent of S^16, family count 2

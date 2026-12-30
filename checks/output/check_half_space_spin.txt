@@ -1,0 +1,15 @@
+ok   sign rule holds for matrices in 3 to 11 dimensions; dimension 21 gives -1, dimension 25 gives +1
+ok   the joint conjugation has square -1 and reverses D = i gamma nabla: eta vanishes, the kernel is even
+ok   degree 22 is not a multiple of 4 and is below 26
+ok   one internal spinor: -1; two together: +1
+ok   ten symmetric trace-free forms, swapped in two fives, determinant -1
+reversed axes: algebra left by the loop; left by the loop and a 126 along a pure spinor that the loop keeps
+  0 : 45 {24} split of the 16: [16, 0]
+ok   no sign: 45 generators, 24 with the 126
+  4 : 21 {12} split of the 16: [8, 8]
+ok   four axes: 21 generators (Pati-Salam), 12 with the 126
+  8 : 29 {16} split of the 16: [8, 8]
+ok   eight axes: 29 generators, 16 with the 126
+  Killing form [(np.float64(-6.0), np.int64(8)), (np.float64(-4.0), np.int64(3)), (np.float64(0.0), np.int64(1))] centre 1 rank 4
+ok   they are su(3) + su(2) + u(1)
+PASS

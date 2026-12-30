@@ -1,0 +1,85 @@
+\begingroup
+\fontsize{9}{10.799999999999999}\selectfont
+\begin{tikzpicture}
+\definecolor{fig112B3C}{RGB}{17,43,60}
+\definecolor{figFFFFFF}{RGB}{255,255,255}
+\definecolor{figDCE6EA}{RGB}{220,230,234}
+\definecolor{fig7B8189}{RGB}{123,129,137}
+\definecolor{fig4D535B}{RGB}{77,83,91}
+\definecolor{fig006C70}{RGB}{0,108,112}
+\definecolor{figAD4527}{RGB}{173,69,39}
+\begin{axis}[width=469.47047244094489pt,height=169.00937007874015pt,scale only axis=false,axis lines=left,unbounded coords=jump,filter discard warning=false,
+axis background/.style={fill=figFFFFFF,fill opacity=1},axis line style={draw=fig7B8189,line width=0.7528125pt},tick style={draw=fig7B8189},tick label style={text=fig4D535B,font={\fontsize{8.25}{10.5}\selectfont\ifdefined\addfontfeatures\addfontfeatures{Numbers=Monospaced}\fi}},label style={text=fig4D535B},grid=major,grid style={draw=figDCE6EA,line width=0.7528125pt},
+xmin=-18,xmax=18,
+xtick={-15,-10,-5,0,5,10,15},xticklabels={{\ensuremath{-}15},{\ensuremath{-}10},{\ensuremath{-}5},{0},{5},{10},{15}},
+ymin=0,ymax=25,
+ytick={0,5,10,15,20,25},yticklabels={{0},{5},{10},{15},{20},{25}},
+xlabel={Flux $k=-a$ (dimensionless)},ylabel={\shortstack{Lower bound on $\mathcal{E}/\mathcal{E}(A_0)$\\(dimensionless)}},
+]
+\addplot+[color=fig006C70,line width=1.2045000179484486pt,draw opacity=1,line cap=butt,line join=miter,miter limit=4,mark=none] table[x=x,y=y] {
+x y
+-18 18
+-17 17
+-16 16
+-15 15
+-14 14
+-13 13
+-12 12
+-11 11
+-10 10
+-9 9
+-8 8
+-7 7
+-6 6
+-5 5
+-4 4
+-3 3
+-2 2
+-1 1
+0 0
+};
+\addplot+[color=fig006C70,line width=1.2045000179484486pt,draw opacity=1,line cap=butt,line join=miter,miter limit=4,mark=none] table[x=x,y=y] {
+x y
+0 0
+1 1.3636363636
+2 2.7272727272999999
+3 4.0909090909000003
+4 5.4545454544999998
+5 6.8181818182000002
+6 8.1818181818000006
+7 9.5454545455000002
+8 10.9090909091
+9 12.272727272699999
+10 13.6363636364
+11 15
+12 16.363636363600001
+13 17.727272727300001
+14 19.090909090899999
+15 20.4545454545
+16 21.818181818199999
+17 23.181818181800001
+};
+\addplot+[color=fig112B3C,line width=1.2045000179484486pt,draw opacity=1,line cap=butt,line join=miter,miter limit=4,only marks,mark size=1.88203125pt,mark=*] table[x=x,y=y] {
+x y
+-1 1
+0 0
+};
+\addplot+[color=figAD4527,line width=1.2045000179484486pt,draw opacity=1,line cap=butt,line join=miter,miter limit=4,only marks,mark size=1.88203125pt,mark=*] table[x=x,y=y] {
+x y
+-17 17
+-16 16
+};
+\addplot+[color=fig112B3C,line width=1.2045000179484486pt,draw opacity=1,line cap=butt,line join=miter,miter limit=4,only marks,mark size=1.88203125pt,mark=*] table[x=x,y=y] {
+x y
+15 20.454545
+16 21.818182
+};
+\node[anchor=base west,text=fig112B3C,text opacity=1] at (axis cs:-9.1999999999999993,10.199999999999999) {$-k$};
+\node[anchor=base east,text=fig112B3C,text opacity=1] at (axis cs:7.2000000000000002,12.199999999999999) {$15k/11$};
+\node[anchor=base west,text=fig112B3C,text opacity=1] at (axis cs:-15.4,17.199999999999999) {$k=-17,-16$: never attained};
+\node[anchor=base east,text=fig112B3C,text opacity=1] at (axis cs:14.199999999999999,21.600000000000001) {$k=15,16$: attainment open};
+\node[anchor=base east,text=fig112B3C,text opacity=1] at (axis cs:-3.2999999999999998,1.3) {canonical connection, $k=-1$};
+\node[anchor=base west,text=fig112B3C,text opacity=1] at (axis cs:2.6000000000000001,1.3) {flat connection, $k=0$};
+\end{axis}
+\end{tikzpicture}
+\endgroup

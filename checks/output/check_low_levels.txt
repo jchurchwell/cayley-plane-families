@@ -1,0 +1,30 @@
+spin sign 1
+Jacobi defect 0.0
+kappa 2 Ric -36.0 offdiag 0.0
+kappa -2 Ric 36.0 offdiag 0.0
+|F0|^2 = 2304.0 (paper 2304)
+|F0^F0|^2 = 1419264.0 (paper 1419264)
+Z1*Z1 eigenvalues {196.0: 128, 448.0: 16} (paper 448 on 16, 196 on 128)
+Z0*Z0 =  256.0 I: True
+rates [0. 2. 2. 2. 2. 2. 2. 2. 1. 1. 1. 1. 1. 1. 1. 1.]  sum 22.0 (22)
+beta sign 1 kappa -2 closure defect 4.440892098500626e-16
+beta sign 1 kappa 2 closure defect 8.0
+beta sign -1 kappa -2 closure defect 4.440892098500626e-16
+beta sign -1 kappa 2 closure defect 8.0
+Casimir part on 1, 9, 16: 47.99999999999999 16.0 12.0  (E-C_d: 48-0, 48-32, 48-36)
+26^26=52+273 r=0.0000 eigenvalues [ 0. 40. 64.]  paper: (40.0, 64.0)  and gauge zeros
+26^26=52+273 r=0.1333 eigenvalues [ 0.           40.2119205298 63.9059738264]  paper: (40.211920529801326, 63.90597382636801)  and gauge zeros
+26^26=52+273 r=0.9000 eigenvalues [ 0.           43.0638297872 66.7202227083]  paper: (43.06382978723404, 66.7202227082919)  and gauge zeros
+S2 26=1+26+324 r=0.0000 eigenvalues [ 0.  0. 72.]  paper: (72.0,)  and gauge zeros
+S2 26=1+26+324 r=0.1333 eigenvalues [-0.            0.           72.2012521755]  paper: (72.2012521754854,)  and gauge zeros
+S2 26=1+26+324 r=0.9000 eigenvalues [-0.            0.           80.3181547027]  paper: (80.3181547027242,)  and gauge zeros
+Omega: nonzero components 702  values [-2.0, -1.0, 1.0, 2.0, 14.0]
+J eigenvalues {-22.0: 126, -2.0: 924, 2.0: 495, 10.0: 231, 30.0: 44}
+J G0 = 30 G0: 0.0
+T eigenvalues {-0.0: 9, 128.0: 825, 352.0: 36, 416.0: 84, 448.0: 126}  paper: 0(9) 352(36) 416(84) 448(126) 128(231+594)
+D*TD equals direct quartic static form: 0.0
+D*D+.. quadratic: gauge direction null 0.0
+4 C_Spin(9) on Lambda2 x 9 {32.0: 9, 56.0: 36, 72.0: 84, 80.0: 126, 96.0: 231, 112.0: 594}
+squared alternation on input 16 {9: (1.777778, 0.0), 36: (1.555556, 0.0), 84: (0.666667, 0.0), 126: (0.888889, 0.0), 231: (-0.0, 0.0), 594: (-0.0, 0.0)}
+squared alternation on input 128 {9: (0.222222, 0.0), 36: (0.444444, 0.0), 84: (1.333333, 0.0), 126: (1.111111, 0.0), 231: (2.0, 0.0), 594: (2.0, 0.0)}
+paper on 128: 2/9 4/9 4/3 10/9 2 2 = [0.222222, 0.444444, 1.333333, 1.111111, 2, 2]

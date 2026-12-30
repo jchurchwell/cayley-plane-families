@@ -1,0 +1,59 @@
+\cayhead{VIII}{INTEGRABILITY}
+\section{The three possible stabilizers}\label{sec:24}
+We use $u\circ v=(uv+vu)/2$ and $\inner{u}{v}=\tr(u\circ v)$. Only two octonionic factors occur in
+each matrix product. The identity is $I$ and $\tr I=3$. The real dimension of $J$ is $3+3\cdot8=27$. A
+primitive idempotent satisfies $p\circ p=p$ and $\tr p=1$.
+
+\subsection*{Eigenvalues and the three orbit types}
+By the spectral theorem for the real Albert algebra, $G$ diagonalizes every $q\in J_0$. Write
+$q=\sum_i\lambda_ie_i$ in a Jordan frame, where the $e_i$ are pairwise orthogonal primitive idempotents with
+sum $I$ and $\sum_i\lambda_i=0$. Write $V_{ij}$ for the eight-dimensional subspace in the $ij$ and $ji$
+entries in
+that frame. Thus
+\[
+J_0=\mathfrak a\oplus V_{12}\oplus V_{13}\oplus V_{23},\qquad
+\mathfrak a=\{\text{traceless real diagonal matrices}\}.
+\]
+In particular $q\circ v=(\lambda_i+\lambda_j)v/2$ for $v\in V_{ij}$. We use the standard stabilizers and their
+real representations \cite{r1,r2,r3}. A value is \emph{regular} if its eigenvalues are distinct.
+
+\begin{table}
+\caption{Orbit data under the compact automorphism group. The two scalar summands in the regular
+case are the traceless diagonal directions.}\label{tab:10}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lllr@{}}
+\toprule
+Value of $q$ & $G_q$ & Decomposition of $J_0$ under $G_q$ & $\dim Gq$\\
+\midrule
+Zero & $F_4$ & $\rep{26}$ & 0\\
+Two equal eigenvalues & $\Spin{9}$ & $\rep1\oplus\rep9\oplus\rep{16}$ & 16\\
+Regular & $\Spin{8}$ & $\rep1^{\oplus2}\oplus\rep8_v\oplus\rep8_s\oplus\rep8_c$ & 24\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+For a regular value the stabilizer fixes the ordered frame. The three octets are the vector and the
+two half-spin representations of $\Spin{8}$, in some order. They are pairwise inequivalent. At a
+nonzero repeated value, the simple eigenvalue distinguishes a primitive idempotent $p$. The $\rep{16}$ is the
+real spin representation of $\Spin{9}$ and is the Peirce space
+\begin{equation}\label{eq:10}
+J_{1/2}(p)=\{v\in J:p\circ v=v/2\}=T_p\OP.
+\end{equation}
+The tangent identity follows by differentiating $p^2=p$ and comparing dimensions. For $p=e_1$ this
+space is $V_{12}\oplus V_{13}$.
+
+\begin{lemma}\label{lem:1}
+There is no $G_q$-invariant real $16$-plane at zero. At a nonzero repeated value there is exactly one.
+At a regular value there are exactly three, each the sum of two distinct $V_{ij}$. Every such plane is
+tangent to $Gq$.
+\end{lemma}
+\begin{proof}
+The first two claims follow from irreducibility and the dimensions in the table. At a regular
+value the two trivial dimensions cannot complete one octet to sixteen. Complete reducibility and
+inequivalence leave exactly the three indicated sums. The tangent to $Gq$ is the sum of all three
+off-diagonal spaces at a regular value, and is \eqref{eq:10} at a repeated value, after identifying
+tangent spaces by translation in $J_0$.
+\end{proof}
+
+The two kinds of nonzero orbits are $\OP=F_4/\Spin{9}$ and the octonionic flag manifold
+$F_4/\Spin{8}$. On the latter, each choice of two octets is the invariant horizontal distribution for
+one of the projections that remembers a single primitive idempotent \cite{r2,r3}.

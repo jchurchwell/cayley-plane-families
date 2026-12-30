@@ -1,0 +1,20 @@
+dims 44 84 128 | half-spinor of Spin(16) = 44+84: True , the other = 128: True
+dimension of the half-spinor of Spin(26): 4096 = 2^12 = 4096
+signs (1, 1, 1) signed dimension 256
+signs (1, 1, -1) signed dimension 0
+signs (1, -1, 1) signed dimension 88
+signs (1, -1, -1) signed dimension -168
+signs (-1, 1, 1) signed dimension 168
+signs (-1, 1, -1) signed dimension -88
+signs (-1, -1, 1) signed dimension 0
+signs (-1, -1, -1) signed dimension -256
+dimension 1 mod 8 = 1 J^2 = 1 real ; with c(v)^2=-|v|^2 it anticommutes with Clifford multiplication
+dimension 3 mod 8 = 3 J^2 = -1 quaternionic ; with c(v)^2=-|v|^2 it commutes with Clifford multiplication
+dimension 5 mod 8 = 5 J^2 = -1 quaternionic ; with c(v)^2=-|v|^2 it anticommutes with Clifford multiplication
+dimension 7 mod 8 = 7 J^2 = 1 real ; with c(v)^2=-|v|^2 it commutes with Clifford multiplication
+dimension 9 mod 8 = 1 J^2 = 1 real ; with c(v)^2=-|v|^2 it anticommutes with Clifford multiplication
+dimension 13 mod 8 = 5 J^2 = -1 quaternionic ; with c(v)^2=-|v|^2 it anticommutes with Clifford multiplication
+dimension 17 mod 8 = 1 J^2 = 1 real ; with c(v)^2=-|v|^2 it anticommutes with Clifford multiplication
+dimension 21 mod 8 = 5 J^2 = -1 quaternionic ; with c(v)^2=-|v|^2 it anticommutes with Clifford multiplication
+dimension 25 mod 8 = 1 J^2 = 1 real ; with c(v)^2=-|v|^2 it anticommutes with Clifford multiplication
+degree 22: even part present False , odd part present False

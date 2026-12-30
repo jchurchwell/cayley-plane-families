@@ -1,0 +1,19 @@
+Ric = 36 g: True
+first Bianchi: True
+sectional curvatures of 4000 random planes: min 1.125 max 3.822  16 coordinate values: [0.0, 1.0, 4.0]
+|Riem|^2 = 9216.0  bivector operator eigenvalues (8 P36): [-0.0, 8.0]
+curvature operator on 9: 20.0 True  on 126: True  on g: True
+|F|^2 = 2304.0
+|F^F|^2 = 1419264.0  symmetric matrix: True  trace zero: True
+ordinary electric norm (1/8)|w|^2 = 36.0   quartic electric norm 144|w^F+F^w|^2/Q = 36.0    (text: 36)
+|rho_S(w)/4|^2 = 36.0  (text: 36);  trace of each spin matrix: 0.0
+  spin trace / vector trace = 2.0 (text: 2)
+unit tensor      |D_h F|^2/|F|^2   |D_h(F^F)|^2/Q   quartic pure gauge form   ordinary pure gauge
+  trace g/4      0.25000000       1.00000000         216.000000          72.000000
+  type 9         0.19444444       0.50000000          88.000000          56.000000
+  type 126       0.11111111       0.17857143          19.428571          32.000000
+w^w terms per |grad f|^2: ordinary -1008.0  quartic -1008.0000000000001 (sign of w^w relative to Dw fixed by F -> F + Dw + w^w with F=dA+A^A)
+ t^2 pure gauge ordinary sign 1 [1. 1. 1. 1. 1.]
+ t^2 pure gauge ordinary sign -1 [-6.          2.16666667  1.5         1.30434783  1.21212121]
+ t^2 pure gauge quartic sign 1 [1. 1. 1. 1. 1.]
+ t^2 pure gauge quartic sign -1 [5.66666667 1.82352941 1.42424242 1.2745098  1.1971831 ]

@@ -1,0 +1,6 @@
+algebra,state_space,dim_algebra,rank,euler_number,corner_dimension,orientable,spin,allowed_by_ten_vector_rule,net_families_with_tangent_twist
+H_17(R),RP^16,153,17,1,136,no,no,dimension allowed (136) but not orientable,
+H_9(C),CP^8,81,9,9,64,yes,no,no,
+H_5(H),HP^4,45,5,5,28,yes,yes,no,5
+R+R^17,S^16,18,2,2,1,yes,yes,no,2
+H_3(O),OP^2,27,3,3,10,yes,yes,yes,3

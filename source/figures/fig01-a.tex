@@ -1,0 +1,47 @@
+\begingroup
+\fontsize{9}{10.799999999999999}\selectfont
+\begin{tikzpicture}
+\definecolor{fig112B3C}{RGB}{17,43,60}
+\definecolor{figFFFFFF}{RGB}{255,255,255}
+\definecolor{figDCE6EA}{RGB}{220,230,234}
+\definecolor{fig7B8189}{RGB}{123,129,137}
+\definecolor{fig4D535B}{RGB}{77,83,91}
+\definecolor{fig7E96A3}{RGB}{126,150,163}
+\definecolor{figAD4527}{RGB}{173,69,39}
+\definecolor{fig006C70}{RGB}{0,108,112}
+\begin{axis}[width=503.61377952755902pt,height=95.686618110236211pt,scale only axis=false,axis lines=left,unbounded coords=jump,filter discard warning=false,
+axis background/.style={fill=figFFFFFF,fill opacity=1},axis line style={draw=fig7B8189,line width=0.7528125pt},tick style={draw=fig7B8189},tick label style={text=fig4D535B,font={\fontsize{8.25}{10.5}\selectfont\ifdefined\addfontfeatures\addfontfeatures{Numbers=Monospaced}\fi}},label style={text=fig4D535B},grid=major,grid style={draw=figDCE6EA,line width=0.7528125pt},
+xmin=-29,xmax=29,
+xtick={-20,-10,0,10,20},xticklabels={{\ensuremath{-}20},{\ensuremath{-}10},{0},{10},{20}},
+ymin=0,ymax=1,
+ytick={0,0.25,0.5,0.75,1},yticklabels={{0},{0.25},{0.5},{0.75},{1}},
+xlabel={Net number of families $N$ (a signed count)},ylabel={},
+]
+\addplot+[color=fig7E96A3,line width=1.2045000179484486pt,draw opacity=1,line cap=butt,line join=miter,miter limit=4,only marks,mark size=1.88203125pt,mark=*] table[x=x,y=y] {fig01-a-pane1-series10.dat};
+\addplot+[color=figAD4527,line width=1.2045000179484486pt,draw opacity=1,line cap=butt,line join=miter,miter limit=4,only marks,mark size=1.88203125pt,mark=*] table[x=x,y=y] {
+x y
+-21 0.29999999999999999
+};
+\addplot+[color=fig112B3C,line width=1.2045000179484486pt,draw opacity=1,line cap=butt,line join=miter,miter limit=4,only marks,mark size=1.88203125pt,mark=*] table[x=x,y=y] {
+x y
+0 0.29999999999999999
+};
+\addplot+[color=fig006C70,line width=1.2045000179484486pt,draw opacity=1,line cap=butt,line join=miter,miter limit=4,only marks,mark size=1.88203125pt,mark=*] table[x=x,y=y] {
+x y
+3 0.29999999999999999
+};
+\addplot+[color=figAD4527,line width=1.2045000179484486pt,draw opacity=1,line cap=butt,line join=miter,miter limit=4,only marks,mark size=1.88203125pt,mark=*] table[x=x,y=y] {
+x y
+24 0.29999999999999999
+};
+\draw[draw=none,line width=0pt,draw opacity=0,fill=fig006C70,fill opacity=0.10196078431372549] (axis cs:-21,0) rectangle (axis cs:21,1);
+\node[anchor=base,text=fig112B3C,text opacity=1] at (axis cs:-21,0.5) {$-21$};
+\node[anchor=base,text=fig112B3C,text opacity=1] at (axis cs:0,0.5) {$0$};
+\node[anchor=base,text=fig112B3C,text opacity=1] at (axis cs:3,0.5) {$3$};
+\node[anchor=base,text=fig112B3C,text opacity=1] at (axis cs:24,0.5) {$24$};
+\node[anchor=base east,text=fig112B3C,text opacity=1] at (axis cs:-21.399999999999999,0.76000000000000001) {mirror excess};
+\node[anchor=base,text=fig112B3C,text opacity=1] at (axis cs:1.5,0.76000000000000001) {inside the gap, $|N|<21$: only $0$ and $3$};
+\node[anchor=base west,text=fig112B3C,text opacity=1] at (axis cs:21.399999999999999,0.76000000000000001) {next positive};
+\end{axis}
+\end{tikzpicture}
+\endgroup

@@ -1,0 +1,14 @@
+\documentclass[11pt,letterpaper]{article}
+% One figure alone on a page of its own size. build.sh sets \figno to 01 ... 13.
+\usepackage{cayley}
+\hypersetup{pdftitle={Chiral fermion families on the Cayley plane, figure \number\figno},pdfsubject={}}
+\begin{document}
+\makeatletter
+\edef\n{\number\figno}
+\setlength{\cayfigwidth}{\@nameuse{cay@fw@\n}\linewidth}
+\setlength{\cayfigheight}{\@nameuse{cay@fh@\n}}
+\setbox0=\vbox{\hsize=\linewidth\parindent0pt\centering\input{figures/fig\figno.tex}\par}
+\pdfpagewidth=\dimexpr\wd0+8pt\relax \pdfpageheight=\dimexpr\ht0+\dp0+8pt\relax
+\pdfhorigin=4pt \pdfvorigin=4pt \hoffset=0pt \voffset=0pt
+\shipout\box0
+\end{document}

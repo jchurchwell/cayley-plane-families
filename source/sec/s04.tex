@@ -1,0 +1,43 @@
+\cayhead{I}{MATTER}
+\section{From charge assignments to a signed index}\label{sec:4}
+Let $V$ be an oriented rank-nine spin bundle on $X$, and let $\SV$ denote its real rank-sixteen
+spin representation. Let $W$ be an independent particle ten-plane, spin and internally trivial
+for the canonical comparison. A half-spinor of the rank-26 bundle $\SV\oplus W$ restricts to
+\[
+  (\rep{44}\oplus\rep{84},\rep{16})\ \oplus\ (\rep{128},\repbar{16})
+  \quad\text{under }\Spin{9}\times\Spin{10}.
+\]
+Take one complex twenty-dimensional Weyl multiplet with this content. Charge conjugation
+converts a right-handed conjugate particle to a left-handed particle. Thus the net number per
+particle representation is the index of the signed twist
+\[
+  D_0=\rep{44}+\rep{84}-\rep{128}.
+\]
+For the canonical connection the three unsigned twists have indices $+1,+1,-1$. All three
+kernels are singlets under the isometry group $F_4$. The minus in $D_0$ is why they add. The
+three mode labels alone predict no mass ordering or mixing angles.
+
+\subsection{What the local anomaly actually enforces}
+For arbitrary sums of $\Spin{9}$ representations coupled only to particle $\rep{16}$ and
+$\repbar{16}$ of a common spacetime chirality, write $D=R_+-R_-$. In the universal 22-form
+anomaly polynomial \cite{r18}, the odd part of the particle character begins at degree five in the
+roots. Its coefficient, separated by gravitational degree, forces the pieces of $\ch D$ of degree
+$0,2,4,6$ in the roots (form degrees $0,4,8,12$) to vanish. This statement assumes cancellation by these fermions alone. With
+one of each of the three displayed blocks, the dimension equation
+\[
+  44\sigma_1+84\sigma_2+128\sigma_3=0,\qquad \sigma_i\in\{-1,+1\},
+\]
+already fixes $(+,+,-)$ up to simultaneous reversal. Choosing those blocks is extra input.
+
+\subsection{Why a factor of three survives}
+Let $D$ satisfy the four degree conditions above. On the canonical bundle $p(V)=1-6u-3u^2$ by
+triviality of $\rep{1}\oplus V\oplus TX$. The first surviving polynomial of $\ch D$ is integral away
+from 2. Indeed expand the Laurent weight
+polynomial in $z_i=e^{x_i/2}$ at $z_i=1$. Integer binomial coefficients remain integral even for
+negative powers. Only the linear substitutions $z_i-1=x_i/2+\cdots$ contribute at the leading
+degree, which is eight in the roots and sixteen as a form. Weyl invariance makes this a symmetric polynomial in the squares, divided by $2^8$. The
+only top numbers left are 36 and $-3$. Index integrality therefore forces the net index of every such $D$ to be divisible by three.
+This argument fixes neither one copy nor a nonzero count. It holds for the group Spin(9) (Section~\ref{sec:8}).
+A constraint of the same form has been argued without a hidden space. Wang reduces the Standard Model fermions to two dimensions
+and asks for a chiral central charge divisible by 24, which allows multiples of three families of
+sixteen~\cite{Wang2023}. That condition also allows zero.

@@ -1,0 +1,28 @@
+5760 I8 = -960*E2 + 960*N2 + 936*T2 + 480*e**2 - 240*e*t - 480*n**2 + 240*n*t - 198*t**2
+minus the polynomial in the text: 0
+R8 = -(-e + n + t)*(2*e + 2*n + t)/24 ; minus the form in the text: 0
+roots trial 0 : index density 383022634229/777600000 polynomial 383022634229/777600000 equal True
+roots trial 1 : index density 546650751857/829440000 polynomial 546650751857/829440000 equal True
+roots trial 2 : index density -69708119279/155520000 polynomial -69708119279/155520000 equal True
+roots trial 3 : index density -56567032807/194400000 polynomial -56567032807/194400000 equal True
+P(B) rank 20 : degrees 0,2,4 (form 0,4,8): 0 0 51064103/30000 p2 = 51064103/30000
+P(B) rank 26 : degrees 0,2,4 (form 0,4,8): 0 0 1945973/5760 p2 = 1945973/5760
+P(B) rank 9 : degrees 0,2,4 (form 0,4,8): 0 0 28660/81 p2 = 28660/81
+E - U + [L2 U + 23 E] - [L2 E + 17 U + 129]:  [0, 0, 0, 0, -1066864697/67500]  Y2-E2 = -1066864697/67500
+component count left/right: 814 814
+p(HP2) = 7*u**2 + 2*u + 1
+A8 on HP2 = 0  signature (7p2-p1^2)/45 = 1
+HP2, W trivial -> Q_R+R^6: change of the index 0 , of the target -1/6 , of the remainder 1/6
+  Sym^1(Q) real rank 4: index change 0
+  Sym^2(Q) real rank 6: index change 2
+  Sym^3(Q) real rank 8: index change 12
+  Sym^4(Q) real rank 10: index change 42
+  Sym^5(Q) real rank 12: index change 112
+left Weyl fermions in E (26) [182, -104, 0, 0, 0, -240, 480, -960]
+right Weyl fermions in U (20) [-380, 1040, 240, -480, 960, 0, 0, 0]
+six right neutral fermions [-42, 24, 0, 0, 0, 0, 0, 0]
+sum = balanced spectrum [-240, 960, 240, -480, 960, -240, 480, -960]
+target (Y2-E2)/6 [0, 960, 960, 0, 960, 0, 0, -960]
+remainder R8 [-240, 0, -720, -480, 0, -240, 480, 0]
+raw pair equals the displayed line: True
+remainder factor: -240*(-e + n + t)*(2*e + 2*n + t)

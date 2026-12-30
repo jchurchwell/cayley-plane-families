@@ -1,0 +1,298 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{cayley}[2026/12/28 Style and macros of the Cayley plane monograph]
+\RequirePackage[T1]{fontenc}
+\RequirePackage[utf8]{inputenc}
+\RequirePackage{amsmath,amssymb,amsthm,mathtools}
+%
+% ---- two versions of the title page: \cayversion is owner or submission, see main.tex ----
+\providecommand{\cayversion}{owner}
+\newif\ifcaysubmission
+\edef\cay@version{\cayversion}\def\cay@owner{owner}\def\cay@submission{submission}
+\ifx\cay@version\cay@submission \caysubmissiontrue
+\else\ifx\cay@version\cay@owner\else
+  \PackageError{cayley}{\string\cayversion\space must be owner or submission}{}\fi\fi
+%
+% =====================================================================
+%  1. MACROS OF THE PAPER                      (name, what it prints)
+%  All math macros work inside $...$ or a display. Plain LaTeX is just
+%  as good where no macro fits: $SU(5)$, $\mathcal R$, $\lambda_i$.
+% =====================================================================
+%
+% ---- number fields and projective planes ----------------------------
+\newcommand{\RR}{\mathbb{R}}                 % real numbers, double struck R
+\newcommand{\CC}{\mathbb{C}}                 % complex numbers
+\newcommand{\HH}{\mathbb{H}}                 % quaternions
+\newcommand{\OO}{\mathbb{O}}                 % octonions
+\newcommand{\ZZ}{\mathbb{Z}}                 % integers
+\newcommand{\QQ}{\mathbb{Q}}                 % rational numbers
+\newcommand{\OP}[1][2]{\mathbb{O}\mathrm{P}^{#1}} % Cayley plane, MAIN TEXT: upright P. \OP is OP^2
+\newcommand{\OPit}[1][2]{\mathbb{O}P^{#1}}   % the same, APPENDICES C and I: italic P. \OPit[1] is OP^1
+\newcommand{\HPit}[1][2]{\mathbb{H}P^{#1}}   % quaternionic plane, appendix A: italic P
+\newcommand{\RPn}[1]{\mathbb{RP}^{#1}}       % \RPn{16}, both letters double struck (table 9)
+\newcommand{\CPn}[1]{\mathbb{CP}^{#1}}       % \CPn{8}
+\newcommand{\HPn}[1]{\mathbb{HP}^{#1}}       % \HPn{4}
+%
+% ---- groups and Lie algebras ----------------------------------------
+\newcommand{\Spin}[1]{\mathrm{Spin}(#1)}     % \Spin{9}, \Spin{10}, \Spin{26}
+\newcommand{\SU}[1]{\mathrm{SU}(#1)}         % \SU{3} upright. Italic in the appendices: type SU(5)
+\newcommand{\so}[1]{\mathfrak{so}(#1)}       % \so{3,11}, \so{10}: Fraktur so
+\newcommand{\Aut}{\operatorname{Aut}}        % automorphism group
+\newcommand{\FF}{F_4}                        % the group F_4
+\newcommand{\Casimir}[2]{C_{#1}(#2)}         % \Casimir{F_4}{\lambda}: C_{F_4}(lambda)
+%
+% ---- representations -------------------------------------
+\newcommand{\rep}[1]{\mathbf{#1}}            % \rep{16}: bold number
+\newcommand{\repbar}[1]{\overline{\mathbf{#1}}} % \repbar{16}: bold number with bar (conjugate)
+\newcommand{\numbar}[1]{\overline{#1}}       % \numbar{16}: bar, not bold (appendices A and I)
+%
+% ---- bundles, characteristic classes, spinors -----------------------
+\newcommand{\SV}{S(V)}                       % real rank-sixteen spin bundle of V
+\newcommand{\Ahat}{\widehat{A}}              % A-hat genus
+\DeclareMathOperator{\ch}{ch}                % Chern character
+\newcommand{\Sigmaplus}{\Sigma^{+}}          % positive spinors
+\newcommand{\Sigmaminus}{\Sigma^{-}}         % negative spinors
+\newcommand{\Deltaplus}{\Delta^{+}_{26}}     % half-spinor of rank 26
+\newcommand{\psihat}{\widehat{\psi}}         % quantized fermion variable
+\newcommand{\nhat}{\widehat{n}}              % form-degree operator
+\newcommand{\Lambdabar}{\bar{\Lambda}}       % shifted cosmological constant
+\newcommand{\tbar}{\bar{t}}                  % orbit average of t (appendix F)
+%
+% ---- operators, traces, geometry ------------------------------------
+\DeclareMathOperator{\tr}{tr}                % vector trace, lower case
+\DeclareMathOperator{\Tr}{Tr}                % functional trace, capital
+\DeclareMathOperator{\Ric}{Ric}              % Ricci tensor
+\DeclareMathOperator{\diag}{diag}            % diagonal matrix
+\DeclareMathOperator{\rank}{rank}            % rank
+\DeclareMathOperator{\Sym}{Sym}              % symmetric power: \Sym^2
+\DeclareMathOperator{\Hom}{Hom}              % homomorphisms
+\DeclareMathOperator{\pr}{pr}                % projection
+\DeclareMathOperator{\divg}{div}             % divergence (\div is the division sign)
+\DeclareMathOperator{\Real}{Re}              % real part
+\newcommand{\dvol}{d\mathrm{vol}}            % volume element: \dvol_g, italic d, upright vol
+\newcommand{\Lie}{\mathcal{L}}               % Lie derivative, Lagrangian
+\newcommand{\Rcal}{\mathcal{R}}              % scalar curvature or curvature operator, script R
+\newcommand{\Ecal}{\mathcal{E}}              % quartic energy, script E
+\newcommand{\Dcal}{\mathcal{D}}              % distribution or Dirac operator, script D
+\newcommand{\Dtilde}{\widetilde{\mathcal{D}}} % lifted distribution
+\newcommand{\Acal}{\mathcal{A}}              % script A
+\newcommand{\Mcal}{\mathcal{M}}              % script M
+\newcommand{\dS}{\mathrm{dS}}                % de Sitter index: H_{\dS}^2
+\newcommand{\msize}{m^2_{\mathrm{size}}}     % squared mass of the size mode
+\newcommand{\opn}{_{\mathrm{op}}}            % index of the operator norm: \norm{K}\opn
+%
+% ---- brackets and small forms ---------------------------------------
+\newcommand{\abs}[1]{\lvert #1\rvert}        % |x|
+\newcommand{\norm}[1]{\lVert #1\rVert}       % ||x||
+\newcommand{\inner}[2]{\langle #1,#2\rangle} % <x,y>
+\newcommand{\half}{\tfrac12}                 % small one half
+\newcommand{\Longto}{\longrightarrow}        % long arrow in sequences
+%
+% ---- words set in a special way -------------------------------------
+% \script{check_gap.py}      file name in typewriter type, underscore needs no backslash
+% \checkscript{check_gap.py} "Check check_gap.py." at the end of an appendix introduction, teal
+% \runin{Scope.}             bold teal run-in head, starts a paragraph without indent
+% \emph{...}                 italic; bold run-ins of the appendices are plain \textbf{...}
+%
+% ---- structure ------------------------------------------------------
+% \cayhead{I}{MATTER}        new page, sets the marker at the right of the head line
+% \cayhead{}{GUIDE}          the same without part number
+% \section{...}\label{sec:7}
+% \cayappendix{A}{ANOMALIES}{Bulk and brane anomalies}\label{app:A}
+%                            new page, marker, smaller appendix type, title with letter
+% \cayclosedisplays          closer displays: only in appendix I, directly after \cayappendix
+% \cayunnumbered{Title}      title without number (references, reproduction)
+% \subsection{...}           teal head. Numbers such as "A.1" are typed by hand
+% \cayfig{7}{caption}        figure with label fig:7
+% table, apptable            environments for tables, main and appendix style
+% cayrefs                    environment of the reference list
+% \cayneed{60pt}             new page if less than 60pt are left on this page
+% \cayneed*{110pt}           the same directly before \begin{apptable}: caption and table stay together
+% theorem, lemma, proof      as in amsthm; \qedhere works
+% =====================================================================
+%  End of the macro list. Below: the look of the paper.
+% =====================================================================
+
+% ---- fonts: Palladio with Pazo Math, Nimbus Sans, Nimbus Mono --------
+\RequirePackage[sc]{mathpazo}   % sc: word spaces of 0.291 em
+\RequirePackage[scaled=0.89]{helvet}
+\RequirePackage{courier}
+\RequirePackage[expansion,protrusion,stretch=20,shrink=20]{microtype}
+\linespread{1.055}
+% ---- packages for layout --------------------------------------------
+\RequirePackage[letterpaper,left=0.95in,right=0.95in,top=0.94in,bottom=0.92in,
+  headheight=26pt,headsep=14.45pt,footskip=29pt]{geometry}
+\RequirePackage{xcolor,graphicx,array,booktabs,tabularx,enumitem,etoolbox}
+\RequirePackage{fancyhdr,titlesec,caption}
+\RequirePackage[hyperfootnotes=false]{hyperref}
+
+% ---- colours ---------------------------------------------------------
+\definecolor{cayink}{HTML}{112B3C}   % text, titles, table rules
+\definecolor{cayteal}{HTML}{006466}  % numbers, heads, links
+\definecolor{caygrey}{HTML}{415C6B}  % captions, head line, footer
+\definecolor{cayrule}{HTML}{A5C1C4}  % rule under the head line
+\definecolor{cayrust}{HTML}{AD4527}  % negative or warning colour in figures
+\definecolor{caymint}{HTML}{E0F1ED}  % light background in figures
+\definecolor{cayfigteal}{HTML}{006C70} % teal in figures
+\definecolor{caysteel}{HTML}{7E96A3} % axes and grey marks in figures
+\AtBeginDocument{\color{cayink}\global\let\default@color\current@color}
+
+\hypersetup{colorlinks=true,linkcolor=cayteal,citecolor=cayteal,urlcolor=cayteal,
+  bookmarksdepth=1,bookmarksnumbered=false,pdfpagelabels=true,
+  pdftitle={Chiral fermion families on the Cayley plane},
+  pdfsubject={Geometry, index theory, stability and selection in a twenty-dimensional model}}
+\ifcaysubmission\hypersetup{pdfauthor={Joe Churchwell}}\else
+  \hypersetup{pdfauthor={Joe Churchwell; ChatGPT (gpt-6.3-astra, OpenAI); Claude (Opus 5.6, Claude Code, Anthropic)}}\fi
+
+% ---- paragraphs ------------------------------------------------------
+\setlength{\parindent}{13.07pt}
+\setlength{\parskip}{2.2pt}
+\renewcommand{\arraystretch}{1.17}   % row distance of tables, arrays and matrices
+\raggedbottom
+\emergencystretch=0pt
+\righthyphenmin=3   % no breaks like "field-s" and "arX-iv"
+\allowdisplaybreaks[1]
+
+% ---- head line and footer --------------------------------------------
+\newcommand{\cay@mark}{}
+\newcommand{\cay@headsize}{\fontsize{10}{12}\selectfont\sffamily}
+\newcommand{\cay@marksize}{\fontsize{9}{11}\selectfont\sffamily\bfseries}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\cay@headsize\color{caygrey}Chiral fermion families on the Cayley plane}
+\fancyhead[R]{\cay@marksize\color{cayteal}\cay@mark}
+\fancyfoot[L]{\fontsize{9}{11}\selectfont\sffamily\color{caygrey}Preprint\quad\textperiodcentered\quad 30 December 2026}
+\fancyfoot[R]{\fontsize{10.95}{13.6}\selectfont\sffamily\bfseries\color{cayteal}\thepage}
+\renewcommand{\headrulewidth}{0.45pt}
+\renewcommand{\headrule}{\vskip 9.5pt{\color{cayrule}\hrule height\headrulewidth width\headwidth}%
+  \vskip-\headrulewidth}
+\fancypagestyle{caytitle}{\fancyhead{}\renewcommand{\headrule}{}}
+
+% ---- marker and page break -------------------------------------------
+\newcommand{\cayhead}[2]{\clearpage
+  \if\relax\detokenize{#1}\relax\gdef\cay@mark{#2}\else\gdef\cay@mark{#1 \quad #2}\fi}
+
+% ---- section and subsection heads ------------------------------------
+\setcounter{secnumdepth}{1}
+\titleformat{\section}{\fontsize{19}{22}\selectfont\bfseries\color{cayink}}%
+  {\textcolor{cayteal}{\thesection}}{11.78pt}{}
+\titlespacing*{\section}{0pt}{0pt}{8pt}
+\newcommand{\cay@subfont}{\fontsize{12}{14}\selectfont}
+\titleformat{\subsection}{\cay@subfont\bfseries\color{cayteal}}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{9pt}{3pt}
+
+% ---- appendix mode: 10 pt type, closer lines, smaller subsection heads
+\newif\ifcay@app
+\newcommand{\cay@appbody}{\cay@apptrue
+  \renewcommand{\baselinestretch}{1.03}%
+  \renewcommand{\normalsize}{\@setfontsize\normalsize{10}{12}%
+    \abovedisplayskip 10\p@ \@plus2\p@ \@minus5\p@
+    \abovedisplayshortskip \z@ \@plus3\p@
+    \belowdisplayshortskip 6\p@ \@plus3\p@ \@minus3\p@
+    \belowdisplayskip \abovedisplayskip}%
+  \renewcommand{\cay@subfont}{\fontsize{10.95}{13.6}\selectfont}%
+  \titlespacing*{\subsection}{0pt}{6pt}{2pt}%
+  \normalsize}
+% \cayclosedisplays: less space around displays, used by appendix I (after \cayappendix)
+\newcommand{\cayclosedisplays}{\g@addto@macro\normalsize{%
+  \abovedisplayskip 6\p@ \@plus2\p@ \@minus2\p@ \belowdisplayskip\abovedisplayskip
+  \belowdisplayshortskip 4\p@ \@plus2\p@}\normalsize}
+% \cayappendix{letter}{MARKER}{Title}
+\newcommand{\cayappendix}[3]{\clearpage\cay@appbody
+  \gdef\cay@mark{APPENDIX #1\quad #2}%
+  \renewcommand{\thesection}{#1}\renewcommand{\theHsection}{app.#1}%
+  \section{#3}}
+% \cayunnumbered{Title}: no number, but an entry in the outline of the PDF
+\newcommand{\cayunnumbered}[1]{\cay@appbody\phantomsection
+  \addcontentsline{toc}{section}{#1}\section*{#1}\def\@currentlabel{}%
+  \renewcommand{\cay@subfont}{\fontsize{12}{14}\selectfont}%
+  \titlespacing*{\subsection}{0pt}{9pt}{3pt}}
+
+% ---- run-in heads and file names --------------------------------------
+\newcommand{\runin}[1]{\par\noindent\textbf{\color{cayteal}#1}\enspace\ignorespaces}
+\newcommand{\script}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\checkscript}[1]{{\color{cayteal}\textsf{Check \script{#1}.}}}
+
+% ---- theorems ----------------------------------------------------------
+\newtheoremstyle{cayley}{7pt}{5pt}{\itshape}{0pt}{\bfseries\color{cayteal}}{.}{0.45em}{}
+\theoremstyle{cayley}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+
+% ---- lists ---------------------------------------------------------------
+\setlist[enumerate]{leftmargin=1.8em,labelsep=5.475pt,itemsep=2pt,parsep=0pt,topsep=5pt minus 1pt,partopsep=0pt}
+\setlist[itemize]{leftmargin=1.8em,labelsep=5.475pt,itemsep=2pt,parsep=0pt,topsep=5pt minus 1pt,partopsep=0pt}
+
+% ---- captions --------------------------------------------------------------
+\newcommand{\cay@capsize}{\fontsize{10}{12}\selectfont}
+\DeclareCaptionFont{cayfont}{\cay@capsize\sffamily\color{caygrey}}
+\DeclareCaptionFont{caylabel}{\bfseries\color{cayteal}}
+\DeclareCaptionLabelSeparator{caysep}{. }
+\captionsetup{font=cayfont,labelfont=caylabel,labelsep=caysep,
+  justification=raggedright,singlelinecheck=false,skip=0pt}
+
+% ---- tables: they stay where they are written ------------------------------
+% \begin{table} \caption{...}\label{tab:2} \begin{tabular*}{\linewidth}{...} ... \end{table}
+\renewenvironment{table}[1][]{\par\addvspace{0.2pt}\def\@captype{table}\parindent\z@
+  \fontsize{10}{12}\selectfont\renewcommand{\arraystretch}{1.17}\setlength{\tabcolsep}{4pt}%
+  \captionsetup{skip=7pt,belowskip=1.8pt}}%
+  {\par\vskip 5pt\penalty\z@\ignorespacesafterend}
+% the same for the small centred tables of the appendices
+\newif\ifcay@top   % the next apptable starts at the top of a page
+\newenvironment{apptable}{\par\addvspace{0.2pt}\def\@captype{table}\parindent\z@
+  \fontsize{9}{11}\selectfont\renewcommand{\arraystretch}{1.17}\setlength{\tabcolsep}{3.5pt}%
+  \renewcommand{\cay@capsize}{\fontsize{9}{11}\selectfont}\captionsetup{skip=1.3pt,belowskip=-0.2pt}%
+  \ifcay@top\captionsetup{skip=-11.4pt}\fi\global\cay@topfalse\centering}%
+  {\par\ifvmode\prevdepth 1.7pt\fi\addvspace{5.7pt}\ignorespacesafterend}
+% \cayneed{60pt}: new page if less room is left. \cayneed*{110pt}, before an apptable, also puts the
+% caption at the very top of the new page (the caption package starts with an empty rule).
+\newcommand{\cayneed}{\@ifstar{\cay@need{\global\cay@toptrue}}{\cay@need{}}}
+\newcommand{\cay@need}[2]{\par\ifdim\pagegoal<\maxdimen
+  \ifdim\dimexpr\pagegoal-\pagetotal\relax<#2\relax \newpage#1\fi\fi}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}  % X column without justification
+% the contents list on page 2: a table without number, in body size
+\newenvironment{caycontents}{\par\noindent
+  \renewcommand{\arraystretch}{1.17}\setlength{\tabcolsep}{4pt}%
+  \tabularx{\linewidth}{@{}lXr@{}}\toprule}{\bottomrule\endtabularx\par\vskip 11.8pt\penalty\z@}
+
+% ---- figures: figures/figNN.tex -----------------------------------------------
+\graphicspath{{figures/}}
+% figures/preamble.tex loads pgfplots and its settings.
+% It is read last, because it ends with \makeatother.
+\AtEndOfPackage{\InputIfFileExists{figures/preamble.tex}{}{}}
+\newlength{\cayfigwidth}   % width of the figure
+\newlength{\cayfigheight}  % height of the figure
+\newcommand{\cay@figsize}[3]{\@namedef{cay@fw@#1}{#2}\@namedef{cay@fh@#1}{#3}}
+\cay@figsize{1}{0.96}{96.08bp}   \cay@figsize{2}{0.88}{123.69bp}  \cay@figsize{3}{0.96}{116.77bp}
+\cay@figsize{4}{0.96}{162.63bp}  \cay@figsize{5}{0.96}{151.38bp}  \cay@figsize{6}{0.96}{135.00bp}
+\cay@figsize{7}{0.96}{160.32bp}  \cay@figsize{8}{0.96}{132.43bp}  \cay@figsize{9}{0.96}{139.66bp}
+\cay@figsize{10}{0.88}{143.14bp} \cay@figsize{11}{0.77}{99.10bp}  \cay@figsize{12}{0.96}{155.00bp}
+\cay@figsize{13}{0.80}{97.11bp}
+\newcommand{\cay@two}[1]{\ifnum#1<10 0\fi\number#1}
+% \cayfig{n}{caption}; the optional argument replaces the two-digit number in the file name
+\newcommand{\cayfig}[3][]{\par
+  \begingroup\def\@captype{figure}\parindent\z@
+  \edef\cay@fn{\if\relax\detokenize{#1}\relax\cay@two{#2}\else#1\fi}%
+  \setlength{\cayfigwidth}{\@ifundefined{cay@fw@#2}{0.96}{\@nameuse{cay@fw@#2}}\linewidth}%
+  \setlength{\cayfigheight}{\@ifundefined{cay@fh@#2}{140bp}{\@nameuse{cay@fh@#2}}}%
+  \vskip 6pt\nointerlineskip
+  {\centering\input{figures/fig\cay@fn.tex}\par}%
+  \captionsetup{skip=0pt}\nobreak\vskip 5pt
+  \caption{#3}\label{fig:#2}%
+  \edef\cay@a{#2}\edef\cay@b{\arabic{figure}}\ifx\cay@a\cay@b\else
+    \PackageWarning{cayley}{figure #2 is printed with number \cay@b}\fi
+  \par\endgroup\prevdepth 5.45pt\vskip 6pt\penalty\z@}
+
+% ---- reference list ----------------------------------------------------------
+% \begin{cayrefs} \bibitem{r1} ... \end{cayrefs}
+\newenvironment{cayrefs}{\list{\@biblabel{\@arabic\c@enumiv}}%
+  {\settowidth\labelwidth{\@biblabel{35}}\leftmargin\labelwidth \advance\leftmargin\labelsep
+   \labelsep5.475\p@ \leftmargin\labelwidth \advance\leftmargin\labelsep
+   \itemsep7\p@ \parsep\z@ \topsep\z@ \partopsep\z@ \usecounter{enumiv}%
+   \let\p@enumiv\@empty \renewcommand\theenumiv{\@arabic\c@enumiv}}%
+  \sloppy\clubpenalty4000\widowpenalty4000 \sfcode`\.\@m}{\endlist}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:\,#1}}  % \arxiv{0809.4318}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:\,#1}}            % \doi{10.1215/kjm/1250524375}
+
+\newcommand{\cayinput}[1]{\input{sec/#1.tex}}
+\endinput

@@ -1,0 +1,45 @@
+\cayhead{VIII}{INTEGRABILITY}
+\section{If only the projected differential has full rank}\label{sec:27}
+The tangent image in \eqref{eq:8} may be more than an application needs. Suppose a 16-plane is prescribed
+and only the component of $dQ$ inside it is used. Can a field with three distinct eigenvalues everywhere
+satisfy this weaker requirement?
+
+\begin{theorem}\label{thm:3}
+Let $X$ be a connected smooth $16$-manifold, let $Q:X\to J_0$ be smooth, and let $E$ be a smooth
+rank-$16$ subbundle of $X\times J_0$. Suppose $E_x$ is $G_{Q(x)}$-invariant and orthogonal projection
+gives an isomorphism
+\begin{equation}\label{eq:13}
+  \pr_{E_x}dQ_x:T_xX\longrightarrow E_x\quad\text{at every }x.
+\end{equation}
+Then there is a smooth simple eigenprojector $p:X\to\OP$ with $E_x=J_{1/2}(p(x))$, and $p$ is a local
+diffeomorphism. If $X$ is compact, $p$ is a diffeomorphism and $Q$ has a repeated eigenvalue somewhere.
+\end{theorem}
+\begin{proof}
+By Lemma \ref{lem:1}, $Q(x)\ne0$. In a diagonal frame, two selected octets share one index $i$. The
+corresponding $p=e_i$ is a simple eigenprojector even when the other eigenvalues coincide. To see that
+these pointwise choices glue, let $b_1,\ldots,b_{16}$ be a local orthonormal basis of $E$ for the trace
+inner product. Then
+\begin{equation}\label{eq:14}
+  p=\frac14\sum_{\alpha=1}^{16}b_\alpha\circ b_\alpha-I.
+\end{equation}
+The sum is independent of the orthonormal basis. In $V_{12}\oplus V_{13}$ each normalized off-diagonal
+basis element on the pair $1j$ squares to $(e_1+e_j)/2$. The sum is $8e_1+4e_2+4e_3$. This proves
+\eqref{eq:14} by equivariance, and also smoothness and uniqueness.
+
+At a given point take $p=e_i$ and $Q=\sum_j\lambda_je_j$. Differentiate $Q\circ p=\lambda_ip$ and project
+to $V_{ij}$. Using \eqref{eq:10}, for any tangent vector $v$ one obtains
+\begin{equation}\label{eq:15}
+  (dQ(v))_{ij}=(\lambda_i-\lambda_j)(dp(v))_{ij},\qquad j\ne i.
+\end{equation}
+Both gaps are nonzero. Equation \eqref{eq:13} is therefore equivalent to invertibility of $dp$. The
+covering argument at the end of Section~\ref{sec:26} applies again for compact $X$.
+
+Suppose now that $X$ is compact and all values are regular. The other two eigenprojectors are globally smooth by ordering the
+distinct real eigenvalues. Choose one, $p'$. The self-map $f=p'\circ p^{-1}$ of $\OP$ has no fixed point
+since the projectors are orthogonal. But $H^*(\OP;\QQ)=\QQ[u]/(u^3)$ with $\deg u=8$ \cite{r5}. If
+$f^*u=ku$, its Lefschetz number is
+\[
+  L(f)=1+k+k^2=(k+1/2)^2+3/4>0.
+\]
+The Lefschetz fixed point theorem \cite[Theorem 2C.3]{r6} gives a contradiction.
+\end{proof}

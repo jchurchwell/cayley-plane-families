@@ -1,0 +1,4 @@
+s=-2+0.10 vectors V,W  Abel-Plana -19.5597401277973349  Hurwitz -19.5597401277973349  relative difference 1.5e-22
+s=-2+0.10 scalars A-F  Abel-Plana -793775.867129559391  Hurwitz -793775.867129559391  relative difference 4.7e-26
+s=-2-0.07 vectors V,W  Abel-Plana 28.3426891614965074  Hurwitz 28.3426891614965074  relative difference 3.7e-22
+s=-2-0.07 scalars A-F  Abel-Plana -1600399.72530629335  Hurwitz -1600399.72530629335  relative difference 8.0e-26

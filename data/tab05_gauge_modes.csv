@@ -1,0 +1,5 @@
+gauge_block,first_present_in,harmonic_level_E,F4_dimension,m2_fixed_metric,real_modes
+16 x 10,Spin(26),0,1,-36,10
+84,Spin(16) x Spin(10),48,26,-24,26
+84,Spin(16) x Spin(10),72,52,0,52
+36,Spin(9) x Spin(10),48,26,-8,26

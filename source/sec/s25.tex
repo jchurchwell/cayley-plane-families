@@ -1,0 +1,41 @@
+\cayhead{VIII}{INTEGRABILITY}
+\section{Why the regular orbit fails locally}\label{sec:25}
+\subsection*{Reduction to one orbit}
+The two invariant polynomials
+\[
+  \tau_2(q)=\tr(q^2),\qquad \tau_3(q)=\tfrac13\tr(q^3)
+\]
+determine the multiset of eigenvalues. Indeed their cubic is $t^3-\tau_2(q)t/2-\tau_3(q)$. The powers here are
+Jordan powers. Under \eqref{eq:8}, Lemma \ref{lem:1} implies $d(\tau_2\circ Q)=d(\tau_3\circ Q)=0$. Connectedness
+makes both invariants constant. Since permutations of a diagonal frame are realized in $G$, the image
+lies in one orbit.
+
+\subsection*{Why the three choices on the flag manifold fail}
+Suppose this orbit is regular. It is the octonionic flag manifold $G/H$ with $H=\Spin{8}$. Each sum of
+two octets at a diagonal representative $q$ defines a smooth $G$-invariant distribution on $G/H$ by
+translation. In a local trivialization the three possible planes vary smoothly and remain distinct.
+Since the tangent image of an immersion varies continuously, each small branch of the immersion must be
+an integral submanifold of one fixed distribution.
+
+\cayfig{11}{Each solid edge represents eight allowed directions. The dashed edge is the missing octet. A
+rotation on each solid edge generates a rotation on the dashed edge by taking their bracket, shown below each triangle.}
+
+Choose the plane $V_{12}\oplus V_{13}$ at $q$. The other cases are permutations. Denote the corresponding
+distribution by $\Dcal$ and the orbit submersion by $\pi:G\to Gq$. Its inverse image distribution
+\[
+  \Dtilde_g=(d\pi_g)^{-1}(\Dcal_{\pi(g)})
+\]
+is left invariant and includes all vertical vectors. A local integral submanifold of $\Dcal$ would lift
+under $\pi$ to a local integral submanifold of $\Dtilde$.
+
+Real rotations act on $J$ by $q\mapsto RqR^t$. This is a Jordan automorphism because the entries of $R$
+are real. Write $A_{ij}=E_{ij}-E_{ji}\in\so{3}\subset\mathfrak f_4$ using real matrix units. At the
+identity,
+\begin{align}
+  d\pi_1(A_{ij})&=[A_{ij},q]=(\lambda_j-\lambda_i)(E_{ij}+E_{ji}),\label{eq:11}\\
+  [A_{12},A_{13}]&=-A_{23}.\label{eq:12}
+\end{align}
+The first two rotations lift allowed directions. Their bracket projects to a \emph{nonzero} vector in
+the omitted $V_{23}$ since $\lambda_2\ne\lambda_3$. Left translation gives the same obstruction at every
+point. The necessary bracket condition for an integral submanifold therefore fails everywhere. This is a
+real-matrix witness to the familiar bracket structure of the flag manifold (\cite[Theorem~3.1]{r4}, see also \cite{r3}).

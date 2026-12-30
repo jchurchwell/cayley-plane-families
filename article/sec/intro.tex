@@ -1,0 +1,124 @@
+\section{Introduction}\label{sec:intro}
+
+In a compactification on a closed internal manifold, the net number of chiral fermion families is the index of a
+twisted Dirac operator. If the gauge field is identified with the spin connection of the internal space, this
+index is the Euler characteristic, by an argument of Witten \cite{Witten}. If the twisting bundle is independent of the
+metric, the same manifold supports different indices, and the number of families depends on a choice of bundle.
+This paper studies both situations for one fixed chiral multiplet in twenty dimensions, with the Cayley plane
+$\OP=F_4/\Spin9$ as the main example. We ask which indices occur, which of them survive the field equations of a
+simple action, and which geometric conditions select the internal space.
+
+\subsection{Main results}
+Let $X$ be the closed smooth Cayley plane, let $u$ generate $H^8(X;\ZZ)$, and orient $X$ by $\int_Xu^2=1$. For an
+oriented rank-nine spin bundle $V$ on $X$ let $\SV$ be the associated real spin bundle of rank sixteen. The matter
+content, fixed in Section~\ref{sec:setting}, is such that the net number of left-handed $\rep{16}$s of $\Spin{10}$
+in four dimensions is
+\begin{equation}\label{eq:N}
+  N(V)=\int_X e(\SV).
+\end{equation}
+
+Here a family is a full multiplet of the particle group. This reading needs an unbroken particle symmetry (Section~\ref{sec:setting}). As a mathematical quantity $N(V)$ depends on $V$ alone.
+
+\begin{maintheorem}\label{thm:A}
+An integer $N$ equals $N(V)$ for some smooth rank-nine spin bundle $V$ on $X$ if and only if
+\[
+  N\bmod24\in\{0,3\},\qquad N\bmod5\in\{0,3,4\},\qquad N\bmod7\in\{0,3,5,6\}.
+\]
+These are $24$ residue classes modulo $840$, and $840$ is the least positive period. In particular
+$0<\abs N<21$ implies $N=3$, and the values $-21$ and $24$ occur.
+\end{maintheorem}
+
+The hypothesis on the structure group is essential. If $\SV$ is replaced by an arbitrary rank-sixteen
+spin bundle, which the same fermions admit, every integer occurs (Proposition~\ref{prop:spin16}).
+
+For the second result we use the action \eqref{eq:action}. It contains gravity, a cosmological constant tuned by
+the canonical solution, and quadratic and quartic Yang--Mills terms, whose relative weight is a parameter $r\in[0,1]$.
+
+\begin{maintheorem}\label{thm:B}
+Let $w^2g_4+g$ be a smooth warped metric with closed internal space $X=\OP$, where $g$ is any smooth metric on $X$,
+$w>0$ is smooth and $\Ric(g_4)=\ell g_4$. Suppose that, together with smooth purely internal $\Spin9\times\Spin{10}$
+gauge fields on $V$ and on a topologically trivial bundle $W$, and with vanishing fermion background, it solves the field
+equations of \eqref{eq:action}.
+\begin{enumerate}
+\item If $0\le r\le\frac12\bigl(\sqrt{99/20}-1\bigr)=0.6124\ldots$, then $N\in\{0,3\}$. If $\ell\le0$, the same holds for
+  $0\le r\le\frac12(\sqrt5-1)$.
+\item If $0\le r\le0.915593$, then $N\in\{0,3\}$ or $N\le-2136$. If $\ell\le0$, the same holds for $0\le r\le0.918960$.
+\end{enumerate}
+\end{maintheorem}
+
+The canonical homogeneous solution realizes $N=3$. Theorem~\ref{thm:B} is a statement about the solutions that exist. It
+does not say that a solution with $N=0$ is absent or unstable.
+
+The remaining results concern the internal space. Let $\rep{16}$ be the half-spin representation of $\Spin{10}$ on $\CC^{16}$. Then
+$\Sym^2\rep{16}=\rep{10}\oplus\rep{126}$, and the first summand is a product of two spinors with ten outputs.
+
+\begin{maintheorem}\label{thm:C}
+A compact simply connected Riemannian $16$-manifold with a parallel spinor product in the sense of
+Definition~\ref{def:product} is, up to scale, the Cayley plane $\OP$ or the Grassmannian $\Gr$ of quaternionic
+planes in $\HH^4$.
+\end{maintheorem}
+
+Both spaces are spin, and their Euler numbers are three and six. Let $\Alb=H_3(\OO)$ be the Albert algebra with automorphism
+group $G=F_4$, let $\Alb_0$ be its traceless part, and let $G_q$ be the stabilizer of $q\in\Alb_0$. We identify $\OP$ with
+the primitive idempotents of $\Alb$. For $p\in\OP$ write $\Alb_{1/2}(p)=\{v:p\circ v=v/2\}=T_p\OP$.
+
+\begin{maintheorem}\label{thm:D}
+Let $X$ be a connected smooth $16$-manifold without boundary and let $Q:X\to\Alb_0$ be smooth.
+\begin{enumerate}
+\item Suppose that $Q$ is an immersion and that $g\,dQ_x(T_xX)=dQ_x(T_xX)$ for all $x\in X$ and $g\in G_{Q(x)}$. Then
+  $Q=c\,(p-I/3)$ with a constant $c\in\RR\setminus\{0\}$ and a local diffeomorphism $p:X\to\OP$. Conversely, every such map has
+  the stated property.
+\item Suppose that $E\subset X\times\Alb_0$ is a smooth rank-$16$ subbundle with $E_x$ invariant under $G_{Q(x)}$ for every $x$, and
+  that $\pr_{E_x}dQ_x:T_xX\to E_x$ is an isomorphism for every $x$. Then $E_x=\Alb_{1/2}(p(x))$ for a smooth simple
+  eigenprojector $p:X\to\OP$ of $Q$, and $p$ is a local diffeomorphism.
+\end{enumerate}
+If $X$ is compact, $p$ is a diffeomorphism in both cases, and in case \textup{(ii)} $Q$ has a repeated eigenvalue somewhere.
+\end{maintheorem}
+
+\begin{maintheorem}\label{thm:E}
+Let $(Z,h)$ be a closed connected $16$-manifold with $\Ric_h=36h$ and nonnegative sectional curvature. Consider gravity coupled to a
+map into $Z$ with the energy \eqref{eq:mapenergy}, where $\sigma=36$, $0<\eta\le18$ and $\Lambda=0$. Let $e^{2A}g_4+g$, $P:X\to Z$ be a smooth
+solution on a closed connected $16$-manifold $X$ with $\Ric(g_4)=\ell g_4$, all other fields being at rest and without
+stress. Then $\ell\ge0$. If $\ell=0$, then $A$ is constant and $P:(X,g)\to(Z,h)$ is a Riemannian covering.
+\end{maintheorem}
+
+\begin{maintheorem}\label{thm:F}
+No nonempty open subset of $\Gr$ with its symmetric metric, at any scale, has a smooth isometric immersion
+into $\RR^{26}$.
+\end{maintheorem}
+
+The Grassmannian embeds isometrically into $\RR^{27}$ by its projectors, and $\OP$ into $\RR^{26}$. A model with $26$ scalar
+fields of flat kinetic metric therefore distinguishes the two spaces of Theorem~\ref{thm:C}
+(Corollary~\ref{cor:count}). With $27$ scalars both occur, and the solution with six families is linearly stable for a suitable
+potential (Proposition~\ref{prop:six}).
+
+\subsection{Relation to earlier work}
+The equality of the family number with the Euler number for the tangent twist is due to Witten \cite{Witten}. It
+appears in twelve dimensions in \cite{Moffat}, and half the Euler number counts families in \cite{CHSW}. The splitting
+$\rep{44}+\rep{84}-\rep{128}$ used below is the first Euler number multiplet of $F_4$ over
+$\Spin9$ \cite{GKRS,Kostant,PengpanRamond}, and harmonic spinors for homogeneous twists are determined in \cite{Landweber}. Twisted Dirac indices of the Cayley plane were
+considered as a family count in \cite{AndersonJoyce}, for homogeneous bundles whose indices vanish. Every stable class on the
+plane has a homogeneous representative \cite{GonzalezAlvaro}. The question here is which indices occur at rank nine. The
+degrees of self-maps of the plane are known \cite{GoncalvesSpreafico}, and pullbacks by them realize $16$ of the $24$ classes of
+Theorem~\ref{thm:A}.
+
+Symmetric Einstein--Yang--Mills compactifications and their stability are studied in
+\cite{PilchSchellekens,Schellekens,RandjbarSalamStrathdee}, and duality equations for the quartic energy on the other projective planes and spaces in
+\cite{BaisBatenburg}. The weighted Lichnerowicz identity in Section~\ref{sec:warped} is that of
+\cite{ZhouZhu}, see also \cite{Perelman}. Compactification by scalar maps goes back to
+\cite{GellMannZwiebach,OmeroPercacci}. Theorem~\ref{thm:C} is close to the classification of parallel even Clifford
+structures in \cite{MoroianuSemmelmann}, which contains both spaces, and Theorem~\ref{thm:E} to the uniqueness theorem of
+DeTurck and Koiso \cite{DeTurckKoiso}. The orbit and bracket structure behind Theorem~\ref{thm:D} is standard
+\cite{Baez,MareWillems,BettiolMendes,Kollross}. The kernel argument for Theorem~\ref{thm:F} is that of Agaoka and
+Kaneda \cite{AgaokaKaneda84}. The table in \cite[p.~21]{Agaoka} leaves $26$ or $27$ as the least dimension for this
+Grassmannian, and we do not know whether the exclusion of $26$ is already in the literature. Relations between the
+exceptional Jordan algebra and three generations by triality are proposed in \cite{Boyle,DuboisViolette,DuboisVioletteTodorov}.
+
+\subsection{What is not claimed}
+The matter multiplet, the split into $4+16$ dimensions, the actions and the selection conditions are assumptions. We derive no
+physical principle that fixes the internal space or the bundle, and we make no claim of priority and no
+experimental prediction.
+
+An extended account with all computations is \cite{S}, called the \emph{supplement}. We cite its sections
+and appendices by number, for instance [S, App.~F.2]. The computer programs used for finite calculations are listed there.
+Every use of such a calculation is stated where it occurs.

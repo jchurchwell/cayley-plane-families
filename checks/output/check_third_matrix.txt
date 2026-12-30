@@ -1,0 +1,14 @@
+start: largest relative error 1.2654e-6
+step 1 1.4216e-13
+step 2 1.1593e-26
+step 3 2.3724e-52
+step 4 3.2306e-72
+step 5 1.4257e-71
+step 6 1.1684e-72
+step 7 2.7605e-71
+rank test, singular values of d ln(13 values)/d ln(16 numbers): [3.22162e+01 1.59396e+01 7.61130e+00 3.50110e+00 2.30010e+00 1.75050e+00
+ 1.00410e+00 9.15500e-01 6.95400e-01 4.11600e-01 3.72500e-01 2.72300e-01
+ 7.10000e-03]
+tangent directions that change nothing: 3
+strongest dependence of each value on one number: {'t': 0.8, 'c': 1.0, 'u': 15.7, 'b': 0.7, 's': 6.0, 'd': 6.6, 'tau': 0.7, 'mu': 1.9, 'e': 2.2, 'Vus': 6.0, 'Vcb': 2.7, 'Vub': 3.2, 'delta': 4.8}
+error of 1 percent in the 16 numbers, typical error of the values (percent): {'t': 0.8, 'c': 1.7, 'u': 31.9, 'b': 0.8, 's': 9.1, 'd': 9.8, 'tau': 1.0, 'mu': 2.8, 'e': 3.1, 'Vus': 8.4, 'Vcb': 3.5, 'Vub': 5.1, 'delta': 6.5}

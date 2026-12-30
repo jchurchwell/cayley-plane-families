@@ -1,0 +1,6 @@
+panel,label,x,V
+left,r=0 barrier top,0.8,0.966367642
+left,r=0.5 barrier top,0.807725744,1.752521973
+left,r=1 barrier top,0.810535714,2.541189769
+left,"tuned minimum, all r",1,0
+right,Maximum,1,36

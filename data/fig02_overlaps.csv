@@ -1,0 +1,10 @@
+form_degree,block_dimension,squared_overlap_exact,squared_overlap
+degree 8,44,21/32,0.65625
+degree 8,84,11/32,0.34375
+degree 8,128,0,0.0
+degree 0,44,11/64,0.171875
+degree 0,84,21/64,0.328125
+degree 0,128,1/2,0.5
+degree 16,44,11/64,0.171875
+degree 16,84,21/64,0.328125
+degree 16,128,1/2,0.5

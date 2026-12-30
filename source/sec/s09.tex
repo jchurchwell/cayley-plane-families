@@ -1,0 +1,39 @@
+\cayhead{III}{CLASSICAL FIELDS}
+\section{A radius is only one fluctuation}\label{sec:9}
+In the minimal gauge theory use $X=\OP$, the product gauge group $\Spin{9}\times\Spin{10}$ and
+$L_0=1$. For each factor use its vector trace, sum ordered matrix entries and use orthonormal
+exterior monomials. Let $F_\ell$ denote the curvature of the twenty-dimensional connection, with $\ell=9,10$ for
+the two factors. In the backgrounds below only its internal components are nonzero. The chosen
+classical action density, omitting the volume element, is
+\begin{equation}\label{eq:4}
+  \tfrac12\Rcal-\Lambda-U_2-U_4,\quad
+  U_2=\tfrac{1-r}{16}\sum_\ell|F_\ell|^2,\quad
+  U_4=\tfrac{72r}{1419264}\sum_\ell|F_\ell\wedge F_\ell|^2.
+\end{equation}
+The matrix product in the wedge square is essential. Here $0\le r\le1$ and $\Lambda=72(2+r)$ tunes a
+flat canonical solution. At $r=1$ flat spectator connections have degenerate quadratic kinetic
+terms. We use the endpoint only where the argument permits it.
+
+\subsection*{The homogeneous background}
+The symmetric reference metric satisfies $\Ric=36g_0$, with scalar curvature 576. The canonical
+field has squared norms $2{,}304$ and $1{,}419{,}264$ respectively. Put $g_X=g_0/x$, so $x=L_0^2/L^2$. The
+four-dimensional Einstein-frame potential is
+\[
+  V_{\mathrm{can}}=72x^8[2+r-4x+2(1-r)x^2+rx^4].
+\]
+Its derivative is $V_{\mathrm{can}}'=288x^7(x-1)f_r(x)$ with $f_r(x)=3rx^3+3rx^2+(5-2r)x-(4+2r)$. At $x=1$ it vanishes and is stationary. The kinetic coefficient of $\log L$ is 144 in the convention
+$\tfrac12K(\partial\log L)^2$. Hence $\msize=V''(1)/36=8(1+2r)$. The $x^8$ factor comes from the
+internal volume and the rescaling to Einstein frame.
+
+\cayfig{4}{Left, the canonical potential near the tuned stationary point. To the left of the barrier the
+potential falls back to zero as the internal space grows. The stationary point at $x=1$ is therefore a
+local minimum, level with the decompactified limit. Right, the empty connection at its own illustrative
+tuning $\Lambda=324$. The panels use independent vertical scales and different cosmological constants.}
+
+The top of the barrier is a second solution on the same bundle, with three families. It lies at the only positive zero $x_*<1$
+of $f_r$. With $\Ric(g_4)=\lambda g_4$ it has $\lambda=8(1-x_*^2)(2+r+3rx_*^2)>0$, and its size is unstable. At $r=0$ it has $x_*=4/5$ and $\lambda=144/25$.
+
+With no internal field $V=x^8(\Lambda-288x)$. For $\Lambda>0$ the only stationary point at positive $x$
+is $x=\Lambda/324$. It has $m^2=-72x=-6H_{\dS}^2$, measured in the direct-product metric, that is, after
+dividing the Einstein-frame value by $x^8$. With the value $\Lambda=72(2+r)$ of the canonical solution this is $x=(4+2r)/9$, a solution of the same action with $N=0$ and $\lambda=8(2+r)$. This instability concerns the empty connection. An
+index of zero does not imply that all internal fields vanish.

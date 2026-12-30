@@ -1,0 +1,29 @@
+Vector, spin and Euler indices (a**2 + 7*a - 2*b)/10080 (a**2 - 28*a + 68*b)/40320 (a**2 - 4*b)/16
+Spin index after vector constraint -(272*j - k**2 - k)/32
+Index residues mod 24 [0, 3]
+k -1 admissible j parity 0
+k 0 admissible j parity 0
+k 3 admissible j parity none
+k 4 admissible j parity none
+k -4 admissible j parity none
+k -5 admissible j parity none
+k 15 admissible j parity 1
+k -16 admissible j parity 1
+k=-1, N=1263 would have Spin index -17/2.
+normF, G, trG, normomega 2304 1419264 0 980995276800 702
+omega 23040 Counter({1: 256, -1: 192, -2: 130, 2: 122, -14: 2}) 1848
+dual True
+ratio {Fraction(30, 1)}
+J blocks Counter({112: 15, 140: 1})
+J exact eigenvalues, multiplicities {-22: 126, -2: 924, 2: 495, 10: 231, 30: 44}
+Canonical equality JG=30G for every entry.
+Bianchi alternation injective, certified rank 704
+Spin representation wedge-square eigenvalue: -22
+Positive eigenspace norms and count Counter({240: 126})
+Positive side alternation Gram spectrum {0: 784, 144: 672, 440: 432, 594: 128}
+Hodge sign in raw first eight coordinates negative flux {-1}
+Hodge sign in raw first eight coordinates positive flux {1}
+Off diagonal static curvature operator {0: 9, 128: 825, 352: 36, 416: 84, 448: 126}
+Off diagonal electric operator {196: 128, 448: 16}
+Extra transverse scalar lower bound m^2 L0^2 >= 16
+All checks passed.

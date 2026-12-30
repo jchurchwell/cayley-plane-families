@@ -1,0 +1,23 @@
+normF, G, trG, normomega 2304 1419264 0 980995276800 702
+omega 23040 Counter({1: 256, -1: 192, -2: 130, 2: 122, -14: 2}) 1848
+dual True
+ratio {Fraction(30, 1)}
+J blocks Counter({112: 15, 140: 1})
+J exact eigenvalues, multiplicities {-22: 126, -2: 924, 2: 495, 10: 231, 30: 44}
+Canonical equality JG=30G for every entry.
+shape 9 norm ratio 1/2 projection fractions {10: Fraction(1, 1)} TT correction >= -72
+shape 126 norm ratio 5/28 projection fractions {-22: Fraction(3, 5), -2: Fraction(2, 5)} TT correction >= -1035/182
+Bianchi alternation injective, certified rank 704
+Spin representation wedge-square eigenvalue: -22
+Integrated J/30 coefficients 44352 15840 -6336
+Opposite orbit ratio <=11/64 vs fixed point 77/288
+Nonzeros in wedge derivative and lifted J 786240 3980340
+4320-dimensional U lower bound certified by 8 primes: 704
+Metric/gauge intertwiners verified on 9, 126, 84
+Nonscalar TT types using 9 through 360 {156: (5, 1, 1, 1), 224: (7, 1, 1, 1), 300: (9, 1, 1, 1)}
+Zero field m^2/H^2 = -6
+Scalar TT surplus (5*E - 192)*(14*E**3 - 335*E**2 - 67206*E - 840672)/(28*(2*E - 137)*(5*E**2 - 36*E + 2304))
+At E=104 314429/23359
+E=156 sufficient shape margin 93477/123592
+Spherical Spin(10) background Dirac square bound 36 in local radius units
+All exact checks passed.

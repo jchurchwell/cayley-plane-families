@@ -1,0 +1,5 @@
+indices_forced_to_zero,sign_of_lambda,weight_b,r_bound,exact_form,allowed_N,value_in_figure
+Both indices,any sign,1,0.6124297730643494,(sqrt(99/20)-1)/2,N = 0 or 3,0.612429
+Both indices,lambda <= 0,1.5,0.6180339887498948,(sqrt(5)-1)/2,N = 0 or 3,0.618033
+Vector only,any sign,1,0.9155936580462665,"root of 66415r^3-203085r^2+203853r-67375 in (0.9,0.95)","N = 0, 3 or N <= -2136",0.915593
+Vector only,lambda <= 0,1.5,0.9189603464335496,"root of 43011r^3-131625r^2+132145r-43659 in (0.9,0.95)","N = 0, 3 or N <= -2136",0.918960

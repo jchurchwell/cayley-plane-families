@@ -1,0 +1,43 @@
+\cayhead{VIII}{INTEGRABILITY}
+\section{Where the two criteria separate}\label{sec:28}
+\subsection*{A field with two stabilizer types}
+Theorem \ref{thm:3} forces the topology of a compact source, but its image need not be a single orbit. Let
+$X=\OP$ and use $p$ itself as the coordinate in $J$. Consider the rank-nine bundle with fibers
+\[
+  B_p=\{H\in J:p\circ H=0,\ \tr H=0\}.
+\]
+In a frame with $p=e_1$ it consists of the traceless Hermitian lower $2\times2$ block. Choose a nonzero
+smooth section $H$ supported in a small trivializing patch. For sufficiently small $\epsilon\ne0$ put
+\[
+  Q(p)=p-I/3+\epsilon H(p),\qquad E_p=J_{1/2}(p).
+\]
+The eigenvalue $2/3$ is simple everywhere. The lower eigenvalues are $-1/3\pm\epsilon h(p)$, where
+$h(p)^2=\tr(H(p)^2)/2$. The stabilizer preserves $E_p$ because it fixes the simple top eigenprojector.
+Equation \eqref{eq:15} shows that the projected differential is invertible, since the top projector map is
+the identity. Wherever $H(p)\ne0$ the stabilizer is $\Spin{8}$. Outside the support it is $\Spin{9}$. This
+also explains why the bracket argument requires equality of the tangent image with the invariant plane.
+
+\cayfig{13}{Eigenvalues along a path crossing the support of a smooth corner perturbation. The size and
+profile of the perturbation are illustrative. The top eigenvalue remains isolated. Splitting and rejoining the other two changes the stabilizer while preserving
+the projected rank.}
+
+\subsection*{A full-rank map with no invariant-plane requirement}
+A regular orbit contains a coordinate ball in $\RR^{24}$. In that chart take a small round $S^{16}$ in a
+17-dimensional linear subspace, then map it back into the orbit. This is a smooth embedding of a closed
+spin manifold, entirely in the $\Spin{8}$ stratum. It has an induced Riemannian metric and an ordinary
+Dirac operator. Its existence rules out a conclusion based solely on dimension, full rank, or the
+availability of spinors.
+
+\begin{table}
+\caption{Comparison for a connected compact source without boundary. A full-rank differential by itself
+permits the sphere counterexample.}\label{tab:11}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lll@{}}
+\toprule
+Condition on the differential & Source forced to be $\OP$ & Stabilizers permitted\\
+\midrule
+Invariant image, \eqref{eq:8} & Yes & $\Spin{9}$ everywhere\\
+Full rank after projection, \eqref{eq:13} & Yes & $\Spin{9}$ somewhere, possibly both\\
+Full rank alone & No & $\Spin{8}$ everywhere is possible\\
+\bottomrule
+\end{tabular*}
+\end{table}

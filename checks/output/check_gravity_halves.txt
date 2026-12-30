@@ -1,0 +1,6 @@
+Numerical weights 11704 t cutoff .008
+Gravity and the 27 fields -0.4816684221715431 -1.466067098062924
+Adding the tabulated particles for p=eta=1 gives the following density shifts
+126 four 1.1579337 2.025272
+54+126 four -0.94388848 -6.6306572
+54+126 zero -29.060895 -82.823006

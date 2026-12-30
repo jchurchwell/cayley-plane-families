@@ -1,0 +1,33 @@
+\cayhead{II}{TOPOLOGY}
+\section{Realizing the allowed counts}\label{sec:7}
+Modulo five, \eqref{eq:3} gives $-a(a+1)$. Modulo seven it gives $3a^2$. Modulo nine the value is
+$3a$. The Chinese remainder theorem permits independent choices of $\epsilon$ and $a$ modulo
+$3,5,7$. Changing $j$ by two at fixed $a$ changes $N$ by 2520. The resulting 72 classes modulo
+2520 reduce to the following 24 modulo 840. Each projected set in Theorem~\ref{thm:1} has trivial
+translation stabilizer, so every period is a multiple of 840.
+
+\cayfig{3}{Each occupied cell represents $N=24b$ or $24b+3$ modulo 840. Exactly 24 of the 840
+integers survive. A residue is a topological permission, with no implied solution or probability.}
+
+\subsection*{Extending a prescribed charge}
+Write $X=S^8\cup_\sigma e^{16}$. Let $\alpha:S^8\to B\Spin{9}$ be the restriction of the canonical
+bundle, so $\alpha\sigma=0$. The defect of additivity on pinching the target sphere of $\sigma$ lies
+in the kernel for $S^8\vee S^8\to S^8\times S^8$. The single relative sixteen-cell gives the
+Whitehead product as generator. Bilinearity then gives
+\[
+  (a\alpha)\sigma=a(\alpha\sigma)+c\binom{a}{2}[\alpha,\alpha]
+\]
+for an integer $c$, including negative $a$ by the same recurrence. It is the Hopf invariant of $\sigma$ up to sign~\cite[Ch.~XI]{Whitehead1978}, so
+$c=\pm1$. The proof does not use its value. The target
+$\pi_{14}\Spin{9}=\ZZ/8\oplus\ZZ/2$ has exponent eight \cite{r12}. The binomial factor is divisible
+by eight for both allowed charge classes. Thus every allowed charge extends.
+
+\subsection*{Varying the top cell at fixed charge}
+Change the gluing on a small ball by a map $S^{15}\to\Spin{9}$. The Euler number changes by the
+degree of its action on a unit spinor. The orbit fibration has exact sequence
+\[
+  \pi_{15}\Spin{9}\Longto\ZZ\Longto\pi_{14}\Spin{7}\Longto\pi_{14}\Spin{9}\Longto0.
+\]
+Mimura's table gives $\pi_{14}\Spin{7}=\ZZ/2520\oplus\ZZ/8\oplus\ZZ/2$. The last surjection has
+kernel of order 2520. The possible degree changes are precisely $2520\ZZ$. This realizes all the
+lifts and completes the proof of Theorem~\ref{thm:1}.\hfill$\square$%

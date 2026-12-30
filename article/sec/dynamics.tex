@@ -1,0 +1,112 @@
+\section{What the dynamics does not decide}\label{sec:dynamics}
+
+Theorem~\ref{thm:B} leaves $N=0$ and $N=3$. This section gives three results that limit further conclusions. The action \eqref{eq:action} itself has solutions with both numbers. The one-loop energy
+does not order two backgrounds with these numbers without additional input, and an extended action has a linearly stable solution with $N=0$ beside one with $N=3$.
+
+\subsection{Further solutions of the minimal action}
+\begin{proposition}\label{prop:further}
+Let $0\le r\le1$, $w=1$, $F_{10}=0$ and $g=g_0/x$ with a constant $x>0$. Besides the canonical solution, the action \eqref{eq:action} has the following solutions.
+\begin{enumerate}
+\item The flat connection on the trivial bundle, with $x=\frac{4+2r}9$, $\ell=8(2+r)$ and $N=0$.
+\item The connection $A_0$ on $V_0$, with $x=x_*$, $\ell=8(1-x_*^2)(2+r+3r\,x_*^2)>0$ and $N=3$. Here $x_*\in(0,1)$ is the only positive zero of
+\[
+  f_r(x)=3r\,x^3+3r\,x^2+(5-2r)\,x-(4+2r).
+\]
+\end{enumerate}
+In both the size of $X$ has negative squared mass. For $w=1$, $F_{10}=0$ and these two connections no other positive $x$ gives a solution.
+\end{proposition}
+\begin{proof}
+Both connections solve the gauge equations for every $x$, since $F$ and $F\wedge F$ are parallel. By isotropy the internal Einstein equation is equivalent to its trace. With $R_g=576x$, \eqref{eq:trace} and
+\eqref{eq:ext} read
+\[
+  5184\,x=16\Lambda+20U_2+24U_4,\qquad 9\,\ell=\Lambda-U_2-3U_4 .
+\]
+For the flat connection $U_2=U_4=0$, which gives (i). For $A_0$ one has $U_2=144(1-r)x^2$ and $U_4=72r\,x^4$. The first equation becomes $(x-1)f_r(x)=0$ and the second gives the stated $\ell$. The polynomial $f_r$ increases on
+$x\ge0$, $f_r(0)<0$ and $f_r(1)=1+2r>0$. The effective potential of the size in the four-dimensional Einstein frame is
+$V(x)=x^8(\Lambda+U_2+U_4-288x)$, with $V'=288x^7(4+2r-9x)$ in the first case and $V'=288x^7(x-1)f_r(x)$ in the second. At both solutions $V''<0$, and the kinetic term of the size is positive.
+\end{proof}
+
+At $r=0$ the second solution has $x_*=\frac45$ and $\ell=\frac{144}{25}$. The potential for $A_0$ has a minimum at the canonical solution $x=1$, and $x_*$ is the top of the barrier that separates it from large sizes.
+Neither solution has a flat exterior, and neither is a stable competitor of the canonical solution. The next subsections compare backgrounds with a flat exterior.
+
+\subsection{One-loop energies}
+Consider the action \eqref{eq:action} on $(X,g_0)$ with a common radius $L$, a flat exterior and $0\le r<1$, where $\Ric=36g/L^2$. Let $A_3$ be the canonical connection in the first
+factor, with $N=3$. Let $A_{\mathrm p}$ be the same connection placed in the particle factor, acting on nine of the ten directions, with the first
+connection trivial. It breaks the particle group and has no light family. Its particle bundle $V_0\oplus\RR$ is not trivial, so this background is outside Theorem~\ref{thm:B}. Both backgrounds have the same classical energy. The numbers below concern the nine gauge directions and the fermions in which their
+spectra differ.
+
+For a spectrum of positive squared masses $y/L^2$ with multiplicities $d_y$, let $Z(s)=\sum d_yy^{-s}$, continued analytically. One real bosonic polarization contributes \cite{Vassilevich}
+\begin{equation}\label{eq:oneloop}
+  L^4V=-\frac{Z'(-2)+\bigl(\frac32+\log(\mu L)^2\bigr)Z(-2)}{64\pi^2},
+\end{equation}
+and one internal Weyl component $-2$ times this expression. Here $\mu$ is the renormalization scale. Hence
+\[
+  L^4(V_3-V_{\mathrm p})=A(r)+D(r)\log(\mu L)^2+C_{\mathrm{loc}}(\mu),
+\]
+where $C_{\mathrm{loc}}$ is the difference of the finite local terms.
+
+\begin{proposition}\label{prop:loop}
+For $0\le r<1$ one has $-1320<64\pi^2D(r)<-1140$. The sign of $V_3-V_{\mathrm p}$ is not determined by the action \eqref{eq:action}.
+\end{proposition}
+\begin{proof}
+The bound on $D$ is proved with rational arithmetic from the spectra in [S, App.~E]. As $D\ne0$, the local term must depend on $\mu$. The gauge symmetries allow, for instance, the local density $\Rcal^4\bigl[(\abs{F_9}^2)^3-(\abs{F_{10}}^2)^3\bigr]$, which
+has opposite nonzero values on the two backgrounds. Its finite coefficient is not fixed by \eqref{eq:action}, so $C_{\mathrm{loc}}$ can have either sign and any size.
+\end{proof}
+
+The finite part also depends on the subtraction. At $r=\frac2{15}$ formula \eqref{eq:oneloop}, with three polarizations for each massive vector, gives $A=-0.5006$ and $D=-1.8494$. With the constant $\frac56$ for vectors
+\cite{Martin} in place of $\frac32$ one obtains $A=+0.1828$ [S, Sec.~12 and App.~D]. The difference is a finite local term.
+
+\subsection{A competitor with zero families}
+We now extend the action and ask whether linear stability and the number of unbroken gauge generators exclude $N=0$. The extension contains
+\begin{enumerate}
+\item a map $P$ to an ungauged copy of $(X,g_0)$ with the energy \eqref{eq:mapenergy}, where both gauge energies in \eqref{eq:action} are multiplied by $\gamma=1-\sigma/36$;
+\item scalars in the $\rep{54}$ and complex $\rep{126}$ of $\Spin{10}$ with a potential that breaks $\Spin{10}$ to the standard group, and a second field in the $\rep{126}$ with values in the bundle of real homomorphisms from $\SV$ to $P^*TX_0$, where $X_0$ is the target. On the canonical bundle it uses the parallel
+identification of these two bundles. On the trivial bundle, where no isomorphism exists, it vanishes;
+\item a pair of linear frames $(A,C)$ of $V$ and $\SV$ with a potential of strength $\lambda_Z$ and an additive energy $\delta$ for invertible frames.
+\end{enumerate}
+The potentials are written out in [S, App.~I.1].
+
+\begin{proposition}\label{prop:zero}
+For $\sigma=\eta=18$, $\gamma=\frac12$, $r=0$, $\Lambda=\frac{153}4$, $\lambda_Z=\frac{27}{20}$, $\delta=\frac{567}4$ and unit strength of the link, the extended action has two solutions on direct products with a flat
+exterior and equal vacuum energy, in both cases with $P=\mathrm{id}$:
+\begin{enumerate}
+\item the canonical connection on $V_0$ with $g=g_0$, $(A,C)=0$ and $N=3$;
+\item a flat connection on the trivial bundle with $g=\frac23g_0$, invertible frames and $N=0$.
+\end{enumerate}
+In both the particle connection is flat, and there are twelve massless gauge generators, those of the standard group. In both the scalar fluctuations have no negative squared mass.
+\end{proposition}
+\begin{proof}
+We derive the size of the second solution. The rest is in [S, Sec.~18, App.~H and App.~I]. Let $g=g_0/x$, so that $B=xI$ and $\Ric_g=36x\,g$. All gauge energies vanish, and the frames contribute the constant $\delta$. Put
+$\bar\Lambda=\Lambda+\delta$. The energy of the map is $U_P=144x+144(x-1)^2$. The trace-reversed Einstein equations read
+\[
+  36x=2x(18x-9)+\ell,\qquad \ell=\tfrac19\bigl(\bar\Lambda+U_P-16x(18x-9)\bigr)=\tfrac19\bigl(\bar\Lambda+144-144x^2\bigr),
+\]
+hence $\ell=18x(3-2x)$ and $\bar\Lambda=486x-180x^2-144$. For $\ell=0$ this gives $x=\frac32$ and $\bar\Lambda=180$. The effective potential of the size in the four-dimensional Einstein frame is
+\[
+  x^8\bigl(\bar\Lambda+U_P-\tfrac12\cdot576x\bigr)=144\,x^8\bigl(x-\tfrac32\bigr)^2 ,
+\]
+so the size has positive squared mass, which is $18$ in units where $\Ric_{g_0}=36g_0$.
+\end{proof}
+
+
+The equality of the two energies has been arranged by the choice of $\delta$ and of $\Lambda+25\lambda_Z$. The stability analysis has to treat the metric, the gauge field and the map together. If $t$ and $p$ are the amplitudes of the gauge
+field and the map in a scalar harmonic with $-\Delta=E$, elimination of the common gravitational constraint produces the term $-1728\,\gamma(1-\gamma)E\,(t-p)^2$, which separate treatments of the two sectors miss [S, Sec.~19]. Table~\ref{tab:zero} compares the two solutions.
+
+\begin{table}[ht]
+\caption{The two solutions of Proposition~\ref{prop:zero} [S, Table~8]. Squared masses are given in units where $\Ric_{g_0}=36g_0$. \textsuperscript{a}The lowest one in the first coupled scalar harmonic.
+The higher harmonics are shown to be positive, but not to lie above this value. \textsuperscript{b}The size mode.}\label{tab:zero}
+\begin{tabular}{lll}
+\toprule
+& $N=3$ & $N=0$\\
+\midrule
+inverse size $x$ & $1$ & $\frac32$\\
+squared mass of the size & $12$ & $18$\\
+selected squared masses in the metric, gauge and map sector & $6.002$\textsuperscript{a} & $18$\textsuperscript{b}\\
+massless gauge generators & $12$ & $12$\\
+squared speeds of short map waves (gravity: $1$) & $3$, $5$ & $\frac52$, $4$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The proposition has clear limits. The extended action contains many added fields, its map waves leave the gravitational light cone, and the statement is
+classical and linear. It says nothing about tunneling or about the minimal action \eqref{eq:action}. It does show that counting massless gauge bosons and testing linear stability do not by themselves exclude $N=0$.

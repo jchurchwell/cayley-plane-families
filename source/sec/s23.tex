@@ -1,0 +1,36 @@
+\cayhead{VIII}{INTEGRABILITY}
+\section{Can the hidden directions fit together?}\label{sec:23}
+A traceless Hermitian $3\times3$ octonionic matrix with two equal eigenvalues has a 16-dimensional
+orbit. A matrix with three distinct eigenvalues has a 24-dimensional orbit. Dimension counting alone
+cannot exclude a 16-dimensional surface in the larger orbit. We ask whether it can carry tangent planes
+that respect all the symmetries of their base points.
+
+Let $J=H_3(\OO)$, let $J_0=\ker(\tr:J\to\RR)$, and let $G=\Aut(J)=F_4$ be compact. Write $G_q$ for the
+stabilizer and $Gq$ for the orbit of $q\in J_0$. All manifolds below are nonempty and without boundary. We identify $\OP$ with
+the primitive idempotents in $J$.
+
+\cayfig{10}{The two-dimensional plane of traceless diagonal matrices. The circle holds $\tr Q^2$ fixed.
+The three lines are eigenvalue coincidences. Permutations give six copies of the shaded chamber. The
+square marks its middle, where $\det Q=0$. The origin does not lie on the circle.}
+
+\begin{theorem}\label{thm:2}
+Let $X$ be a connected smooth $16$-manifold and let $Q:X\to J_0$ be a smooth immersion. Assume
+\begin{equation}\label{eq:8}
+  g\,dQ_x(T_xX)=dQ_x(T_xX)\qquad\text{for every }x\in X\text{ and every }g\in G_{Q(x)}.
+\end{equation}
+Then there is a constant $a\in\RR\setminus\{0\}$ and a local diffeomorphism $p:X\to\OP$ such that
+\begin{equation}\label{eq:9}
+  Q(x)=a\bigl(p(x)-I/3\bigr).
+\end{equation}
+If $X$ is compact, $p$ is a diffeomorphism. Conversely, every map of the form \eqref{eq:9} with these
+local hypotheses satisfies \eqref{eq:8}.
+\end{theorem}
+
+The condition concerns the tangent \emph{image}. No action on $X$ is assumed, and different preimages of
+a point need not be assigned the same plane in advance. The standard orbit and bracket descriptions
+enter the proof explicitly. The extra hypothesis in \eqref{eq:8} is the part that a physical application
+must justify.
+
+This criterion demands that the matrix field itself supply the tangent directions. It does not compare
+the masses of two different particle lists. We use $a$ locally for the scale of this immersion,
+unrelated to the integer $a$ of Part II.

@@ -1,0 +1,26 @@
+e_a^e_b on nine directions         h/f^2=0.000000  k^2/f^2=0.888889  (G.1) right side=0.888889  holds:True
+e_a^e_b, rank 2                    h/f^2=0.000000  k^2/f^2=0.500000  (G.1) right side=0.888889  holds:True
+e_a^e_b, rank 3                    h/f^2=0.000000  k^2/f^2=0.666667  (G.1) right side=0.888889  holds:True
+e_a^e_b, rank 5                    h/f^2=0.000000  k^2/f^2=0.800000  (G.1) right side=0.888889  holds:True
+e_a^e_b, rank 7                    h/f^2=0.000000  k^2/f^2=0.857143  (G.1) right side=0.888889  holds:True
+eight planes, one gauge plane      h/f^2=0.935414  k^2/f^2=4.000000  (G.1) right side=14.088215  holds:True
+1 planes, one gauge plane          h/f^2=0.000000  k^2/f^2=0.500000  (G.1) right side=0.888889  holds:True
+2 planes, one gauge plane          h/f^2=0.707107  k^2/f^2=1.000000  (G.1) right side=10.866642  holds:True
+4 planes, one gauge plane          h/f^2=0.866025  k^2/f^2=2.000000  (G.1) right side=13.109091  holds:True
+canonical                          h/f^2=0.517070  k^2/f^2=2.250000  (G.1) right side=8.185091  holds:True
+   canonical: factor 2.0  f^2= 2304.0  h^2= 1419264.0  lowest and highest eigenvalue of K_V -72.00000000000018 16.000000000000096  scalar R/4=144
+random                             h/f^2=0.308231  k^2/f^2=0.480699  (G.1) right side=5.238235  holds:True
+random                             h/f^2=0.307670  k^2/f^2=0.464216  (G.1) right side=5.230325  holds:True
+random                             h/f^2=0.308255  k^2/f^2=0.461339  (G.1) right side=5.238569  holds:True
+random                             h/f^2=0.309149  k^2/f^2=0.467557  (G.1) right side=5.251189  holds:True
+random                             h/f^2=0.309009  k^2/f^2=0.474688  (G.1) right side=5.249214  holds:True
+random                             h/f^2=0.306849  k^2/f^2=0.468644  (G.1) right side=5.218729  holds:True
+random, rank one tensor            h/f^2=0.565939  k^2/f^2=1.555421  (G.1) right side=8.874669  holds:True
+random, rank one tensor            h/f^2=0.600167  k^2/f^2=1.816560  (G.1) right side=9.357643  holds:True
+random, rank one tensor            h/f^2=0.567105  k^2/f^2=1.617332  (G.1) right side=8.891128  holds:True
+random, rank one tensor            h/f^2=0.615160  k^2/f^2=1.689828  (G.1) right side=9.569210  holds:True
+random simple v_a^v_b              h/f^2=0.000000  k^2/f^2=0.823501  (G.1) right side=0.888889  holds:True
+random simple v_a^v_b              h/f^2=0.000000  k^2/f^2=0.836100  (G.1) right side=0.888889  holds:True
+random simple v_a^v_b              h/f^2=0.000000  k^2/f^2=0.837506  (G.1) right side=0.888889  holds:True
+random simple v_a^v_b              h/f^2=0.000000  k^2/f^2=0.823736  (G.1) right side=0.888889  holds:True
+largest ratio left/right of (G.1): 1.0000000000000036

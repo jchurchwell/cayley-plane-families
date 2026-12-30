@@ -1,0 +1,5 @@
+3 M36 - M84      : symmetric part, size (6.245004513516506e-16, 0.05555555555555569)
+7 M9-4 M36-M126  : symmetric part, size (1.142855878819357e-15, 0.13580246913580268)
+single channel 36: symmetric part, size (0.02469135802469147, 0.02006172839506178)
+row Z: 352 z36+416*3 z36+448(7 z9-4 z36) = 3136 z9 + -192 z36   (paper 3136, -192)
+skew trace on 9: lhs 128  rhs 128

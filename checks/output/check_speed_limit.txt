@@ -1,0 +1,2 @@
+PASS: closed system, agreement with the printed matrix at e = 0, m^2 = E + 10g/3 +- (g/3) sqrt(10E + 100), size 20g/3,
+      squared speeds 1 - g/18, 1, 18/(18 + g), window -d/16 < e <= -d

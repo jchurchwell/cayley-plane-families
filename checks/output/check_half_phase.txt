@@ -1,0 +1,25 @@
+ok   ordinary: no plane among 4000 is its own partner, least distance 2.83
+ok   rotated: no plane among 4000 is its own partner, least distance 2.00
+      ordinary: the loop turns 6 axes by +1, 10 by -1 and 0 by other angles []
+ok   ordinary: 16 dimensions, orientable
+ok   ordinary: agrees with the blocks
+ok   ordinary: the loop twice is the full circle on the cover
+      rotated: the loop turns 4 axes by +1, 4 by -1 and 8 by other angles [-90. -90. -90. -90.  90.  90.  90.  90.]
+ok   rotated: 16 dimensions, orientable
+ok   rotated: agrees with the blocks
+ok   rotated: the loop twice is the full circle on the cover
+      ordinary: powers of a that this forces to vanish: [16]
+ok   ordinary: a^4 is not forced to vanish
+ok   ordinary: a^8 is not forced to vanish
+      rotated: powers of a that this forces to vanish: [8, 12]
+ok   rotated: a^4 is not forced to vanish
+ok   rotated: a^8 is forced to vanish
+ok   five-sphere of planes on the ordinary half, 200 points
+ok   numbers of flips whose lift squares to one: [0, 4, 8]
+      0 flips: sum 1/2, difference 0/2
+      4 flips: sum 0/2, difference 1/2
+      8 flips: sum 1/2, difference 0/2
+ok   sum rule leaves only 4
+ok   difference rule leaves 0 and 8
+      cheapest loop that each rule leaves: {'no rule': 0, 'sum': 4, 'difference': 0}
+ALL PASS

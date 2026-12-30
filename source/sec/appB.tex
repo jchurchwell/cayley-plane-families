@@ -1,0 +1,200 @@
+\cayappendix{B}{HARMONICS}{Gauge and metric modes on the symmetric plane}\label{app:B}
+We use the two-derivative limit $r=0$ of the minimal action \eqref{eq:4}. Put $d=16$ and $\rho=36$, so that
+$\Ric=\rho g$ and $\Lambda=d\rho/4=144$. In this appendix the dot in $F_{mi}\cdot F_{nj}$ is the trace form of the
+first factor in the real sixteen-dimensional tangent representation. It is twice the vector trace of Part III. With
+all ordered $m,n$ this gives $U_2=\tfrac\alpha4F_{mn}\cdot F^{mn}$ with $\alpha=\tfrac1{16}$, and the background
+equation is $\alpha F_{mp}\cdot F_n{}^p=\rho g_{mn}$. Quadratic forms denote second variations of \eqref{eq:4}. The
+purpose is to identify the physical modes before estimating their signs.
+{\color{cayteal}\textsf{Program: \script{audit_holonomy.py}.}}
+
+\subsection*{B.1 Scalar and vector constraints}
+A four-dimensional scalar can come from the internal metric, the external metric trace, an internal gauge
+one-form or longitudinal components. For a propagating Fourier mode, remove the longitudinal shear of the
+external metric, the external-gradient part of the mixed metric and the external-gradient gauge potential
+using coordinate and gauge transformations. Keep the corresponding constraint equations. Write the remaining
+variations as
+
+\[
+h_{\mu\nu}=2a\,\eta_{\mu\nu},\qquad h_{mn}=2b\,g_{mn}+h^{TT}_{mn}+2\nabla_{(m}\xi_{n)},\qquad
+\delta A_m=u_m+\xi^pF_{pm}+D_m\chi,
+\]
+where $h^{TT}$ is traceless and divergence free and $D^mu_m=0$. The part $h^{TT}$ is orthogonal to the
+other two. Those two are not orthogonal to each other when $\divg\xi\ne0$. The last formula is the gauge
+decomposition of the relative connection. The static potential is independent of
+$\xi,\chi$ because a simultaneous internal pullback and a gauge change are redundancies. They still enter the
+kinetic terms and the constraints.
+
+For a normalized nonconstant scalar harmonic $f$ with $-\nabla^2f=Ef$, use $a,b$ also for its two amplitudes.
+Define
+
+\[
+w_m=\nabla^pf\,F_{pm},\qquad t=\frac{\alpha\langle u,w\rangle}{\rho E},\qquad u=tw+u_\perp.
+\]
+
+Inner products here include the integral over $X$. Parallel curvature gives $D^mw_m=0$ and
+$\alpha\norm{w}^2=\rho E$. The external shear constraint is $2a+db+\divg\xi=0$ in harmonic components.
+Projecting the mixed Einstein equation on $df$ gives
+
+\[
+3a+(d-1)b+\rho t=0.
+\]
+
+The gradient piece of $\xi$ cancels between the two sides. A coexact vector has zero gradient projection. The
+term $D\chi$ drops out against $w$. One can check the same relation by making the static quadratic form
+stationary in the warp factor $a$.
+
+The remaining mixed and gauge constraints can only restrict this test space. For clarity, the four-dimensional
+scalar kinetic norm after the shear constraint, in the normalization of the static form, is
+
+\[
+2\norm{a}^2+\tfrac14\norm{h_{mn}}^2+\alpha\norm{\delta A_m}^2
+\]
+with the positive spectator kinetic term understood separately. In the kernel of the static form, if
+$a,b,h^{TT},u$ all vanish, the remaining fields are a pure internal transformation. The mixed and gauge
+constraints then impose orthogonality to these same transformations. Explicitly, for $\divg\xi=0$, test the
+mixed equation with $\xi$ and the gauge constraint with $\chi$. This gives
+$\tfrac14\norm{\Lie_\xi g}^2+\alpha\norm{\iota_\xi F+D\chi}^2=0$. Only transformations leaving the background
+unchanged survive. Thus there is no additional propagating massless scalar from these variables.
+Four-dimensional vector polarizations are outside this scalar test.
+
+For the constant scalar, the shear constraint gives the four-dimensional Einstein-frame rescaling. With
+$x=\exp(-2b)$ the potential in the convention $\half R_4$ is $\Lambda x^{d/2}(1-x)^2$ and the coefficient of
+$(\partial b)^2$ is $d(d+2)/4$. The breathing mass squared is $16\Lambda/[d(d+2)]$, hence 8 on the
+Cayley plane. There is no parallel tangent one-form and no invariant one-form with values in the
+holonomy algebra. The spectator's internal gauge scalars have the ordinary one-form Laplacian, strictly positive by
+positive Ricci curvature.
+
+\subsection*{B.2 Cayley-plane spectrum and the removal of longitudinal modes}
+For the homogeneous connection the gauge Hessian on a transverse internal one-form in holonomy representation
+$R$ is $E-4C_H(R)$, where $H=\Spin{9}$ and $E=4\Casimir{F_4}{\lambda}$. Casimirs are normalized so that long
+roots have squared length two. To see the cancellation, the rough Laplacian contributes $E-4C_H(\sigma)$ on each
+fiber type $\sigma\subset T\otimes R$. Expanding this Casimir, the tangent
+term is the Ricci endomorphism and the cross term is precisely the curvature commutator in the gauge Jacobi
+operator. Both cancel. The remaining term is the negative gauge Casimir. Longitudinal gauge copies must still be
+subtracted.
+
+After subtraction of longitudinal copies, the complete nonpositive fixed-metric spectrum is as follows.
+
+\begin{apptable}
+\caption{Nonpositive gauge modes at fixed metric without longitudinal copies, for all gauge groups of
+Table~\ref{tab:5}.}\label{tab:16}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Gauge representation & $F_4$ representation & $E$ & $m^2$ & Real modes\\
+\midrule
+$16\otimes10$ & 1 & 0 & $-36$ & 10\\
+84 & 26 & 48 & $-24$ & 26\\
+84 & 52 & 72 & $0$ & 52\\
+36 & 26 & 48 & $-8$ & 26\\
+\bottomrule
+\end{tabular}
+\end{apptable}
+
+Only the last row occurs in the minimal holonomy theory. In particular the 52 zero modes are a feature of the
+larger group, at quadratic order only. The 26 negative modes of the 84 are exact in number. There is no need
+for a numerical energy cutoff beyond the largest gauge Casimir considered.
+
+For the shape modes use $\Sym^2_0(16)=9+126$. The trace-free symmetrized derivative removes one copy for every
+vector copy except conformal Killing vectors. On this compact Einstein space they are precisely Killing
+vectors. For example a nonzero divergence would require a scalar eigenvalue $d\rho/(d-1)=38.4$, below the first
+eigenvalue 48. The Killing algebra is the 52.
+
+\begin{apptable}
+\caption{Subtracting the coordinate directions from the symmetric tensors.}\label{tab:17}
+\begin{tabular}{@{}*{5}{>{\raggedleft\arraybackslash}p{\dimexpr0.2\linewidth-1.6\tabcolsep}}@{}}
+\toprule
+$E$ & $F_4$ dimension
+& \begin{minipage}[b]{\linewidth}\raggedleft Trace-free tensor copies\end{minipage}
+& Vector copies & Physical TT copies\\
+\midrule
+0 & 1 & 0 & 0 & 0\\
+48 & 26 & 1 & 1 & 0\\
+72 & 52 & 0 & 1 & 0\\
+96 & 273 & 1 & 1 & 0\\
+104 & 324 & 2 & 1 & 1\\
+\bottomrule
+\end{tabular}
+\end{apptable}
+
+At 96 the 273 contains a 9 and a 16 under the point stabilizer. The derivative from the 16 accounts for the
+entire trace-free tensor copy. At 104 the 324 contains both 9 and 126 and only one vector copy. This is
+the first TT level. Below $2\rho=72$ trace-free tensors occur only at $E=48$, and none of them is TT. This agrees with
+the stability of this Einstein metric in the sense of Koiso \cite[Theorem~1.1]{r22}.
+
+\subsection*{B.3 Metric--gauge mixing}
+Use $h=h^{TT}$ without a factor of two. Define $\mathring Rh=R_{minj}h^{ij}$, $K(h)_{mn}=F_{mi}\cdot F_{nj}h^{ij}$ and
+$B(h)_i=(\nabla_nh_{mi})F_{mn}$. On the Cayley plane the curvature operator on bivectors is $8P_{36}$.
+Contracting two curvatures with ordered indices gives $K=16\mathring R$. The eigenvalues $s$ of $\mathring R$ on the 9 and
+126 are $20$ and $-4$. The Lichnerowicz eigenvalue on a fixed $F_4$ type is $E$ \cite{r22}.
+
+In the second variation of the static potential, the three terms involving $h$ and the relative gauge variation
+are
+
+\[
+\tfrac14\langle h,(E+2\alpha K)h\rangle+\alpha(E-56)\norm{u}^2-2\alpha\langle B(h),u\rangle.
+\]
+
+The TT part of the linearized Ricci tensor gives $Eh/2$. Varying the inverse metric in $F_{mi}\cdot F_n{}^i$
+gives $-K(h)$. For the cross term expand the gauge norm to get
+$-2\alpha\int h_{mi}F_{mn}\cdot(D_iu_n-D_nu_i)$. Integrating by parts kills the first derivative term by
+transversality. The second gives the displayed $B$ term. A sign change in the convention for $u$ leaves all
+bounds unchanged.
+
+Dropping the orthogonal projection onto the 36 in the curvature contraction yields
+
+\[
+\norm{B(h)}^2\le128\int\big(|\nabla h|^2-\nabla_nh_{mi}\nabla_mh_{ni}\big)=128\langle h,(E-36+\mathring R)h\rangle.
+\]
+
+The factor 128 is $2\cdot8^2$. The last equality uses $\nabla^*\nabla=E-72+2\mathring R$ and the integrated commutator
+identity for the crossed derivative, $\langle h,(\mathring R-36)h\rangle$. These are quadratic-form identities. They
+do not require each individual pointwise type of a TT field to be transverse.
+
+For $E>56$ minimize over $u_\perp$, enlarging the space of variations in this step to get a lower bound. The
+remaining coefficient of $\norm{h}^2$ is bounded below by the smaller of
+
+\[
+h_s(E)=\frac{E+2s}{4}-\frac{8(E-36+s)}{E-56}=
+\begin{cases}
+\frac{(E-72)(E+24)}{4(E-56)},&s=20,\\
+\frac{(E-72)(E-24)}{4(E-56)},&s=-4.
+\end{cases}
+\]
+
+Both are positive at every TT level, since these start at $E=104$. The block of shapes and transverse gauge
+modes is therefore positive. Write $h_*=h_{-4}$.
+
+\subsection*{Higher scalar harmonics without truncation}
+The relative component $tw$ still couples to the shape. Integration by parts gives
+$\alpha\langle B(h),w\rangle=-\langle h,\mathring R\,\nabla^2f\rangle$ up to curvature sign. Since $h$ is orthogonal to
+the Hessian and trace, subtract the midpoint 8 of the two $s$ values. The remaining operator has norm 12 on
+traceless tensors. Therefore the magnitude of the cross term is at most $24|t|\norm{h}\sqrt{H_0}$, where
+$H_0=\tfrac{15}{16}E^2-36E$ is the squared norm of the trace-free Hessian of $f$. It splits into $E(E+96)/16$ on
+the 9 and $7E(E-48)/8$ on the 126. Minimizing in $h$ costs at most $144H_0t^2/h_*$.
+
+For transparency the scalar form before this subtraction follows by setting $\hat a=af$ and $\hat b=bf$ in the warped
+metric $e^{2\hat a}\eta_4\oplus e^{2\hat b}g$. The internal Einstein term has density $e^{4\hat a+(d-2)\hat b}$
+times the scalar curvature plus the integrated gradient terms
+$12|\nabla\hat a|^2+8(d-1)\nabla\hat a\cdot\nabla\hat b+(d-1)(d-2)|\nabla\hat b|^2$. The volume and gauge terms
+have exponents $4\hat a+d\hat b$ and $4\hat a+(d-4)\hat b$. Use $a=-5b-12t$. Expansion gives $A_0b^2+2B_0bt+C_0t^2$ with
+
+\[
+A_0=90E+1152,\quad B_0=288E,\quad C_0=36E(E-8).
+\]
+
+Eliminating $\xi$ with $\divg\xi=-2a-16b$ turns the kinetic norm of B.1 into $90b^2+432bt+(36E-864)t^2$. At
+$E=48$ there is no TT part, and the two forms $5472b^2+27648bt+69120t^2$ and $90b^2+432bt+864t^2$ give the two
+positive squared masses $80\pm8\sqrt6$.
+The orthogonal gauge components have no other negative or zero mode by the table.
+
+At $E=4k(k+11)\ge104$ set $C_*=C_0-144H_0/h_*$. The determinant simplifies to
+
+\[
+A_0C_*-B_0^2=\frac{648E\,p(E)}{(E-72)(E-24)},\qquad
+p(104+y)=5y^4+1421y^3+143104y^2+5953088y+81861632.
+\]
+
+Every coefficient is positive. This covers the entire infinite tower. The minimum of the conservative
+ratio $A_0C_*/B_0^2$ is $113223/33280\simeq3.4021$ at $E=104$. The program \script{audit_holonomy.py} verifies the difference from that value by
+clearing positive denominators and shifting $E$ by 104. The bound establishes positivity without computing each
+exact mass.

@@ -1,0 +1,5 @@
+bundle,rank,first_pontryagin,second_pontryagin
+T,6,t,T2
+D (normal),14,n,N2
+U = T + D,20,y = t + n,Y2 = T2 + t n + N2
+E = S(V) + W,26,e,E2

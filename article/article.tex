@@ -1,0 +1,96 @@
+\documentclass[11pt,letterpaper]{amsart}
+% owner (three names) or submission (one name, the two programs are cited as software)
+\providecommand{\cayversion}{owner}
+\newif\ifcaysubmission
+\def\cayowner{owner}\def\cayexpected{submission}
+\edef\cayversionx{\cayversion}
+\ifx\cayversionx\cayexpected\caysubmissiontrue\else
+  \ifx\cayversionx\cayowner\else\errmessage{cayversion must be owner or submission}\fi\fi
+
+\usepackage[letterpaper,left=1.12in,right=1.12in,top=1.05in,bottom=1.05in]{geometry}
+\usepackage{amssymb,mathtools,booktabs,tikz,enumitem}
+\usepackage[expansion=false]{microtype}
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\RR}{\mathbb{R}}
+\newcommand{\CC}{\mathbb{C}}
+\newcommand{\HH}{\mathbb{H}}
+\newcommand{\OO}{\mathbb{O}}
+\newcommand{\ZZ}{\mathbb{Z}}
+\newcommand{\QQ}{\mathbb{Q}}
+\newcommand{\OP}{\mathbb{O}\mathrm{P}^{2}}
+\newcommand{\Gr}{\mathrm{Gr}_2(\HH^4)}
+\newcommand{\Spin}[1]{\mathrm{Spin}(#1)}
+\newcommand{\so}[1]{\mathfrak{so}(#1)}
+\newcommand{\rep}[1]{\mathbf{#1}}
+\newcommand{\repbar}[1]{\overline{\mathbf{#1}}}
+\newcommand{\SV}{S(V)}
+\newcommand{\Ahat}{\widehat{A}}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\inner}[2]{\langle #1,#2\rangle}
+\newcommand{\dvol}{d\mathrm{vol}}
+\newcommand{\Rcal}{\mathcal{R}}
+\newcommand{\Ecal}{\mathcal{E}}
+\newcommand{\Dcal}{\mathcal{D}}
+\newcommand{\Pcal}{\mathcal{P}}
+\newcommand{\Alb}{\mathcal{J}}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\Ric}{Ric}
+\DeclareMathOperator{\diag}{diag}
+\DeclareMathOperator{\ch}{ch}
+\DeclareMathOperator{\Sym}{Sym}
+\DeclareMathOperator{\pr}{pr}
+\DeclareMathOperator{\divg}{div}
+\DeclareMathOperator{\Real}{Re}
+\DeclareMathOperator{\Imag}{Im}
+\DeclareMathOperator{\Aut}{Aut}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\setlist[enumerate,1]{label=\textup{(\roman*)},leftmargin=2.2em,itemsep=2pt,topsep=3pt}
+\allowdisplaybreaks[1]
+
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:#1}}
+
+\ifcaysubmission\hypersetup{pdfauthor={Joe Churchwell}}\else
+  \hypersetup{pdfauthor={Joe Churchwell; ChatGPT (gpt-6.3-astra, OpenAI); Claude (Opus 5.6, Claude Code, Anthropic)}}\fi
+\hypersetup{pdftitle={Indices of chiral families on the Cayley plane}}
+
+\title[Indices of chiral families on the Cayley plane]{Indices of chiral families on the Cayley plane\\
+  and the selection of the internal space}
+\author{Joe Churchwell}
+\ifcaysubmission\else
+\author{ChatGPT}
+\address{ChatGPT: gpt-6.3-astra, OpenAI}
+\author{Claude}
+\address{Claude: Opus 5.6, Claude Code, Anthropic}
+\fi
+\date{30 December 2026. Preprint, not peer reviewed.\ifcaysubmission\else{} \copyright~2026 Joe Churchwell. License: CC BY 4.0.\fi}
+\subjclass[2020]{Primary 58J20, 53C80; Secondary 53C35, 55R40, 17C40, 81T50}
+\keywords{Cayley plane, index theorem, Spin(9) bundles, Kaluza--Klein compactification, Albert algebra,
+  isometric immersions}
+
+\begin{document}
+\input{sec/abstract}
+\maketitle
+\input{sec/intro}
+\input{sec/setting}
+\input{sec/indexset}
+\input{sec/warped}
+\input{sec/selection}
+\input{sec/dynamics}
+\input{sec/discussion}
+\input{sec/refs}
+\end{document}

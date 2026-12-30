@@ -1,0 +1,61 @@
+\cayappendix{E}{LOGARITHM}{The sign of the logarithmic coefficient}\label{app:E}
+Appendix~\ref{app:D} describes the spectral towers. Here we describe the sign test for the scale
+dependence over the whole interval. {\color{cayteal}\textsf{Program: \script{certify_logarithm.py}.}}
+
+\subsection*{E.1 The logarithm for every coupling ratio}
+\textbf{Theorem for the matched model.} Use the spectrum and normalizations of
+Appendix~\ref{app:D}, with one matter block and external flat space. For each gauge factor separately
+take the same internal energy
+\[
+144(1-r)\frac{\abs{F}^2}{2304}+72r\frac{\abs{F\wedge F}^2}{1419264},\qquad0\le r<1.
+\]
+Write the subtracted determinant difference as
+$L^4(V_3-V_{\mathrm p})_{\mathrm{det}}=A(r)+D(r)\log[(\mu L)^2]$. Then
+\[
+\boxed{-1320<64\pi^2D(r)<-1140.}
+\]
+At the endpoint $r=1$ the formal difference has a limit, but the inactive sector has no Gaussian
+kinetic term. The theorem makes no claim about a physical one-loop vacuum there. There is no ratio in
+the specified range where the determinant comparison becomes independent of the matching scale. The
+running local contribution must cancel this scale dependence in a physical answer \cite{r24}.
+
+\subsection*{Exact sign certificate}
+Use the dimensionless zeta functions with the external Weyl multiplicity accounted for by the factor
+two, and one count per real gauge polarization. The identical parts cancel, so
+\[
+64\pi^2D=2(Z_{F3}(-2)-Z_{F\mathrm p}(-2))-Z_{B3}(-2)+Z_{B\mathrm p}(-2).
+\]
+The first three terms combine to $-20405180810740162813/16939150628400000$. The last is the varying
+active gauge sector.
+
+Set $\eta=r/[1232(1-r)]$, so the interval maps to $\eta\ge0$. On each series let $z=1/t^2$, and write the
+squared masses as $t^2F(z)$. For a pair the two functions are $m(z)\pm\sqrt{d(z)}$, with $m$ affine
+and $d$ quadratic. Put $P=\sum F^2,\ Q=\sum F^2\log F$, summing over the pair when present. For a
+dimension polynomial $\sum c_jt^j$ beginning at $t_0$ the exact contribution per polarization is
+\[
+\sum_jc_j\left[\sum_{i=0}^2P_iH(2i-4-j,t_0)-\frac{Q_{(j+5)/2}}4\right],\qquad
+H(s,t_0)=2^{-s}\zeta(s,t_0/2).
+\]
+Here the subscripts on $P,Q$ denote Taylor coefficients at zero. The last term comes from the Hurwitz
+pole. At spectral argument $-2+\epsilon$ the mass factor is
+$F^{2-\epsilon}=F^2-\epsilon F^2\log F+O(\epsilon^2)$. The simple pole of $H(1+2\epsilon,t_0)$ has
+leading term $1/(4\epsilon)$, giving the indicated negative sign. $H$ at these negative integers is
+evaluated with Bernoulli polynomials. The two isolated scalar levels are added explicitly.
+
+For every $\eta\ge0$ on the disk $\abs{z}\le1/1024$, the script bounds $\abs{F-1}<2/5$ by comparing
+absolute numerator coefficients to the positive denominator coefficients for $m-1$ and $d$. In the sum
+over the pair the square-root ambiguity cancels. Expand $(1+x)^2\log(1+x)$ at $x=0$. Only powers of
+order three and above contribute to the required $Q$ coefficients because the summed first two powers
+are quadratic or lower in $z$. At order $k\ge3$ the coefficient is $2(-1)^{k-1}/[k(k-1)(k-2)]$.
+
+Keep through order 66. Cauchy's bound for coefficient $l$ multiplies the uniform series remainder by
+$1024^l$. Including multiplicities, dimensions and pole factors gives a total absolute error below
+$3.31\times10^{-15}$ in $64\pi^2D$. The truncated expression has a common denominator
+\[
+[(1+448\eta)(1+196\eta)(1+256\eta)]^{66}.
+\]
+As a polynomial in $\eta$ it has degree 198, and each of its 199 coefficients is positive. The numerator has degree at
+most 198. The rational function at nonnegative $\eta$ is a weighted
+average of the 199 corresponding numerator-to-denominator coefficient ratios. Exact rational
+comparisons including the error give the displayed bound. No grid interpolation in $r$ or
+floating-point sign decision is used.

@@ -1,0 +1,180 @@
+\section{Warped solutions and vanishing of the auxiliary indices}\label{sec:warped}
+
+The index calculation uses no field equation. We now show that the equations of \eqref{eq:action} force the auxiliary index $j$,
+and for smaller $r$ also $i$, to vanish. The argument is a weighted Lichnerowicz estimate in which the Einstein
+equations replace a lower bound on the scalar curvature. The operators concerned are twisted by $V$ and $\SV$. They are not the
+Dirac operator of the matter fields, whose zero modes are counted by $N$.
+
+\subsection{Field equations and the weighted identity}
+Let $w=e^A$, and let $R_g$ be the scalar curvature of $g$. A squared internal $p$-form energy $U_p$ contributes $-(p-1)U_p/9$ to
+the external trace-reversed Einstein equation in dimension twenty, and $2pU_p-\frac{16}9(p-1)U_p$ to its internal trace. Hence
+\begin{align}
+  9\Bigl(R_g-4\frac{\Delta w}w\Bigr)&=16\Lambda+20U_2+24U_4,\label{eq:trace}\\
+  \ell e^{-2A}-\Delta A-4\abs{dA}^2&=\tfrac19(\Lambda-U_2-3U_4).\label{eq:ext}
+\end{align}
+
+Let $T$ be $V_\CC$ or $\SV_\CC$, let $D_T$ be the twisted Dirac operator, and let $K_T=\sum_{i<j}c_ic_j\otimes\rho_T(F_{ij})$ be the curvature term in the
+Lichnerowicz formula $D_T^2=\nabla^*\nabla+\frac14R_g+K_T$ \cite{Lichnerowicz}. For real $b$ put $\psi=w^b\varphi$. Integration by parts gives
+$\int\abs{\nabla\psi}^2=\int\bigl(w^{2b}\abs{\nabla\varphi}^2-\frac{\Delta w^b}{w^b}\abs\psi^2\bigr)$, so \cite[Lemma~2.3]{ZhouZhu}
+\begin{equation}\label{eq:weighted}
+  \norm{D_T\psi}^2=\int_X\Bigl[w^{2b}\abs{\nabla(w^{-b}\psi)}^2+\Bigl(\frac{R_g}4-\frac{\Delta w^b}{w^b}\Bigr)\abs\psi^2+\inner\psi{K_T\psi}\Bigr]\dvol_g .
+\end{equation}
+
+\begin{lemma}\label{lem:scalar}
+On a solution, for every real $b$,
+\[
+  \frac{R_g}4-\frac{\Delta w^b}{w^b}=\frac{(3+b)\Lambda+(6-b)U_2+(9-3b)U_4}9+(1-b)\,\ell e^{-2A}+(b-1)(3-b)\abs{dA}^2 .
+\]
+\end{lemma}
+\begin{proof}
+Use $\Delta w/w=\Delta A+\abs{dA}^2$ and $\Delta w^b/w^b=b\,\Delta A+b^2\abs{dA}^2$. By \eqref{eq:trace} the left side is
+$\frac19(4\Lambda+5U_2+6U_4)+(1-b)\Delta A+(1-b^2)\abs{dA}^2$. Insert $\Delta A$ from \eqref{eq:ext}.
+\end{proof}
+
+For $b=1$ the last two terms vanish. For $b=\frac32$ and $\ell\le0$ they are nonnegative. The energies of $F_{10}$ are
+nonnegative too. With $f=\abs{F_9}$ and $h=\abs{F_9\wedge F_9}$ we obtain in both cases
+\begin{equation}\label{eq:Mde}
+\begin{gathered}
+  \frac{R_g}4-\frac{\Delta w^b}{w^b}\ge M+d\,f^2+e\,h^2,\\
+  M=8(3+b)(2+r),\qquad d=\frac{(6-b)(1-r)}{144},\qquad e=\frac{(3-b)\,r}{59136}.
+\end{gathered}
+\end{equation}
+If the right side exceeds the pointwise operator norm $\norm{K_T}$ everywhere, then $\ker D_T=0$ and the index of $D_T$ vanishes.
+
+\subsection{Two curvature estimates}
+\begin{proposition}\label{prop:quartic}
+At a point of a Riemannian $16$-manifold let $F$ be the curvature of an orthogonal bundle of rank $m\ge2$, and
+let $K_V=\sum_{i<j}c_ic_j\otimes F_{ij}$ act on half-spinors with values in the bundle. Then
+\begin{equation}\label{eq:quartic}
+  \norm{K_V}^2\le\frac{m-1}m\Bigl(\abs F^2+\sqrt{28m}\,\abs{F\wedge F}\Bigr).
+\end{equation}
+\end{proposition}
+
+The proof uses a property of the sixteen-dimensional spinors. For a unit vector $x$ in a real half-spin space $S$, $\dim S=128$, let
+$\Omega(x)_I=\inner x{c_Ix}$, where $I$ runs over increasing four-indices.
+
+\begin{lemma}\label{lem:28}
+$\abs{\Omega(x)}^2=28$ for every real unit half-spinor $x$.
+\end{lemma}
+\begin{proof}
+This follows from identities in \cite[App.]{CederwallPalmkvist}. Here is a direct argument. The Clifford monomials $c_I$ are orthogonal in the full real spinor space of dimension $256$, with squared norm
+$256$. Expand $xx^t$ in them. Odd monomials exchange the half-spin spaces, and among the even ones only those of
+degree $0,4,8,12,16$ are symmetric. Complementary monomials agree up to sign on $S$. Let $d=\abs{\Omega(x)}^2$ and let $v$ be the corresponding sum over
+eight-indices. Then $256=256\tr(xx^t\,xx^t)=2+2d+v$. The operator $M\mapsto\sum_{i<j}(c_ic_j)M(c_ic_j)^t$ multiplies a monomial of degree $k$ by
+$\binom{16-k}2+\binom k2-k(16-k)$, which is $120,24,-8,24,120$ for the five degrees. Hence
+$256\sum_{i<j}\inner x{c_ic_jx}^2=240+48d-8v$. The left side is zero because $c_ic_j$ is skew. The two equations give $d=28$.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:quartic}]
+The operator $K_V$ is symmetric, and it suffices to consider real spinors. Write a unit vector as $\psi_a=\sqrt{p_a}\,x_a$, $a=1,\dots,m$, with unit $x_a\in S$,
+$p_a\ge0$ and $\sum p_a=1$. Put $L_a=\sum_b\abs{c(F_{ab})x_a}^2$ and $G=F\wedge F$. For a two-form $\omega$ the element
+$c(\omega)$ is skew and $c(\omega)^2=-\abs\omega^2+c(\omega\wedge\omega)$. As $G_{aa}=-\sum_bF_{ab}\wedge F_{ab}$, this gives
+$L_a=\sum_b\abs{F_{ab}}^2+\inner{\Omega(x_a)}{G_{aa}}$. By Lemma~\ref{lem:28} and the Cauchy--Schwarz inequality,
+\[
+  \sum_aL_a\le\abs F^2+\sqrt{28}\sum_a\abs{G_{aa}}\le\abs F^2+\sqrt{28m}\,\abs G .
+\]
+In $\inner\psi{K_V\psi}=\sum_{a\ne b}\sqrt{p_ap_b}\,\inner{x_a}{c(F_{ab})x_b}$ apply the Cauchy--Schwarz inequality first in $b$ and then in $a$:
+\[
+  \abs{\inner\psi{K_V\psi}}\le\sum_a\sqrt{p_a(1-p_a)}\,\sqrt{L_a}\le\Bigl(1-\sum_ap_a^2\Bigr)^{1/2}\Bigl(\sum_aL_a\Bigr)^{1/2}.
+\]
+Since $\sum p_a^2\ge1/m$, the claim follows.
+\end{proof}
+
+For the spin twist we use the pointwise bound
+\begin{equation}\label{eq:spinbound}
+  \norm{K_{\SV}}^2\le\tfrac92\abs{F_9}^2,
+\end{equation}
+in which the constant is sharp. This is proved in [S, App.~F.2]. In terms of the maximizing curvature it is an inequality of degree four for real spinors $\psi\in S\otimes\RR^{16}$, namely
+$\sum\inner\psi{(c_ic_j\otimes P_aP_b)\psi}^2\le36\abs\psi^4$, where the sum runs over $i<j$, $a<b$ and $P_1,\dots,P_9$ are the symmetric
+Clifford generators of $\Spin9$. The certificate writes $\abs\psi^2$ times the difference of the two sides as a combination of fourteen sums of squares with positive rational
+coefficients. It is verified in rational arithmetic by the program \texttt{check\_spin\_certificate.py}, which is supplied with [S]. We do not reproduce it here.
+
+\subsection{Proof of Theorem~\ref{thm:B}}
+\emph{Vector twist.} Let $b\in\{1,\frac32\}$, with $\ell\le0$ if $b=\frac32$, and put $k=\norm{K_V}$. By \eqref{eq:quartic} with $m=9$,
+$f^2\ge\frac98k^2-\sqrt{252}\,h$. For $0<r<1$ completing two squares gives
+\[
+  M+df^2+eh^2-k\ \ge\ M+\tfrac98d\,k^2-k+eh^2-\sqrt{252}\,d\,h\ \ge\ P_b(r):=M-\frac2{9d}-\frac{63\,d^2}e .
+\]
+Explicitly,
+\begin{align*}
+  30\,r(1-r)\,P_1&=66415r^3-203085r^2+203853r-67375,\\
+  18\,r(1-r)\,P_{3/2}&=43011r^3-131625r^2+132145r-43659 .
+\end{align*}
+The function $P_b$ is concave on $(0,1)$ and tends to $-\infty$ at both ends. Its two zeros in $(0,1)$ are
+$0.87285\ldots$ and $0.9155936\ldots$ for $b=1$, and $0.86641\ldots$ and $0.9189603\ldots$ for $b=\frac32$. So $P_b(r_b)>0$ at $r_1=0.915593$ and
+$r_{3/2}=0.918960$.
+
+At $r=0$ we have $4Md=\frac49(3+b)(6-b)$, which is $\frac{80}9$ or $9$. The normal form of a two-form gives $\norm{c(\omega)}\le\sqrt8\,\abs\omega$, hence $k\le\sqrt8f$, and
+$M+df^2-k>0$ because $4Md>8$. For a fixed algebraic curvature $F_9$ at a point, the function $M+df^2+eh^2-k$ is affine in $r$. It is positive at $r=0$ and at $r=r_b$, hence on $[0,r_b]$. This interpolates an
+algebraic inequality, not solutions. It follows that $\ker D_V=0$ and $j=0$ for $0\le r\le r_b$.
+
+\emph{Spin twist.} By \eqref{eq:spinbound}, $M+df^2+eh^2-\norm{K_{\SV}}\ge M+df^2-\sqrt{9/2}\,f+eh^2$. This is positive if $4Md>\frac92$. Now
+\[
+  4Md=\tfrac29(3+b)(6-b)(2+r)(1-r),
+\]
+so the condition is $(2+r)(1-r)>\frac{81}{80}$ for $b=1$ and $(2+r)(1-r)>1$ for $b=\frac32$. These are the bounds in (i), without the endpoints, and they give $i=0$. At an endpoint
+the right side is still nonnegative. If $\psi\ne0$ lies in $\ker D_{\SV}$, then every term in \eqref{eq:weighted} vanishes. Thus $w^{-b}\psi$ is parallel and has no zeros, and
+$eh^2=0$ gives $F_9\wedge F_9=0$ on $X$. The Pontryagin forms of $V$ are polynomials in $\tr(F_9^{2k})$, so $p_2(V)=p_4(V)=0$ and $N=0$.
+
+\emph{Conclusion.} In case (i) we may assume $i=j=0$, since the bounds in (i) are below those in (ii). Then \eqref{eq:ij} gives $a(a-1)=0$ and $N\in\{0,3\}$. In case (ii), $j=0$, and
+\eqref{eq:ij} gives $a\equiv0,1\pmod{32}$ and $N=\frac14(21a-9a^2)$. The first values are
+\begin{center}
+\begin{tabular}{c|rrrrrrr}
+$a$&$0$&$1$&$32$&$33$&$-31$&$-32$&$64$\\ \hline
+$N$&$0$&$3$&$-2136$&$-2277$&$-2325$&$-2472$&$-8880$
+\end{tabular}
+\end{center}
+and all others are smaller than $-8880$.\qed
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[x=11cm,y=1cm]
+  \foreach \y/\a/\b/\lab in {1/0.6124298/0.9155937/{any $\ell$},0/0.6180340/0.9189603/{$\ell\le0$}}{
+    \fill[black!62] (0,\y-0.14) rectangle (\a,\y+0.14);
+    \fill[black!25] (\a,\y-0.14) rectangle (\b,\y+0.14);
+    \draw (0,\y-0.14) rectangle (1,\y+0.14);
+    \node[left] at (-0.01,\y) {\lab};
+  }
+  \node[font=\small] at (0.306,1.45) {$N\in\{0,3\}$};
+  \node[font=\small] at (0.780,1.45) {$N\in\{0,3\}$ or $N\le-2136$};
+  \draw[->] (0,-0.4)--(1.05,-0.4) node[right] {$r$};
+  \foreach \x in {0,0.2,0.4,0.6,0.8,1} \draw (\x,-0.4)--(\x,-0.47) node[below,font=\small] {$\x$};
+\end{tikzpicture}
+\caption{Ranges of the coupling parameter $r$ in Theorem~\ref{thm:B}. In the dark part $i=j=0$, in the light part $j=0$. In the
+white part the estimates give no conclusion.}\label{fig:r}
+\end{figure}
+
+\begin{remark}
+The method has a limit. For $F_{ab}=t\,e_a\wedge e_b$ on nine orthonormal directions one has $F\wedge F=0$ and $\norm{K_V}^2=\frac89\abs F^2$. The pointwise inequality with
+$b=1$ therefore fails for some curvature as soon as $(2+r)(1-r)\le\frac15$, that is for $r\ge\frac12(\sqrt{41/5}-1)=0.9317\ldots$ [S, App.~G.3]. No global solution with nonzero $j$ is known to us.
+\end{remark}
+
+\subsection{The quartic energy on the symmetric metric}\label{sec:flux}
+If the metric is fixed, the quartic energy has a topological lower bound. It favors the trivial bundle. Let $\Ecal(A)=\int_X\abs{F\wedge F}^2\dvol$ on $(X,g_0)$ for connections on rank-nine spin bundles,
+and let $a$ be the charge of Section~\ref{sec:index}.
+
+\begin{proposition}\label{prop:flux}
+For every smooth connection $A$ on a rank-nine spin bundle of charge $a$,
+\begin{equation}\label{eq:flux}
+  \Ecal(A)\ \ge\ \max\{a,\,-\tfrac{15}{11}a\}\;\Ecal(A_0).
+\end{equation}
+If $a>0$ and equality holds, then $A$ is isomorphic to the canonical connection, and $a=1$.
+\end{proposition}
+\begin{proof}
+Let $\Omega=\tr(F_0^{\wedge4})/23040$, a parallel eight-form, and $J\alpha=*(\Omega\wedge\alpha)$ on four-forms. The eigenvalues of the
+symmetric operator $J$ are $-22$, $-2$, $2$, $10$, $30$ with multiplicities $126$, $924$, $495$, $231$, $44$, and all entries of $G_0=F_0\wedge F_0$ lie in the
+eigenspace of $30$. This is a finite calculation at one point [S, App.~C.5]. Put $G=F\wedge F$, a symmetric matrix of four-forms. Then
+\[
+  \int_X\inner G{JG}\,\dvol=\int_X\tr(G\wedge G)\wedge\Omega .
+\]
+The class $p_2(V)$ is represented by $\bigl((\tr G)^2-2\tr(G\wedge G)\bigr)/8(2\pi)^4$, and $\tr G$ is exact because $H^4(X)=0$. The integral is therefore a linear
+function of $a$. Its value at $A_0$, where $a=1$, is $30\,\Ecal(A_0)$. Hence $-22\,\Ecal(A)\le30\,a\,\Ecal(A_0)\le30\,\Ecal(A)$.
+
+For the equality case see [S, App.~C.2]. In outline, equality with $a>0$ forces $JG=30G$. The Bianchi identity $d_AG=0$ and the injectivity of the
+map $T^*X\otimes\ker(J-30)\to\Lambda^5T^*X$ give $\nabla_AG=0$, and $G$ then defines a parallel isomorphism between the traceless symmetric squares of $V_0$ and $V$, which is induced by a
+parallel isometry $V_0\to V$.
+\end{proof}
+
+The energy is zero for a flat connection on the trivial bundle, where $N=0$. By Lemma~\ref{lem:integrality} the charge $a=1$ is isolated: at all charges
+$a\ne0,1$ the bound is at least $16\,\Ecal(A_0)$. We do not know whether \eqref{eq:flux} is sharp for $a<0$ or for $a>1$. The
+statement concerns the first gauge factor and a fixed metric.

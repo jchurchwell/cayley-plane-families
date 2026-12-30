@@ -1,0 +1,225 @@
+\cayappendix{G}{QUARTIC BOUND}{The quartic estimate and the large gap}\label{app:G}
+This estimate concerns the vector twist only. It controls the large-gap interval independently of the
+longer certificate for the spin twist. {\color{cayteal}\textsf{Programs: \script{check_warped_equations.py}, \script{check_quartic_bound.py} and \script{search_quartic_limit.py}.}}
+
+\subsection*{G.1 A curvature bound that keeps the quartic term}
+At a point of an oriented Riemannian sixteen-manifold take either real half-spin space $S$ of
+dimension 128. Clifford generators obey $c_i^2=-1$. In a real orthogonal gauge bundle of rank $m\ge2$
+write $F=(F_{ab})$ as a skew matrix of two-forms. Use the ordered-entry norm, orthonormal wedge
+monomials, and ordinary matrix multiplication with wedge product. Put
+\[
+f^2=\sum_{a,b}|F_{ab}|^2,\qquad G=F\wedge F,\qquad h^2=\sum_{a,b}|G_{ab}|^2,\qquad
+K_{ab}=c(F_{ab})=\sum_{i<j}F_{ij}^{ab}c_ic_j.
+\]
+The entire block operator $K$ is symmetric, although each entry is skew. The operator norm is the same
+on real and complex spinors. The useful estimate is
+\begin{equation}\tag{G.1}\label{eq:G.6}
+\boxed{\norm{K}\opn^2\le\frac{m-1}m\bigl(f^2+\sqrt{28m}\ h\bigr).}
+\end{equation}
+The coefficient of $f^2$ at $h=0$ is sharp for $2\le m\le16$. We make no sharpness claim for the
+coefficient of $h$.
+
+\subsection*{The four-form identity}
+For a unit real chiral spinor $x$, let $\Omega(x)_I=\inner{x}{c_Ix}$ for increasing four-indices $I$.
+Then
+\[
+\abs{\Omega(x)}^2=28.
+\]
+This follows by contraction of Cederwall and Palmkvist \cite{r27}, equations (A.3)--(A.4) with
+$A=1/28$. Their factor $4!$ divides the ordered sum.
+
+Here is also a short derivation of the mixed identity used below. In the full real 256-dimensional
+spin module, all Clifford monomials are orthogonal in the trace inner product and have squared norm
+256. This follows from anticommutation and the vanishing trace of nonidentity monomials. Expand the
+rank-one projector $xx^t$ in that basis. Odd degrees exchange chirality, and only degrees
+$0,4,8,12,16$ are symmetric among even ones. Complementary monomials give the same products of
+expectations on two spinors of the same chirality.
+
+Write $d=\inner{\Omega(x)}{\Omega(y)}$ for unit $x,y$ of the same chirality, and $v$ for the
+corresponding sum over eight-indices. Taking the projector inner product gives
+$256\inner{x}{y}^2=2+2d+v$. Conjugation by all $c_ic_j$, summed over $i<j$, has eigenvalue
+$\binom{16-k}2-k(16-k)+\binom k2$ on monomials of length $k$. These values are $120,24,-8,24,120$ in
+the five degrees above. Hence
+\[
+256\sum_{i<j}\inner{x}{c_ic_jy}^2=240+48d-8v.
+\]
+At $x=y$ the left side vanishes and one gets $d=28$. For $x\perp y$ one obtains
+\begin{equation}\tag{G.2}\label{eq:G.7}
+\sum_{i<j}\inner{x}{c_ic_jy}^2=1+d/4.
+\end{equation}
+
+\subsection*{Proof of (\ref{eq:G.6})}
+Write a real unit vector in $S\otimes\RR^m$ as $\psi_a=\sqrt{p_a}x_a$ with unit $x_a$, $p_a\ge0$,
+$\sum p_a=1$. A zero component allows any unit $x_a$. For each row set
+$L_a=\sum_b|c(F_{ab})x_a|^2$. Skewness and $c(\omega)^2=-\abs{\omega}^2+c(\omega\wedge\omega)$ for a
+two-form give
+\[
+L_a=\sum_b|F_{ab}|^2+\inner{\Omega(x_a)}{G_{aa}}.
+\]
+Here $G_{aa}=-\sum_bF_{ab}\wedge F_{ab}$. By the four-form identity and Cauchy--Schwarz,
+\[
+\sum_aL_a\le f^2+\sqrt{28m}\Big(\sum_a|G_{aa}|^2\Big)^{1/2}\le f^2+\sqrt{28m}\ h.
+\]
+In the expectation of $K$, omit the vanishing diagonal and apply Cauchy--Schwarz first within each row
+and then across rows.
+\[
+\abs{\inner{\psi}{K\psi}}\le\sum_a\sqrt{p_a(1-p_a)}\sqrt{L_a}\le
+\sqrt{(1-\sum_ap_a^2)\sum_aL_a}.
+\]
+Use $\sum p_a^2\ge1/m$. This proves \eqref{eq:G.6}.
+
+\subsection*{Strictness when $m=9$ and $h>0$}
+Suppose equality holds for a maximizing real unit $\psi$. It holds in every orthonormal gauge basis,
+since the two ends of \eqref{eq:G.6} are basis independent. Thus the Gram matrix of the nine components
+of $\psi$ has equal diagonal entries in every basis, so it equals $I/9$. The $x_a$ are orthonormal.
+Equality in the diagonal bound requires $G$ to be diagonal in every gauge basis. As $G$ is symmetric,
+$G=\omega I$ for a nonzero four-form $\omega$. The remaining equality requires all nine $\Omega(x_a)$ to
+be identical.
+
+This is impossible. For fixed $x=x_1$, put $D=\sum_{i<j}(c_ic_jx)(c_ic_jx)^t$. Its squared trace norm
+is $\tr D^2=120+6\cdot28=288$. In the sum of squared pairwise inner products the equal pairs give 120,
+pairs sharing one index give zero, and each four-index set occurs in six ordered disjoint pairs. But
+\eqref{eq:G.7} gives $x_a^tDx_a=8$ for each of the other eight orthonormal vectors. Thus
+$\tr D^2\ge8\cdot8^2=512$, a contradiction. Strictness will include the two endpoints in G.2.
+
+\subsection*{G.2 Applying both Einstein equations}
+Use the dimensionless action $\Rcal/2-\Lambda-U_2-U_4$ with
+\[
+\Lambda=72(2+r),\quad U_2=\frac{1-r}{16}\sum_\ell|F_\ell|^2,\quad
+U_4=\frac{72r}{1419264}\sum_\ell|F_\ell\wedge F_\ell|^2.
+\]
+The sum is over the two separate vector representations. In particular there is no mixed single trace.
+This proof needs the indicated matrix-valued wedge square, rather than a generic four-curvature
+invariant. Take a smooth compact internal space without boundaries, fields independent of the external
+coordinates, internal gauge curvature only, vanishing classical fermions, and metric $e^{2A}ds_4^2+g$ with $\Ric_4=\lambda g_4$ and
+smooth $w=e^A>0$. The external metric is maximally symmetric in the model. Use $\Delta=\divg\nabla$.
+
+For a squared internal $p$-form energy the trace-reversed external contribution is $-(p-1)U_p/9$, and
+its internal trace has in addition $2pU_p$. These follow from homogeneity in the inverse metric. The
+internal trace and external equation are
+\begin{equation}\tag{G.3}\label{eq:G.8}
+\begin{aligned}
+9(R_g-4\Delta w/w)&=16\Lambda+20U_2+24U_4,\\
+\lambda e^{-2A}-\Delta A-4|dA|^2&=(\Lambda-U_2-3U_4)/9.
+\end{aligned}
+\end{equation}
+These formulas only concern the specified source-free action. With an additional internal seven-form
+the first calculation below still works if its extra trace term is nonnegative as in the internal
+seven-form completion. We do not assume the external variation of that completion in the second
+calculation.
+
+For a real number $b$, integration by parts in the Lichnerowicz formula gives, as in \cite[Lemma~2.3]{r17},
+\[
+\norm{D_V\psi}^2=\int_Xw^{2b}|\nabla(\psi/w^b)|^2+\left(\frac{R_g}4-\frac{\Delta w^b}{w^b}\right)
+\abs{\psi}^2+\inner{\psi}{K\psi},
+\]
+where every term is integrated with the volume of $g$. By \eqref{eq:G.8} the scalar coefficient equals
+\begin{equation}\tag{G.4}\label{eq:G.9}
+\frac{(3+b)\Lambda+(6-b)U_2+(9-3b)U_4}9+(1-b)\lambda e^{-2A}+(b-1)(3-b)|dA|^2.
+\end{equation}
+For $b=1$ the last two terms vanish and only the first equation of \eqref{eq:G.8} is needed. For
+$b=3/2$ and $\lambda\le0$ both are nonnegative. Dropping the spectator energies gives
+\[
+\frac{R_g}4-\frac{\Delta w^b}{w^b}\ge M+df^2+eh^2,\qquad M=8(3+b)(2+r),\quad
+d=\frac{(6-b)(1-r)}{144},\quad e=\frac{(3-b)r}{59136}.
+\]
+
+\subsection*{Completing the estimate}
+Let $k=\norm{K}\opn$. By \eqref{eq:G.6}, $f^2\ge9k^2/8-\sqrt{252}\,h$. For $0<r<1$, completing the two
+squares gives
+\begin{equation}\tag{G.5}\label{eq:G.10}
+\begin{aligned}
+M+df^2+eh^2-k&\ge M+\frac{9d}8k^2-k+eh^2-d\sqrt{252}\,h\\
+&\ge\underbrace{M-\frac2{9d}-\frac{252d^2}{4e}}_{P_b(r)}.
+\end{aligned}
+\end{equation}
+At $P_b(r)=0$ the inequality is still strictly positive. Equality of the squares would require
+$h=d\sqrt{252}/(2e)>0$, which makes \eqref{eq:G.6} strict by G.1.
+
+\begin{apptable}
+\caption{Thresholds obtained from the two weights.}\label{tab:22}
+\dimen0=\dimexpr(\linewidth-6\tabcolsep)/13\relax
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{1.6\dimen0}>{\raggedright\arraybackslash}p{2.9\dimen0}%
+>{\raggedright\arraybackslash}p{5\dimen0}>{\raggedleft\arraybackslash}p{3.5\dimen0}@{}}
+\toprule
+\begin{minipage}[b]{\linewidth}\raggedright Choice\end{minipage}
+& \begin{minipage}[b]{\linewidth}\raggedright Denominator of $P_b$\end{minipage}
+& \begin{minipage}[b]{\linewidth}\raggedright Numerator\end{minipage}
+& \begin{minipage}[b]{\linewidth}\raggedleft Root in $(0.9,0.95)$\end{minipage}\\
+\midrule
+$b=1$ & $30r(1-r)$ & $66415r^3-203085r^2+203853r-67375$ & $0.915593658046266\ldots$\\
+$b=3/2$ & $18r(1-r)$ & $43011r^3-131625r^2+132145r-43659$ & $0.918960346433549\ldots$\\
+\bottomrule
+\end{tabular}
+\end{apptable}
+
+Each cubic changes sign once in each of $(0.8,0.9)$, $(0.9,0.95)$ and $(1,2)$. These are three distinct
+roots, so the specified endpoint is unique.
+
+\textbf{Why this covers the entire interval starting at zero.} At $r=0$ the elementary two-form bound
+$\norm{c(\omega)}\le\sqrt8\abs{\omega}$ follows by writing the form as a sum of at most eight
+orthogonal plane rotations. Block Cauchy--Schwarz gives $k\le\sqrt8f$. Here $4Md$ is $80/9$ or 9,
+respectively, so $M+df^2-k>0$. For each fixed algebraic curvature $F$, the expression $M+df^2+eh^2-k$
+is affine in $r$. It is strictly positive at zero and at the stated upper endpoint, for every $F$. It is
+therefore positive throughout. This interpolates pointwise inequalities. It does not interpolate
+metrics or solutions. In particular the proof does not require the earlier $E_8$ bound or the spin
+certificate.
+
+The integral identity now gives an empty kernel of the vector twist and hence $j=0$. This proves
+the two vector-only bounds of Section~\ref{sec:15} (Figure~\ref{fig:7}). The operator here is the auxiliary \textbf{vector} twist. No
+vanishing of the auxiliary spin twist has been inferred from it.
+
+\subsection*{G.3 The obstruction near the pure quartic endpoint}
+\subsection*{A family invisible to the quartic energy}
+In an orthonormal frame take
+\[
+F_{ab}=t\,e^a\wedge e^b,\qquad1\le a,b\le m\le16,\qquad t>0.
+\]
+Then $G_{ab}=\sum_cF_{ac}\wedge F_{cb}=0$ by the repeated one-form $e^c$, and $f^2=m(m-1)t^2$. For a
+unit spinor $\chi$ of opposite chirality, $\psi_a=c_a\chi/\sqrt m$ satisfies
+\[
+(K\psi)_a=-(m-1)t\psi_a.
+\]
+This proves sharpness in \eqref{eq:G.6} at $h=0$. For $m=9$, the scalar test with $b=1$ is
+$M+72dt^2-8t$. Its minimum for $r<1$ is $M-2/(9d)$. Universal strict positivity from that scalar test is
+impossible when
+\[
+(2+r)(1-r)\le1/5,\qquad r\ge(\sqrt{41/5}-1)/2=0.9317821063\ldots.
+\]
+This is a limit on that pointwise proof. A floating-point search finds a curvature with
+small $h>0$ for which the test with $b=1$ already fails at $r=0.9313$. A better estimate by this route is
+therefore possible at most between $0.91559$ and $0.9313$.
+
+\textbf{Even the pointwise algebraic Einstein conditions allow trouble.} Set the warp constant, the
+external Einstein constant to zero and the spectator curvature to zero. Set $U_2=\Lambda$, so
+$f^2=16\Lambda/(1-r)$ and the external equation holds. The trace gives $R_g/4=\Lambda$. The internal
+Einstein equation prescribes a symmetric Ricci tensor, realizable at one point by a metric in normal
+coordinates. The prescribed gauge curvature is also realizable at that point by the first derivatives
+of a connection. With the above $F$ the lowest scalar-plus-twist value is nonpositive when
+\[
+(2+r)(1-r)\le16/81,\qquad r\ge(\sqrt{665}/9-1)/2=0.9326441064\ldots.
+\]
+The other components of the Einstein tensor alone therefore cannot imply pointwise positivity of this
+unmodified potential in that range. These are pointwise data, with no claim of a global flat solution,
+of parallel curvature or of a solution to the differentiated equations.
+
+\subsection*{A global example at $r=1$}
+Without the six-form, start with the empty symmetric product at $r=1$. Here $\Lambda=216$, the two factors
+have Ricci tensor 24 times their respective metrics, and the external space is de Sitter. Use the
+trivial rank-nine bundle and a fixed unit-plane rotation generator $T$ on its first two coordinates.
+Choose smooth compactly supported real functions $\phi,\eta$ inside a coordinate ball with independent
+differentials near its center. Let
+\[
+A_9=tT\phi\,d\eta,\qquad F_9=tT\,d\phi\wedge d\eta,\quad F_{10}=0.
+\]
+The connection extends by zero. Since the curvature is simple and Abelian, $F_9\wedge F_9=0$. At $r=1$
+the gauge energy and all its first variations, including the stress, vanish identically. Thus the
+entire coupled classical equations hold for every $t$. At a point where the two differentials are
+orthonormal, $K$ has an eigenvalue $-\abs{t}$. The scalar term is $R_g/4=96$, so the pointwise test
+fails for $\abs{t}>96$.
+
+The bundle is trivial and $j=0$. This exact solution, which has $\lambda>0$, is an obstruction to a
+scalar-dominates-twisting estimate valid for either sign of $\lambda$. It does \textbf{not} disprove global index vanishing. Its size is
+unstable and the quartic theory has a degenerate quadratic expansion about zero field. It supplies no
+stable rival vacuum. The unresolved problem is to control topology using more than the pointwise sizes
+of these two gauge invariants, or to construct a nonzero-index solution.

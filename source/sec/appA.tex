@@ -1,0 +1,181 @@
+\cayappendix{A}{ANOMALIES}{Bulk and brane anomalies}\label{app:A}
+We use ordinary spin lifts and a complex chiral determinant. The stable bundle argument below concerns
+the fermions in Section~\ref{sec:4} alone. The brane is a separate proposed extension.\par
+\noindent{\raggedright\color{cayteal}\textsf{Programs: \script{check_local_anomaly.py} (Section~\ref{sec:4}), \script{check_global_anomaly.py}, \script{check_brane_anomaly.py} and \script{check_added_content.py}.}\par}
+
+\subsection*{A.1 Global anomaly and reality of the determinant}
+Use a spin spacetime and honest $\Spin{9}\times\Spin{10}$ gauge bundles. Write $V,W$ for their real vector
+bundles of ranks 9 and 10. The rank-26 bundle $E=\SV\oplus W$ is spin. The homomorphism from the simply
+connected first factor to $SO(16)$ lifts to $\Spin{16}$. With an appropriate chirality convention, the
+restriction of $\Deltaplus$ is
+
+\[
+(44\oplus84,16)\oplus(128,\numbar{16}).
+\]
+
+We take \textbf{one complex Weyl fermion}. For a closed spin 21-manifold $Z$ with such data, let $D$ be the
+self-adjoint Riemannian Dirac operator twisted by $\Deltaplus(E)$. In the complex determinant convention
+the phase is \cite{r19}
+
+\[
+\Acal(Z)=\exp(-2\pi i\,\xi(D))\,,\qquad \xi(D)=\frac{\eta_D(0)+\dim_\CC\ker D}{2}.
+\]
+
+Changing chirality inverts the phase and leaves the answer here unchanged. The kernel term is essential.
+
+\subsection*{Reduction of the spin bundle}
+\textbf{Local polynomial.} For the thirteen formal two-form roots $x_i$ of the vector bundle, the half-spin
+character is
+
+\[
+\ch(\Deltaplus)=2^{12}\left(\prod_{i=1}^{13}\cosh(x_i/2)+\prod_{i=1}^{13}\sinh(x_i/2)\right).
+\]
+
+The first product and the $\Ahat$ genus have only form degrees divisible by four. The second product starts
+at form degree 26. Thus $[\Ahat\,\ch(\Deltaplus)]_{22}=0$ identically for \textbf{every} $\Spin{26}$ connection.
+This includes the mixed gravitational terms.
+
+\textbf{Deformation.} A generic section of a rank-26 real bundle over a 21-manifold misses zero by
+transversality. Normalize the section. The spin-frame bundle reduces to the stabilizer $\Spin{25}$. A
+connection preserving this section exists, and the space of $\Spin{26}$ connections is affine. Join the
+original and reduced connections by a path. The Atiyah--Patodi--Singer index theorem \cite{AtiyahPatodiSinger1975} on
+$Z\times[0,1]$ identifies the difference of their reduced eta invariants modulo integers with the integral of the
+degree-22 polynomial, which is zero. This step needs no filling of $Z$ and no assumption that the relevant
+bordism group vanishes.
+
+The path can leave the original product subgroup. This is legitimate because the twisted operator and its
+vanishing local polynomial extend to the larger group. We use the path to evaluate the phase at its original
+endpoint. The physical gauge group and field content stay fixed.
+
+\textbf{Reality.} Restricting $\Deltaplus$ to $\Spin{25}$ gives its ordinary complex spin representation. Setting
+the thirteenth rotation angle to zero leaves all sign choices on the other twelve angles, once each. In
+dimension $25\equiv1\bmod8$ that representation has a parallel real structure $K$ with $K^2=+1$. In dimension
+$21\equiv5\bmod8$ the base spinors have a parallel quaternionic structure $J$ with $J^2=-1$ that anticommutes
+with Clifford multiplication, in the convention $c(v)^2=-\abs{v}^2$ \cite{r20}. Therefore $J\otimes K$ is anti-linear, squares to $-1$ and
+anticommutes with the reduced twisted operator.
+
+Every nonzero eigenvalue occurs with its negative at equal multiplicity. The eta function vanishes, first in
+its domain of convergence and then by continuation. The complex kernel dimension is even. Consequently $\xi$
+is an integer and
+
+\[
+\boxed{\Acal(Z)=1.}
+\]
+
+\textbf{Scope of the conclusion.} The vanishing of the local polynomial alone would not have sufficed. This
+conclusion concerns the complex bulk determinant. It does not certify a square-root Pfaffian,
+orientation-reversing symmetries, or any additional brane or higher-form quantum theory.
+
+\textbf{A joint spin structure is enough.} Let $F$ be an oriented bundle of rank 26 on $Z$ with $w_2(F)=w_2(TZ)$. Then the
+product of the two spinor factors is defined, although neither factor has to be. The local polynomial depends on the
+curvature only and vanishes as before. A section of $F$ without zeros reduces the joint structure to rank 25. Both $J$ and
+$K$ commute with the common sign, so $J\otimes K$ is defined on the product and the argument above applies. This covers the
+tangent twist on the quotient of Section~\ref{sec:select}.
+
+\subsection*{A.2 The full local anomaly of the proposed five-brane}
+Let $\iota:\Sigma^6\hookrightarrow Y^{20}$ be a spin worldvolume. Write $T=T\Sigma$, $\mathcal N$ for its rank-14 normal
+bundle and $U=\iota^*TY\simeq T\oplus\mathcal N$. Pull back $E$ as well. Use the splitting connection to express
+characteristic classes. A different induced connection changes representatives by transgression. We assume
+ordinary complex chiral spinors with the specified vector twists, no independent extra spinor of the
+normal rotation group, and no ghost subtraction for the vector index. The right-handed fields are
+spin-$\half$ fields with values in $U$, not gravitini. This is a formal fermion spectrum, prior to any inflow.
+
+Use the following shorthand, with lower-case letters denoting degree-four classes.
+
+\begin{apptable}
+\caption{Characteristic classes on the six-dimensional object.}\label{tab:15}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Bundle & First Pontryagin class & Second Pontryagin class\\
+\midrule
+$T$ & $t$ & $T_2$\\
+$\mathcal N$ & $n$ & $N_2$\\
+$U$ & $y=t+n$ & $Y_2=T_2+tn+N_2$\\
+$E$ & $e$ & $E_2$\\
+\bottomrule
+\end{tabular}
+\end{apptable}
+
+Take a left-handed complex Weyl spinor to contribute $+[\Ahat(T)\ch(R)]_8$. Reverse all signs for the
+opposite convention. With the fermion polynomial $\Ahat(T)\ch(R)$ and the value of $A_8$ as in
+\cite[Appendix~A]{r21}, the needed terms for a rank-$d$ real vector bundle $B$ are
+
+\[
+\begin{aligned}
+\Ahat(T)&=1-\frac t{24}+A_8+\cdots,\qquad A_8=\frac{7t^2-4T_2}{5760},\\
+\ch(B_\CC)&=d+p_1(B)+\frac{p_1(B)^2-2p_2(B)}{12}+\cdots.
+\end{aligned}
+\]
+
+The anomaly polynomial is a universal eight-form used for descent. Pulling an ordinary eight-form back to a
+six-dimensional manifold and declaring it zero would erase every local six-dimensional anomaly.
+
+\subsection*{The resulting polynomial}
+For one left bundle $E_\CC$ and one right bundle $U_\CC$ the result is
+
+\[
+\boxed{I_8=6A_8-\frac{t(e-y)}{24}+\frac{e^2-y^2}{12}+\frac{Y_2-E_2}{6}.}
+\]
+
+Equivalently, after expanding the normal part,
+
+\[
+5760I_8=-960E_2+960N_2+936T_2+480e^2-480n^2-240te+240tn-198t^2.
+\]
+
+The $tn$ term in $p_2(U)$ cancels the corresponding term from $p_1(U)^2$ in the vector Chern character. The
+mixed term from $\Ahat(T)$ survives. This is a useful sign check.
+
+The raw anomaly contains $(Y_2-E_2)/6$. Descent of a six-form coupling with the opposite sign can compensate
+it, subject to a choice of brane charge and normalization. This explains how the relative sign and unit
+ratio arise \textbf{once those twists and handedness are specified}. The rest of the polynomial remains to be
+cancelled.
+
+\subsection*{Six singlets are insufficient}
+Six right-handed neutral complex Weyl fermions remove $6A_8$. Define $I_8^{\mathrm{bal}}$ to be the resulting
+anomaly. Then
+
+\[
+I_8^{\mathrm{bal}}=\frac{Y_2-E_2}{6}+R_8,\qquad \boxed{R_8=\frac{(e-y)(2e+2y-t)}{24}}.
+\]
+
+Additional neutral spin-1/2 fermions cannot remove the gauge-dependent terms of $R_8$. If one imposes $e=y$
+as characteristic forms, the remainder disappears. A chosen trivialization of their difference may instead
+supply additional cancellation data. Neither follows from the ordinary spin assumption. In the
+second case a worldvolume two-form whose field strength $H_3$ obeys $dH_3\propto e-y$, coupled to $2e+2y-t$, can
+cancel the local remainder by the Green--Schwarz mechanism. This adds a field and raises a separate quantization question.
+
+On the closed Cayley plane $H^4(X;\ZZ)=0$ kills the degree-four classes in internal cohomology. It does not
+set their curvature representatives to zero, establish the universal worldvolume descent identity or supply a
+trivialization as a quantum field. The brane could also probe external or normal directions. The restricted
+integrated charge equation and cancellation of the brane's local anomaly are distinct tests.
+
+\subsection*{A.3 Testing the remainder on an eight-manifold}
+Requiring the residual anomaly to have exactly the proposed fractional coefficient gives an arithmetic test.
+Use the closed spin manifold $\HH\mathrm{P}^2$. For its tautological quaternionic line $Q$, the integral of $c_2(Q)^2$ is
+one. Change only the particle bundle from trivial to $Q_\RR\oplus\RR^6$. Its rank-four summand is spin and
+has $p_2=c_2(Q)^2$. Keep the first bundle trivial. The change of the integrated target $(Y_2-E_2)/6$ is then
+$-1/6$, since the change in $E_2$ integrates to one. This comparison holds the ambient tangent data fixed.
+
+More directly, in the usual extension of the worldvolume tangent data the balanced pair is a difference of
+complex Dirac indices. Its change is integral. Here the tangent bundle and $Q_\RR$ both have
+$p_1=-2c_2(Q)$, and the change is $-4/24+2/12=0$. Thus the residual shift is exactly $+1/6$. No collection of additional ordinary complex Weyl indices can leave the fractional term alone on all these
+backgrounds. A restricted background category or extra inflow would change the test.
+
+\subsection*{A.4 What an engineered cancellation costs}
+For a real bundle $B$ of rank $d$ form the virtual representation
+\[
+P(B)=\Lambda^2B_\CC-(d-2)B_\CC+\half d(d-3)\mathbf 1.
+\]
+The exterior-square character is half the difference of the squared character and the character with doubled
+roots. Its expansion gives $\rank P=0$, $\ch_2(P)=0$ and $\ch_4(P)=p_2(B)$. Consequently $P(U)-P(E)$ has
+exactly the anomaly $Y_2-E_2$.
+
+To reach $P(U)-P(E)$ from $E_\CC-U_\CC$ one adds $\Lambda^2U_\CC$ and 23 copies of $E_\CC$ on the left, then
+$\Lambda^2E_\CC$, 17 copies of $U_\CC$ and 129 neutral singlets on the right. These multiplicities solve a
+prescribed polynomial identity. The total anomaly is then $Y_2-E_2$, not the fraction $(Y_2-E_2)/6$ of the
+original pair. Up to pairs of opposite chirality this is the only solution built from singlets, $E_\CC$, $U_\CC$
+and their two-index tensors. Larger tensors remove the uniqueness. For example,
+$\Lambda^3E_\CC-22\Lambda^2E_\CC+252E_\CC-2002\cdot\mathbf 1$ has no local anomaly and can be added. The original
+bulk field content supplies no argument for these multiplicities, and this formal calculation has not addressed
+brane quantization or unitarity.

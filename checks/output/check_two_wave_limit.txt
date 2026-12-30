@@ -1,0 +1,11 @@
+1 input values: excluded
+    l_max    0.003771   required 0.004325
+    K23_max  0.000126   required 0.000259
+    LE_max   0.046398   required 0.058621
+  box of 1 percent, interval arithmetic: excluded
+2 inputs drawn with the published errors, share excluded: 0.9085
+3 matrices that obey the rule: 7574 cases, 5943 with no value more than 80 percent off, wrongly excluded: 0
+4 smallest largest relative error found: 12.58 percent
+  best fit found: chi^2 46.68
+    t:-0.0 c:+0.1 u:+0.0 b:+0.2 s:-0.1 d:-6.8 tau:-0.0 mu:+0.0 e:+0.0 Vus:-0.0 Vcb:-0.1 Vub:+0.0 delta:+0.0 (in published errors)
+    down quark 0.389 MeV, input 1.14 MeV

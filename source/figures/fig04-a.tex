@@ -1,0 +1,31 @@
+\begingroup
+\fontsize{9}{10.799999999999999}\selectfont
+\begin{tikzpicture}
+\definecolor{fig112B3C}{RGB}{17,43,60}
+\definecolor{figFFFFFF}{RGB}{255,255,255}
+\definecolor{figDCE6EA}{RGB}{220,230,234}
+\definecolor{fig7B8189}{RGB}{123,129,137}
+\definecolor{fig4D535B}{RGB}{77,83,91}
+\definecolor{fig006C70}{RGB}{0,108,112}
+\definecolor{figAD4527}{RGB}{173,69,39}
+\begin{axis}[width=227.62204724409449pt,height=163.88787401574803pt,scale only axis=false,axis lines=left,unbounded coords=jump,filter discard warning=false,
+axis background/.style={fill=figFFFFFF,fill opacity=1},axis line style={draw=fig7B8189,line width=0.7528125pt},tick style={draw=fig7B8189},tick label style={text=fig4D535B,font={\fontsize{8.25}{10.5}\selectfont\ifdefined\addfontfeatures\addfontfeatures{Numbers=Monospaced}\fi}},label style={text=fig4D535B},grid=major,grid style={draw=figDCE6EA,line width=0.7528125pt},
+xmin=0.45000000000000001,xmax=1.1000000000000001,
+xtick={0.5,0.59999999999999998,0.69999999999999996,0.80000000000000004,0.90000000000000002,1,1.1000000000000001},xticklabels={{0.5},{0.6},{0.7},{0.8},{0.9},{1},{1.1}},
+ymin=0,ymax=3.5,
+ytick={0,1,2,3},yticklabels={{0},{1},{2},{3}},
+xlabel={Inverse squared radius $x$ (dimensionless)},ylabel={$V_{\mathrm{can}}$ (units with $L_0=1$)},
+]
+\addplot+[color=fig112B3C,line width=1.2045000179484486pt,draw opacity=1,line cap=butt,line join=miter,miter limit=4,mark=none] table[x=x,y=y] {fig04-a-pane1-series10.dat};
+\addplot+[color=fig006C70,line width=1.2045000179484486pt,draw opacity=1,line cap=butt,line join=miter,miter limit=4,mark=none] table[x=x,y=y] {fig04-a-pane1-series11.dat};
+\addplot+[color=figAD4527,line width=1.2045000179484486pt,draw opacity=1,line cap=butt,line join=miter,miter limit=4,mark=none] table[x=x,y=y] {fig04-a-pane1-series12.dat};
+\addplot+[color=fig112B3C,line width=1.2045000179484486pt,draw opacity=1,line cap=butt,line join=miter,miter limit=4,only marks,mark size=1.88203125pt,mark=*] table[x=x,y=y] {
+x y
+1 0
+};
+\node[anchor=base,text=fig112B3C,text opacity=1] at (axis cs:0.80000000000000004,0.62) {$r=0$};
+\node[anchor=base,text=fig112B3C,text opacity=1] at (axis cs:0.80772574399999997,1.27) {$r=1/2$};
+\node[anchor=base,text=fig112B3C,text opacity=1] at (axis cs:0.81053571400000002,2.6800000000000002) {$r=1$};
+\end{axis}
+\end{tikzpicture}
+\endgroup

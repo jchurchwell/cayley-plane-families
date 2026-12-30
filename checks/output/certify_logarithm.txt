@@ -1,0 +1,20 @@
+fermion Z(-2): three -12106036096249856/91618002196875  transferred 291224865163996672/1191034028559375
+nine inactive 196023286855723067/434337195600000
+first three terms -20405180810740162813/16939150628400000 paper -20405180810740162813/16939150628400000 equal: True
+denominator degree 198 coefficients 199 all positive True
+V bound on |F-1| for |z|<=1/1024, y>=0: 0.2421
+W bound on |F-1| for |z|<=1/1024, y>=0: 0.2241
+A bound on |F-1| for |z|<=1/1024, y>=0: 0.1810
+D bound on |F-1| for |z|<=1/1024, y>=0: 0.2591
+E bound on |F-1| for |z|<=1/1024, y>=0: 0.1916
+F bound on |F-1| for |z|<=1/1024, y>=0: 0.2129
+B bound on |F-1| for |z|<=1/1024, y>=0: 0.2479
+C bound on |F-1| for |z|<=1/1024, y>=0: 0.2751
+numerator degree 198
+ratios: number 199  min -1306.449754 max -1151.599457  index of min 146 of max 0
+total truncation error bound 3.2088e-15 (paper 3.31e-15); largest |F-1| bound 0.2751 (paper < 0.4)
+certified:  True True  tighter certified integers: -1306.449753879329 -1151.5994568752228
+r=0 (0.0, -1151.5994568752228)  2/15 -1168.177372262  limit r=1 -1295.044777
+scan minimum (0.93, -1306.2590666107565) maximum (0.0, -1151.5994568752228)
+refined minimum (0.928, -1306.26555705868)
+near zero [(0.0, -1151.5994568752228), (0.001, -1151.7153711144313), (0.002, -1151.8314053150525), (0.003, -1151.9475596378923)]  max there (0.0, -1151.5994568752228)

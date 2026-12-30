@@ -1,0 +1,4 @@
+rank 20 : anomaly-free virtual content in (1, B, L2 B, S2 B, L3 B): [[-800, 135, -16, 0, 1]]
+rank 26 : anomaly-free virtual content in (1, B, L2 B, S2 B, L3 B): [[-2002, 252, -22, 0, 1]]
+real SO(3) bundle size 2916 largest |w_i + w_(n-i)| = 1.9184653865522705e-13  smallest |w| = 0.01565112425707494  count + minus count - = 0
+control: complex U(3) bundle size 2916 largest |w_i + w_(n-i)| = 0.3091953764400017  smallest |w| = 0.0014357829409861055  count + minus count - = 2

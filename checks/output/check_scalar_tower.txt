@@ -1,0 +1,33 @@
+algebra closes with signs (-1, 1)
+ [X_i,X_j] = 2 sum Gamma_ab M_ab for all pairs: True
+ 4*Casimir on the 26 = [48. 48. 48.]  (paper: 48)
+|F^F|^2 from sparse operator 1419264.0000000002
+ smallest eigenvalue of U on 4320 coordinates: 703.9999999999959  (text: >=704)
+ n=1 dim 26 residual of eigenvector 7.1e-15 E=48
+  |rho_S(w)/4|^2/(36E)= 0.9999999999999998  <grad phi=f I , rho_S(w)>=0.0e+00  rough eigenvalue 48.0000  <grad phi=9-part , rho_S(w)>=0.0e+00  rough eigenvalue 16.0000
+  t^2 ordinary/formula 1.0  quartic/formula 0.999999999999999
+   time 3 s
+ n=2 dim 351 residual of eigenvector 1.6e-14 E=104
+  |rho_S(w)/4|^2/(36E)= 0.9999999999999966  <grad phi=f I , rho_S(w)>=0.0e+00  rough eigenvalue 104.0000  <grad phi=9-part , rho_S(w)>=-2.1e-14  rough eigenvalue 72.0000
+  H9,H126 ratio to formulas 0.9999999999999994 0.9999999999999997
+  ordinary: hh 33.560976 tt/36E(E-56) 1.000000000 tv 9.9e-12 vv-(E-56) 1.2e-13 ht -772.402018 hv -10.456258
+  quartic: hh 39.296167 (paper U 39.296167) tt/formula 1.000000000 tv -1.1e-11 vv/4 5.779221 (paper P_v 2.535714) ht^2 2219004.8780 (D_t^2 2219004.8780) hv^2/4 45.183673 (D_v^2 45.183673)
+  electric norm of v: quartic/ordinary 0.444805 ; link |rho_S(v)/4|^2 = 1.000000, overlap with w -1.1e-13
+   time 4 s
+ n=3 dim 3276 residual of eigenvector 8.9e-14 E=168
+  |rho_S(w)/4|^2/(36E)= 0.9999999999999988  <grad phi=f I , rho_S(w)>=0.0e+00  rough eigenvalue 168.0000  <grad phi=9-part , rho_S(w)>=1.9e-14  rough eigenvalue 136.0000
+  H9,H126 ratio to formulas 0.9999999999999993 1.0
+  ordinary: hh 50.370370 tt/36E(E-56) 1.000000000 tv 3.7e-11 vv-(E-56) 8.5e-13 ht -1174.665910 hv -14.696938
+  quartic: hh 56.857143 (paper U 56.857143) tt/formula 1.000000000 tv 2.9e-11 vv/4 12.428571 (paper P_v 7.107143) ht^2 5132160.0000 (D_t^2 5132160.0000) hv^2/4 89.265306 (D_v^2 89.265306)
+  electric norm of v: quartic/ordinary 0.444805 ; link |rho_S(v)/4|^2 = 1.000000, overlap with w 5.5e-14
+   time 15 s
+ E=104 primary pair g=1/2 eta=18 r=0 kappa=1 [ 48.3016  72.0597 122.4889 195.5432 419.6066]
+ E=168 primary pair g=1/2 eta=18 r=0 kappa=1 [110.6615 137.1496 187.2814 263.77   735.1375]
+ E=104 g=1/2 eta=18 r=0 kappa=0 [ 46.3224  69.3676 122.4638 195.439  418.4072]
+ E=168 g=1/2 eta=18 r=0 kappa=0 [108.7053 134.8342 187.2163 263.6487 733.5954]
+ E=104 g=1/2 eta=18 r=1/2 kappa=1 [ 48.7666  74.0837 130.8084 205.5601 419.6293]
+ E=168 g=1/2 eta=18 r=1/2 kappa=1 [108.4146 135.8102 197.7671 276.6807 734.8811]
+ E=104 g=1/2 eta=10 r=0 kappa=1/10 [ 45.9612  65.6147 117.286  164.1258 271.1678]
+ E=168 g=1/2 eta=10 r=0 kappa=1/10 [107.863  132.0346 182.1771 233.4407 470.8624]
+ E=104 lowest squared mass over 0.02<=gamma<=0.98, r=0 and 1, eta=kappa=0: 28.8217
+ E=168 lowest squared mass over 0.02<=gamma<=0.98, r=0 and 1, eta=kappa=0: 79.0406

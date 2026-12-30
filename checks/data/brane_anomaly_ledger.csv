@@ -1,0 +1,7 @@
+contribution_times_5760,t^2,T2,t n,n^2,N2,t e,e^2,E2
+left Weyl fermions in E (26),182,-104,0,0,0,-240,480,-960
+right Weyl fermions in U (20),-380,1040,240,-480,960,0,0,0
+six right neutral fermions,-42,24,0,0,0,0,0,0
+sum = balanced spectrum,-240,960,240,-480,960,-240,480,-960
+target (Y2-E2)/6,0,960,960,0,960,0,0,-960
+remainder R8,-240,0,-720,-480,0,-240,480,0

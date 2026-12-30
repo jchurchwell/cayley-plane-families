@@ -1,0 +1,63 @@
+\cayhead{VI}{SYMMETRY BREAKING}
+\section{Can the observed forces exclude zero?}\label{sec:17}
+In the minimal action, requiring the standard particle subgroup of Section~\ref{sec:6} to survive,
+with its generators acting only in the particle factor, makes the internal particle connection
+torus-valued on a trivial bundle. Vary its global potential by
+$A_{10}\mapsto sA_{10}$. The field strength scales by $s$. In the absence of sources, currents, a
+six-form or mixed terms the first variation requires
+\[
+  0=\int_Xw^4(2U_{2,10}+4U_{4,10})\,\dvol_g.
+\]
+Both terms are nonnegative, and for $r<1$ the first has a positive coefficient, so the connection is
+flat. Simple connectivity makes the holonomy trivial. Thus the full
+particle $\Spin{10}$ survives. Asking for exactly the twelve Standard Model generators eliminates
+the canonical solution too. A Wilson line on this plane cannot repair the problem.
+
+\subsection{A concrete breaking sector}
+Take a real symmetric traceless ten-by-ten matrix $H$ in the $\rep{54}$, and a complex chiral five-form
+$\Omega$ in the $\rep{126}$. These are spacetime scalars. Let $R$ be the Gram matrix of contractions
+$\iota_i\Omega$, $n=\norm{\Omega}^2$, $t=\tr_{\RR}H^2/2$ and $H^{[5]}$ the sum of the actions in
+the five slots. Consider
+\[
+  \begin{aligned}
+    V_H={}&4(n-1)^2+4(5n^2-\tr R^2)+64\norm{H^{[5]}\Omega}^2\\
+    &+(t-1)^2+\half\tr_{\RR}H^4-7/37.
+  \end{aligned}
+\]
+The contraction penalty favors a decomposable complex volume form. It fixes an $\SU{5}$ inside the
+particle group. In the commuting slice let $h_i$ be the five real eigenvalues with sum zero. The
+minimum of $\sum h_i^4/(\sum h_i^2)^2$ is $7/30$, attained in the ratio $(2,2,2,-3,-3)$. Appendix~\ref{app:H}
+checks alignment outside this slice.
+
+\begin{table}
+\caption{The four stationary splits of this potential with $H\ne0$ in the commuting slice. Hessian
+counts are given in the order negative, zero, positive on the 306 real coordinates.}\label{tab:7}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Complex split & Energy & Surviving generators & Hessian inertia\\
+\midrule
+$3+2$ & 0 & 12 & $(0,33,273)$\\
+$2+2+1$ & $2/185\simeq0.010811$ & 8 & $(1,37,268)$\\
+$3+1+1$ & $16/111\simeq0.144144$ & 10 & $(8,35,263)$\\
+$4+1$ & $250/1221\simeq0.204750$ & 16 & $(15,29,262)$\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Only the $3+2$ split is a minimum. The nearest rival, $2+2+1$, lies $2/185$ higher and has one
+descending direction. At the minimum the connected stabilizer is $S(U(3)\times U(2))$. The generator
+$Y=\diag(-2,-2,-2,3,3)/6$ gives
+Table~\ref{tab:2}. Tensor fields can leave an extra central discrete symmetry. Reversing the
+quartic preference favors the $4+1$ split within the slice. The potential is a sufficient
+construction with chosen coefficients.
+
+\subsection{Size and force strengths}
+The minimal action at $r=0$ ties the particle coupling to the size, $\alpha=2/(\pi K)$ with $K=(M_4L_0)^2$ as in Section~\ref{sec:13}.
+For $1/\alpha$ between 25 and 49 this gives $M_4L_0$ between 4.0 and 5.6. The scale $\sqrt{48}/L_0$ of the first nonconstant scalar harmonic then lies between 3.0 and
+$4.2\times10^{18}$~GeV, above the reduced Planck mass. The size mode has the smaller mass $\sqrt8/L_0$, between 1.2 and $1.7\times10^{18}$~GeV. At such a size the classical stability results and the one-loop energies of this
+paper are not under control.
+
+Breaking to the Standard Model in one step at $10^{18}$~GeV does not fit the measured forces either. One-loop running of the known
+fields gives inverse couplings 35, 48 and 50 there. A common value of 48 would mean a weak mixing angle
+$\sin^2\theta_W=0.197$ and a strong coupling of 0.142 at the $Z$ mass, where 0.231 and 0.118 are measured. Threshold corrections and
+further terms in the action could change this and are not computed here.

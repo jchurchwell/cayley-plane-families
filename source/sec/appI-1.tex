@@ -1,0 +1,549 @@
+\cayappendix{I}{COUPLED MODES}{The extended model and its coupled spectrum}\label{app:I}\cayclosedisplays
+All formulas here describe the extended model of Part VI. Its two stationary backgrounds have different first
+gauge bundles. We display sufficient high-mode inequalities as well as the explicit lowest mass tests.
+{\color{cayteal}\textsf{Programs: \script{check_scalar_system.py}, \script{check_first_harmonic.py}, \script{check_scalar_tower.py}, \script{cayley_curvature.py}, \script{check_levels.py} and \script{check_frame_and_higgs.py}.}}
+
+\subsection*{I.1 Precisely which theories are compared}
+Let $X=\OPit$ with reference metric $g_0$ satisfying $\Ric(g_0)=36g_0$. Use $g_X=g_0/x$ and background
+$\Ric_4=\ell g_4$ in direct-product units. Write $\rho=36x$. All parameters use the fixed reference length, even
+when $x$ differs between solutions. In the following $D$ is the covariant derivative. Use the mostly plus
+signature and the normalization $\Rcal/2$.
+
+Keep the two gauge factors $\Spin{9}\times\Spin{10}$, their real vector bundles $V,W$, and one complex chiral
+twenty-dimensional fermion multiplet $(44+84,16)+(128,\numbar{16})$. No six-form law, neutral flux or Yukawa
+terms are used. The index is the Euler number of the real spin bundle $\SV$ with the sign fixed by the
+canonical example. The homogeneous first connection gives $\SV=TX$ and $N=3$. The trivial first bundle gives
+$N=0$. The particle connection is flat in both cases.
+
+\subsection*{The linked model}
+Use the bulk model in Part VI. Write $P$ for a scalar taking values in a reference Cayley plane $X_0$ with
+metric $h$. Its global target rotations are ungauged. Put
+\[
+B^a{}_b=g^{MN}\partial_MP^a\partial_NP^ch_{cb},\qquad
+U_P=\tfrac\sigma2\tr B+\tfrac\eta2\tr(B-I)^2.
+\]
+The background $P(y)=y$ has $B=xI$. Take $0<\sigma<36$, $\eta\ge0$, $\gamma=1-\sigma/36$ and $d=1-\gamma$. An
+upright $\mathrm d$ is the exterior derivative. The gauge energies are
+\[
+U_G=\gamma\sum_{i=9,10}\left[\frac{1-r}{16}\abs{F_i}^2+\frac{72r}{1419264}\abs{F_i\wedge F_i}^2\right],
+\qquad 0\le r<1.
+\]
+Use ordered vector matrix entries and orthonormal exterior monomials. The pure quartic endpoint is used
+only for inequalities. It has a degenerate electric term at a flat gauge connection.
+
+The symmetric traceless 54 is $H$. The linked complex field is
+\[
+\Phi\in\Hom_\RR(\SV,P^*TX_0)\otimes_\RR\rep{126}_\CC(W)
+\]
+with kinetic density $-\kappa\abs{D\Phi}^2/2$, $\kappa>0$, using real and imaginary parts in the norm. This uses the
+target connection. It avoids a higher-dimensional Lorentz vector with an indefinite componentwise kinetic
+term. The original flat tuning is $\Lambda_{\mathrm{eff}}=72\gamma(2+r)$. Its canonical solution has $x=1$, first
+connection canonical, and $\Phi=(I_{16}/4)\otimes\omega$ with a unit complex volume form $\omega$ on the particle ten.
+
+\subsection*{Common extension used for the counterexample}
+We make two changes in field content and allow an explicit energy adjustment. They are model choices.
+Neither the original algebra nor the earlier stability calculation demands them.
+\begin{enumerate}
+\item Include the ordinary 126, $\Omega$, alongside $\Phi$. Both are available to both solutions. In the Higgs
+potential of Part VI sum over all 256 linked components and the ordinary component. Add a positive term
+$\epsilon\norm{\Omega}^2\norm{\Phi}^2$ so that their relative rotation is not a massless extra scalar. Choose
+$\epsilon=1$.
+\item Give the independent first gauge group its own \textbf{bulk} frame, specified below. A strictly invertible frame on all configurations
+would forbid the canonical bundle. The linear field must be allowed to vanish.
+\item A coefficient $\delta$ in the frame potential adjusts the relative energy of the two phases. It is fixed
+once in each theory. The example with $\delta=0$ already has a stable zero-family solution in anti-de Sitter
+spacetime. The flat pair requires a tuning of $\delta$ in addition to the
+original flat tuning.
+\end{enumerate}
+
+The full bosonic Lagrangian used for the comparison is
+\[
+\Lie=\tfrac12\Rcal-\Lambda-U_G-U_P-\tfrac12\left(\abs{DH}^2+\abs{D\Omega}^2+\kappa\abs{D\Phi}^2+\abs{DA}^2
++\abs{DC}^2\right)-V_H-V_Z.
+\]
+$A,C$ denote the two frame matrices below, never a gauge potential. Here $\abs{DH}^2=\tfrac12\tr(DH)^2$, the norm
+used for $t$ in Section~\ref{sec:17}, while $\abs{DA}^2$ and $\abs{DC}^2$ sum the squares of all matrix entries. All kinetic metrics on field space are
+positive at the specified backgrounds. For a collection of chiral complex five-forms $\omega_\alpha$ made of
+$\Omega$ and the components of $\Phi$, set $n=\sum\,\norm{\omega_\alpha}^2$,
+$R_{ij}=\sum_\alpha\inner{\iota_i\omega_\alpha}{\iota_j\omega_\alpha}$ and $t_H=\tr H^2/2$. Then
+\[
+\begin{aligned}
+V_H={}&4(n-1)^2+4(5n^2-\tr R^2)+64\sum_\alpha\,\norm{H^{[5]}\omega_\alpha}^2\\
+&+(t_H-1)^2+\tfrac12\tr H^4-7/37+\norm{\Phi}^2\norm{\Omega}^2.
+\end{aligned}
+\]
+$H^{[5]}$ sums the action on the five indices. The minimum proof in Appendix~\ref{app:H} applies by
+concatenating the contraction matrices. The additional term is nonnegative and vanishes in either pure phase.
+The common $H$ has complex eigenvalues $(2,2,2,-3,-3)/\sqrt{37}$, each repeated twice in real coordinates. The
+volume form and $H$ leave $S(U(3)\times U(2))$ with hypercharge $(-1/3,-1/3,-1/3,1/2,1/2)$ on the complex five.
+Their stabilizer in the particle spin cover can include a central discrete kernel.
+
+\subsection*{The first gauge frame}
+$A$ has nine columns in $V$ and $C$ has sixteen columns in $\SV$. The references for those columns are fixed
+Euclidean spaces. Let $\Gamma_i$ be real symmetric $16\times16$ Clifford matrices of the first group. With
+ordered Frobenius norms set
+\[
+\begin{aligned}
+V_Z={}&\lambda_Z(\norm{A^tA-I_9}^2+\norm{C^tC-I_{16}}^2)\\
+&+\sum_{i=1}^9\left\lVert C^t\Gamma_iC-\sum_jA_{ij}\Gamma_j\right\rVert^2+\delta f(s),\\
+s={}&(\norm{A}^2+\norm{C}^2)/25,\qquad f(s)=6s^2-8s^3+3s^4.
+\end{aligned}
+\]
+Gauge covariance follows from $S^t\Gamma_iS=\sum_jR_{ij}\Gamma_j$ for the corresponding spin and vector
+matrices. The last term has zero first and second \textbf{field} derivatives at both backgrounds. At zero $s$ is
+quadratic and $f'(0)=0$. At one $f'(1)=f''(1)=0$. Its values differ by $\delta$. This deliberately exposes a
+freedom in the energy ordering. The term is bounded below for $\delta\ge0$. It is an effective interaction.
+
+\subsection*{I.2 Two solutions with one choice of constants}
+For the primary example choose
+\[
+\sigma=\eta=18,\quad\gamma=d=1/2,\quad\kappa=1,\quad r=0,\quad\Lambda=153/4,\quad\lambda_Z=27/20,\quad
+\delta=567/4.
+\]
+The ordinary gauge term is nonzero. Another example with a nonzero quartic gauge term uses $r=1/2$ and
+$\lambda_Z=207/100$, leaving everything else as above. Both columns of the next table use \textbf{the same
+parameters}.
+
+\begin{apptable}
+\caption{Two backgrounds with matching external curvature.}\label{tab:25}
+\begin{tabularx}{\linewidth}{@{}XXX@{}}
+\toprule
+Background & Three families & Zero families\\
+\midrule
+$x$, external $\ell$ & $1,\ 0$ & $3/2,\ 0$\\
+First gauge connection & Canonical & Flat on the trivial bundle\\
+Particle connection & Flat & Flat\\
+$P$ & Identity & Identity\\
+$H$ & Common minimizing split & Same\\
+$(\Phi,\Omega)$ & $((I/4)\otimes\omega,0)$ & $(0,\omega)$\\
+$(A,C)$ & $(0,0)$ & $(I_9,I_{16})$\\
+$\Lambda+V_Z$ & $72\gamma(2+r)$ & 180\\
+Size mass squared in product units & 12 for $r=0$, 16 for $r=1/2$ & 18\\
+Continuous massless gauge generators & 12 & 12\\
+\bottomrule
+\end{tabularx}
+\end{apptable}
+
+In the first column, $\Lambda+25\lambda_Z$ gives the original flat tuning and there is no first variation of the
+frame. The canonical connection is parallel in the homogeneous sense and solves both gauge equations. Its tuned
+gauge and cosmological stresses supply $36\gamma$ of the internal Ricci coefficient, and the identity map
+supplies $\sigma=36d$. The external curvature is zero. In both columns the map between homothetic symmetric metrics
+is harmonic, its strain is constant, and $D\Phi=D\Omega=DH=DA=DC=0$. The potential gradients vanish. The second
+column's Einstein equations are checked next.
+
+\textbf{Why exactly twelve.} A massless mixed metric and gauge vector would require an internal Killing field
+$\xi$, together with compensating gauge transformations leaving every background invariant. Since no gauge
+factor acts on $P$ and $\mathrm dP$ is invertible, $\mathrm dP(\xi)=0$ forces $\xi=0$. The first connection then has no continuous
+stabilizer in the canonical solution. On the trivial bundle, the frame removes all 36 first gauge generators.
+The surviving particle action in both cases is the ordinary Standard Model one. The missing 52 isometry vectors
+and 36 first-factor generators are accounted for. No artificial removal of Kaluza--Klein modes is required.
+
+This comparison is between distinct gauge bundles. It does not provide a smooth time evolution between them or a
+probability of forming either one.
+
+\subsection*{I.3 Zero families with gravity included}
+This part can be checked independently of the earlier gauge-curvature estimates. It uses only vanishing
+background gauge curvatures and the stationary, covariantly constant particle and frame fields. Gauge and
+Higgs perturbations have zero first-order stress. Their quadratic action therefore decouples from the metric
+and map.
+
+\subsection*{I.3.1 Background and size}
+Let $\Lambdabar=\Lambda+\delta$, $k=\sigma+2\eta(x-1)$, $\tau=xk$ and $c=2\eta x^2$. In the equations below $k$ is
+the kinetic derivative of the map, unrelated to a topological charge. Define $K=\sigma I+2\eta(B-I)$. Trace
+reversing the Einstein equation in dimension 20 gives
+\[
+R_{MN}=K_{ab}\partial_MP^a\partial_NP^b+Lg_{MN},\qquad L=\frac{2\Lambdabar+2U_P-\tr(KB)}{18}.
+\]
+Here target indices on $K$ are lowered with $h$. Thus $L=\ell$ and $\rho=\ell+\tau$. With $\sigma=\eta=18$ these
+reduce to
+\[
+\Lambdabar=486x-180x^2-144,\qquad\ell=x(54-36x).
+\]
+The independent four-dimensional Einstein-frame potential is
+\[
+V_0(x)=x^8[\Lambdabar-144x+144(x-1)^2].
+\]
+Its first derivative gives the same radius equation. At stationarity $V_0=x^8\ell$. The breathing mode has mass
+squared $V_0''/(36x^6)$ in direct-product units, after undoing the constant external Einstein-frame rescaling.
+The answer is
+\[
+\msize=-2\ell+2c/9=4x(20x-27).
+\]
+For these parameters the empty-field size instability is therefore absent for $x>27/20$. This effect comes from the map
+energy. Giving masses to gauge bosons by constant Higgs values alone would not produce this term.
+
+\begin{apptable}
+\caption{Size stability in the branch with trivial first bundle, for $\sigma=\eta=18$ and
+$\Lambda=153/4$.}\label{tab:26}
+\begin{tabular}{@{}rrrrl@{}}
+\toprule
+$\delta$ & $x$ & $\ell$ & $\msize$ & Metric and map\\
+\midrule
+0 & $9/4$ & $-243/4$ & 162 & Stable, anti-de Sitter\\
+$567/4$ & $3/2$ & 0 & 18 & Stable, flat\\
+$567/4$ & $6/5$ & $324/25$ & $-72/5$ & Unstable second root\\
+144 & $29/20$ & $261/100$ & $58/5$ & Stable, de Sitter\\
+\bottomrule
+\end{tabular}
+\end{apptable}
+
+The other roots for $\delta=0$ and $\delta=144$, at $x=9/20$ and $x=5/4$, are unstable too. Changing $\delta$
+defines a different action. Within each action the canonical solution stays flat. At the
+flat-pair tuning the zero branch alone has $V_0=144x^8(x-3/2)^2$. This checks the double zero and the competing
+unstable root. The de Sitter example has a time-independent internal geometry and an expanding external
+spacetime. The example with both external spacetimes flat does not require an expanding background.
+
+\subsection*{I.3.2 Keeping the internal metric modes}
+Work first in coordinates with $\delta P=0$, which exist at linear order since the identity has invertible
+differential. This uses the sixteen internal diffeomorphisms, so the internal metric fluctuation $q_{ij}$ must
+be kept in full. Let $q$ be its internal trace. For the full perturbation $h_{MN}$ set
+\[
+v_N=\nabla^Mh_{MN}-\tfrac12\nabla_N\tr_{20}h,\quad D_j=\nabla^iq_{ij}.
+\]
+Write $\Delta_L=-\nabla^2+{\Ric}\circ+\circ{\Ric}-2\Rcal$ on internal symmetric tensors, with
+$(\Rcal q)_{ij}=R_{ikjl}q^{kl}$. The linearized Ricci identity uses
+$2\delta R=\Delta_L^{20}h+\nabla v+(\nabla v)^t$.
+
+In these coordinates $\delta B=-xq^i{}_j$. Therefore $\delta L=cq/18$ and the internal source in the Ricci
+equation varies as $(\ell-c)q_{ij}+cqg_{ij}/18$. The map equation is the target-covariant divergence of
+$K\,\mathrm dP$. Variation of the tension gives $-kv_i$ in the common index convention and variation of $K$ gives
+$-(c/x)D_i$. Hence $v_i=-(c/\tau)D_i$. Substitution gives the closed equation
+\begin{equation}\tag{I.1}\label{eq:I.1}
+\Box_4q_{ij}=\Mcal q_{ij},\qquad
+\Mcal q=(\Delta_L-2\ell+2c)q_{ij}-\frac{2c}{18}q\,g_{ij}-\frac c\tau(\nabla_iD_j+\nabla_jD_i).
+\end{equation}
+
+This is the coupled gravity and map operator. In particular derivatives of the trace and the longitudinal
+shape components have not been dropped. Using compactness to integrate by parts, its ordinary tensor inner
+product satisfies
+\[
+\begin{aligned}
+\inner{q}{\Mcal q}&=\inner{q}{\Delta_Lq}+(-2\ell+2c)\norm{q_{ij}}^2-\tfrac{2c}{18}\norm{q}^2
++\tfrac{2c}\tau\norm{D}^2\\
+&\ge(-2\ell+2c/9)\norm{q_{ij}}^2.
+\end{aligned}
+\]
+Here $\norm{q}^2\le16\norm{q_{ij}}^2$ and $\Delta_L\ge0$ on the symmetric plane. In an orthonormal eigenbasis of a
+symmetric tensor, the curvature part is a sum of sectional curvatures times squared eigenvalue differences. All
+those curvatures are nonnegative. The estimate uses $c\ge0$ and $\tau>0$. Equality is reached by the constant
+trace deformation. \textbf{The radius is the lowest mass squared of this entire coupled scalar sector.} There is
+no infinite-tail extrapolation.
+
+\subsection*{I.3.3 Gauge fixing and kinetic signs, checked a second way}
+For propagating four-dimensional scalars use the external and internal gradient diffeomorphisms to set the
+longitudinal external shear and the external gradient part of $h_{\mu i}$ to zero. Write
+$h_{\mu\nu}=2ag_{\mu\nu}$, $h_{ij}=q^g_{ij}$, $H_g=\tr q^{\,g}$, $\pi=\delta P$. The trace-free external Einstein
+equation and the mixed equation give
+\[
+4a+H_g=0,\qquad\divg q^{\,g}-2\,\mathrm da=2\tau\pi^\flat.
+\]
+These are the shear and momentum constraints. The spacetime-constant sector is treated by the Einstein-frame
+potential. External conformal gauge functions are removed with the usual boundary conditions. In this gauge the
+physical kinetic norm from the Einstein and map terms, up to a common positive normalization, is
+\[
+2\norm{a}^2+\tfrac14\norm{q^{\,g}}^2+\tau\norm{\pi}^2.
+\]
+For example, before substituting the shear constraint the gravitational terms in this norm are
+$\norm{q^{\,g}}^2/4-\norm{H_g}^2/4-3\inner{a}{H_g}-6\norm{a}^2$. The constraint removes the wrong-sign conformal
+component. The map contributes $\tau$ because the target metric is $xg_X$. Terms quadratic in the first
+variation of $B$ involve no time derivative of $\pi$ at a static background.
+
+The variable of \eqref{eq:I.1} is $q_{ij}=q^g_{ij}-\Lie_\pi g_{ij}$. If this is zero, the constraints imply
+\[
+(\Delta_1-2\ell)\pi^\flat-2\,\mathrm d\divg\pi=0.
+\]
+$\Delta_1$ is the positive Hodge operator. Its lowest eigenvalues on exact and co-closed fields are $48x$ and
+$72x$. There are no harmonic one-forms. Thus the change of variables has no hidden kernel for the examples
+above.
+
+For a direct spectral check take $-\nabla^2f=Ef$ with $\int f^2=1$. In the gauge with $\pi$ present use
+\[
+q^{\,g}=ufg_X+v\,\nabla^2f,\qquad\pi=z\nabla f,\qquad2\tau z=9u+(\rho-3E/2)v,
+\]
+where $\nabla^2f$ on two free indices denotes the Hessian. With $V=v-2z$, $H_U=16u-EV$ and
+$D_U=u+(\rho-E)V$, direct variation yields
+\[
+\begin{aligned}
+\Box_4u&=(E-2\ell+2c)u-2cH_U/18,\\
+\Box_4v&=(E-2\ell+2c)v-4cz,\\
+\Box_4z&=(E-2\ell)z+(c/\tau)D_U.
+\end{aligned}
+\]
+The mixed constraint propagates. The external trace equation is $\Box_4H_g=(E-2\ell)H_g+4cH_U/18$ for the
+harmonic amplitude. The program \script{check_scalar_system.py} checks all identities, symmetry in the physical kinetic norm, and agreement with
+\eqref{eq:I.1}.
+
+For completeness, the two eigenvalues at each $E=4xn(n+11)$, $n\ge1$, are the eigenvalues of
+\[
+(E-2\ell+2c)I-\begin{pmatrix}32c/18&0\\0&0\end{pmatrix}
++\frac{2c}\tau\begin{pmatrix}E/16&-\sqrt{EC_E}/4\\-\sqrt{EC_E}/4&C_E\end{pmatrix},\qquad
+C_E=15E/16-\rho.
+\]
+The basis is $fg_X/4$ and the unit traceless Hessian. The other sectors of \eqref{eq:I.1} have
+$m^2=(E_1-2\ell)(1+c/\tau)$ on symmetrized co-closed gradients and $m^2=E_L-2\ell+2c$ on transverse traceless
+tensors. Here $E_1,E_L$ are Hodge and Lichnerowicz eigenvalues. A Killing field contributes no symmetrized
+gradient.
+
+Positivity of these squared masses does not bound the propagation speed. At large $E$ the two eigenvalues of the
+matrix grow like $E$ and $(1+2c/\tau)E$, and the co-closed gradients have $(1+c/\tau)E_1$, while the graviton has
+$m^2=E$. Two kinds of map modes therefore propagate in the hidden directions with squared speeds $1+c/\tau$ and
+$1+2c/\tau$ relative to the gravitational cone. At $\ell=0$ the size mode has $m^2=2c/9$. For $\tau>0$ a stable flat
+size therefore makes both speeds exceed one. The squared speeds are $5/2$ and $4$ on the zero branch of
+Table~\ref{tab:25}. The same limits hold on the three-family branch with $x=1$ and $\tau=\sigma$, which gives $3$ and
+$5$.
+
+\textbf{A law without this defect.} The defect belongs to the quartic term $\tr B^2$ and not to a stable size. At
+$\ell=0$ and $x=1$ take $U=\sum_iu(s_i)+w(\tr B)$ plus a potential for the flat scalars, where $s_i$ are the
+eigenvalues of $B$. Put $b=u'(1)+w'(16)=18$, $d=u''(1)$ and $e=w''(16)$, so that $c=2d$ and $\tau=2b$ at $e=0$. Hold
+the normal displacements by a stiff potential. The same linearization gives $m^2=E_L+4d$ on transverse traceless
+tensors, $m^2=E_1(1+d/18)$ on co-closed gradients and $m^2=4(d+16e)/9$ for the size. The squared speeds in the hidden
+directions are $1+d/18$ and $1+(d+e)/9$ for tangential waves and $18/(u'(0)+w'(16))$ for normal ones. The size is
+stable and no tangential wave is fast exactly when
+\[
+-\frac d{16}<e\leq-d .
+\]
+For $e=0$ this is impossible. The Skyrme combination
+\[
+U=(18-15g)\tr B+\frac g2\bigl((\tr B)^2-\tr B^2\bigr),\qquad 0<g\leq\frac65,
+\]
+satisfies it with $d=-g$ and $e=g$. Its squared speeds are $1-g/18$, $1$ and $18/(18+g)$, its size has
+$m^2=20g/3$, and the two scalars at each $E>0$ have
+\[
+m^2=E+\frac{10g}3\pm\frac g3\sqrt{10E+100}.
+\]
+All these numbers are positive on $\OP$ and on $\mathrm{Gr}_2(\HH^4)$. On a fixed Lorentzian background the dominant energy
+condition holds for the Skyrme model~\cite{Gibbons2003} and for every map into a Riemannian manifold with such a
+law~\cite{Wong2009}. Both spaces have $B=1$, so this repair does not choose between three and six families. The program
+\script{check_speed_limit.py} checks the window, the speeds and the scalar formulas.
+
+\textbf{One speed for all scalar waves.} Suppose in addition that at every static gradient of rank sixteen with distinct
+eigenvalues $s_i$ all scalar waves along a given eigendirection have the same speed. Put $p_i=\partial U/\partial s_i$ and
+let $p_0$ be the derivative with respect to a zero eigenvalue. The squared speeds of a normal, a longitudinal and a
+transverse wave along the direction $i$ are
+\[
+\frac{p_i}{p_0},\qquad 1+\frac{2s_i\,\partial_ip_i}{p_i},\qquad \frac{s_ip_i-s_jp_j}{(s_i-s_j)p_j}\quad(j\neq i).
+\]
+If the first and the last agree, then $p_i=p_0/(1+\gamma s_i)$. The middle one and the symmetry of
+$\partial_jp_i$ then make $\gamma$ constant. With the value, the slope and the size response that the law of
+Section~\ref{sec:20} has at $B=1$, this gives $\gamma=\tfrac1{13}$ and
+\[
+U=504\Bigl(\frac{13}{14}\Bigr)^{8}\sqrt{\det\bigl(1+\tfrac1{13}B\bigr)}-216 .
+\]
+The Skyrme combination with $g=\tfrac35$ has the same three numbers, up to a constant. The determinant is of
+Dirac--Born--Infeld type, for which a common speed is known in cosmology~\cite{Langlois2008}. As long as
+$H=G+\tfrac1{13}\partial Q\cdot\partial Q$ is a Lorentzian metric, the scalar waves follow its light cone, which lies inside
+that of $G$. On both spaces the squared speed in the hidden directions is $\tfrac{13}{14}$. The scalar stress obeys the
+dominant energy condition if the potential nowhere falls below $-62.5$. A common speed is an extra assumption. Mixtures of
+$18\tr B$ and a determinant with a larger $\gamma$ have the same size response and different speeds, so causality, positive
+energy and stability do not single out one law.
+
+The normal modes at finite stiffness can be included for both laws. Their response to shear has the opposite sign, so a
+positive term of the old estimate becomes negative. The constrained form of the map model at $\eta=0$ makes up for it. With the
+normalization of Section~\ref{sec:select} it is at least $\tfrac{36}5\abs{h_0}^2$, where $h_0$ is the traceless part of $h$. The factor is
+$\tfrac{48}5$ on scalar harmonics, 18 on co-closed gradients, and at least 8 on the plane and $\tfrac{36}5$ on the
+Grassmannian for transverse traceless tensors, whose curvature term is at most 20 and $\tfrac{108}5$. The thresholds
+$\beta>13824$ and $\beta>82944/5$ of Section~\ref{sec:select} then hold for both laws.
+
+The proof of \eqref{eq:rigid} uses the sign of the old quartic term. Without a warp factor its conclusion holds for both
+laws. The Einstein equation gives $s_ip_i$ the same value for all $i$. For the determinant $s_i/(1+\gamma s_i)$ increases
+with $s_i$, and for the Skyrme combination
+\[
+s_ip_i-s_jp_j=(s_i-s_j)\bigl(18-15g+g(\tr B-s_i-s_j)\bigr).
+\]
+Hence all $s_i$ are equal. With a warp factor the question is open. The program \script{check_determinant_law.py} checks the
+two laws.
+
+\subsection*{I.3.4 Other spins}
+\begin{itemize}
+\item \textbf{Metric vectors.} For a transverse external vector times a co-closed internal one-form,
+\eqref{eq:I.1} has no scalar source. The mixed Ricci equation is $(-\Box_4+E_1-\ell)h_{\mu i}=0$. The Proca mass
+squared is $E_1-2\ell\ge72x-2\ell=2\tau>0$. This includes the 52 Killing vectors, at
+$E_1=72x$. Exact mixed vectors supply the
+longitudinal variables of the massive spin-two tower.
+\item \textbf{Spin two.} The constant scalar harmonic gives the ordinary massless graviton. The others have
+$m^2=E\ge48x$. In the expanding example this exceeds the four-dimensional Higuchi bound $2\ell/3$ \cite{r29,Higuchi1987}. The
+vector and spin-two kinetic terms come from the ordinary Einstein action with positive Newton constant.
+\item \textbf{Gauge and matter.} At flat connections the gauge quartic term has no quadratic piece. The ordinary
+gauge term is strictly positive. After the gauge constraint internal gauge one-forms have the Hodge form,
+which is at least $72x$ (I.3.3). Scalar and vector Higgs terms are squares at a parallel minimum. On the empty branch the inactive
+linked field has a strictly positive potential contribution from the cross term with $\Omega$. The frame spectrum
+is checked in I.6. These fields have no first-order stress. There is no missing linear mixing with
+\eqref{eq:I.1}.
+\end{itemize}
+
+For the flat zero example the radius mass squared is 18, the lightest geometric vector mass squared is 108 and
+the first massive graviton mass squared is 72. These are not bounds on the independently adjustable Higgs
+masses.
+
+\subsection*{I.4 Three families with the linked field and gravity}
+This calculation applies directly to the bulk model of Part VI. It also applies to the three-family
+solution of the common extension. The extra fields there decouple to quadratic order and are tested in I.6. We
+assume the same two gauge energies as stated in I.1. The common metric constraint must be imposed before testing
+positivity.
+
+\subsection*{I.4.1 The relative displacement}
+Use the same scalar gauge as in I.3.3 and choose vanishing longitudinal external gauge potentials, keeping their
+Gauss constraints. Let $f$ be a unit scalar harmonic at $x=1$, $E=4n(n+11)$. Use the York decomposition,
+subtracting the simultaneous internal pullback from the matter variations,
+\[
+\begin{aligned}
+h_{\mu\nu}&=2afg_{\mu\nu},\qquad h_{ij}=2bfg_{ij}+h^{TT}_{ij}+\Lie_\xi g_{ij},\\
+\delta A_9&=\iota_\xi F+D\chi+tw+u_\perp,\qquad w=\iota_{\nabla f}F,\\
+\delta P&=\xi+p\nabla f+\pi_\perp.
+\end{aligned}
+\]
+Here $A_9$ denotes the gauge connection, $u_\perp$ is transverse and orthogonal to $w$, and $\pi_\perp$ is
+co-closed. These are harmonic amplitudes, summed when necessary. In the gauge field electric inner product of the
+action \eqref{eq:4}, before scaling by $\gamma$, $\norm{w}^2_{\mathrm{el}}=36E$ for both quadratic and quartic terms.
+This follows by contracting the parallel curvature and four-form into one tangent vector and using isotropy.
+Since the spin 16 occurs just once in $16\otimes36$, there is no mixing in this electric pairing with other fiber
+types.
+
+The shear and gradient momentum constraints are
+\[
+2af+16bf+\divg\xi=0,\qquad a=-5b-12M,\qquad M=\gamma t+dp.
+\]
+To obtain the second equation take the gradient projection of $\divg h-2\,\mathrm d_X(af)$ in the mixed Einstein
+equation. Its left side is $-30b-6a$ times $\mathrm df$ plus the gradient projection of $72\xi^\flat$. Each first-order
+momentum source contributes twice its background kinetic pairing. The gauge and map contributions of $\xi$ sum to
+$72(\gamma+d)\xi^\flat$, which cancels. The other contributions are $72(\gamma t+dp)\,\mathrm df$. Covariantly constant Higgs
+fields have zero momentum source at this order. The co-closed momentum and remaining gauge constraints restrict
+the space on which positivity is required.
+
+The physical scalar kinetic form is the positive shear-reduced gravitational norm of I.3.3 plus the actual
+electric and matter norms. At the first harmonic there is no TT shape and no independent transverse $u_\perp$. The
+longitudinal coefficient of $\xi$ is $(2a+16b)/E$. Substitution gives
+\[
+\mathcal K=90b^2+432bM-864M^2+36E(\gamma t^2+dp^2)=90(b+12M/5)^2+36(E-192/5)M^2+36E\gamma d(t-p)^2.
+\]
+This is positive at $E=48$ for $0<\gamma<1$. For higher modes the original positive norm and the constraints
+suffice. No static restriction has set the relative displacement $t-p$ to zero.
+
+\subsection*{I.4.2 What the shared constraint adds}
+The quadratic potential below means its second variation in the same normalization as $\mathcal K$. Split the Einstein term
+into fractions $\gamma$ and $d$. The first fraction, together with its gauge terms and tuned constant, is $\gamma$
+times the Einstein--Yang--Mills system of Part III. The second, with the Dirichlet map term, is $d$ times Einstein
+gravity with a map of strength 36 and no constant. Each reference system is stationary at the stated product. The
+strain term proportional to $\eta$ has zero first variation.
+
+Let $L_F,L_P$ be the two static Hessians after imposing the constraint appropriate to each system separately.
+\textbf{They cannot just be added.} Before imposing the common constraint the dependence on external warp is
+\[
+-12E\{\gamma(a+5b+12t)^2+d(a+5b+12p)^2\}.
+\]
+Evaluated at the common stationary $a$ it leaves the negative term $-1728\gamma dE(t-p)^2$. This term
+is missed when the two separately constrained Hessians are added. The program \script{check_scalar_system.py} also
+derives it from the second variation of the integrated Einstein density.
+
+For the pure map part the raw conformal and gradient block at strength 36 is
+\[
+-E(12a^2+120ab+210b^2)-72E(4a+14b)p+36E(E-72)p^2.
+\]
+The exponent 14 comes from the internal volume and one inverse metric in the Dirichlet term. Setting
+$a=-5b-12p$ gives
+\[
+L_P=90Eb^2+432Ebp+36E(E-24)p^2.
+\]
+The remaining pure map terms are $E_L\norm{h^{TT}}^2/4$ on a TT mode and $36(E_1-72)\norm{\pi_\perp}^2$ on a
+co-closed field. Transversality kills the crossed term. The strain Hessian is the positive square
+\[
+\eta\norm{\Lie_{p\nabla f+\pi_\perp}g-2bfg-h^{TT}}^2.
+\]
+Its scalar-function part is $4\eta[16b^2+2Ebp+E(E-36)p^2]$. The sign of the off-diagonal follows from
+$-\nabla^2f=Ef$. The pure map limit agrees identically with the independent linear equations of I.3, including both
+scalar eigenvalues for every $E$.
+
+For the linked field take a covariant variation $\varphi$. Varying its pullback connection produces the target
+curvature contracted with $\delta P$. Varying its source connection subtracts the gauge variation. The common
+$\xi$ cancels because the background identity map intertwines the two connections. The internal gradient energy
+includes
+\[
+\kappa\left\lVert D\varphi+\tfrac14\bigl[(p-t)\rho_S(w)+\text{orthogonal connection variations}\bigr]
+\otimes\omega+\text{particle variations}\right\rVert^2.
+\]
+Here $\rho_S$ denotes the infinitesimal spin action. $D^*w=0$ by parallel curvature and symmetry of the Hessian.
+Thus $w$ is orthogonal to exact variations, including variations of the tensor. Its spin matrix is traceless, so
+the particle action on the common volume form cannot cancel it. The other source and target components are
+orthogonal by the invariant inner products and the gradient decomposition. The spin trace is twice the vector
+trace, giving
+\[
+\norm{\rho_S(w)/4}^2=36E.
+\]
+The separate Clifford calculation in \script{cayley_curvature.py} verifies this normalization. The link therefore
+supplies $36\kappa E(t-p)^2$ and a nonnegative orthogonal remainder. There is no change to the first-harmonic
+kinetic form. The scalar first harmonic can excite this three-variable block alone. In particular its negative
+eigenvalue, when present, is physical. The first-harmonic Gauss constraint holds by $D^*w=0$ and the
+multiplicity-one electric pairing.
+
+\setlength{\abovedisplayskip}{6pt plus 2pt}\setlength{\belowdisplayskip}{6pt plus 2pt}%
+Combining the terms, the scalar-function block contains
+\begin{equation}\tag{I.2}\label{eq:I.2}
+\gamma L_F+dL_P+(36\kappa-1728\gamma d)E(t-p)^2+4\eta[16b^2+2Ebp+E(E-36)p^2].
+\end{equation}
+The TT and gauge couplings in $L_F$ are retained in I.5. At a purely ordinary Higgs vacuum set $\kappa=0$ in this
+equation, meaning absence of the link, not a zero kinetic term on a propagating field.
+
+\subsection*{I.4.3 Exact low-mode test}
+The invariant size mode has $m^2=8\gamma(1+2r)+4\eta/9>0$. The next scalar harmonic has multiplicity 26. In
+coordinates $(b,t,p)$ its Hessian divided by 48 is
+\begin{equation}\tag{I.3}\label{eq:I.3}
+\Acal=\begin{pmatrix}
+\gamma(114+48r)+90d+4\eta/3&\gamma(288+144r)&216d+4\eta\\
+\gamma(288+144r)&\gamma(1440+720r)&0\\
+216d+4\eta&0&864d+48\eta
+\end{pmatrix}
++(36\kappa-1728\gamma d)\begin{pmatrix}0&0&0\\0&1&-1\\0&-1&1\end{pmatrix}.
+\end{equation}
+With the assumptions of I.1 and the higher-mode audit below, $\Acal>0$ suffices for strict mass positivity of this
+block and of all other physical scalar sectors of the linked model. A negative direction proves instability. A null direction needs
+higher-order analysis. Since the uncorrected block is positive, the signed rank-one correction can generate at
+most one negative eigenvalue per harmonic copy. In particular $\kappa\ge48\gamma d$ is a simple sufficient
+condition for the linked model. In the common extension the frame adds the condition $0<\lambda_Z<3$, because its
+lowest spin mode at $A=C=0$ has $m_C^2=12-4\lambda_Z$ (I.6). Both examples satisfy it.
+
+\normalsize %
+
+\begin{apptable}
+\caption{The first coupled harmonic on the three-family branch.}\label{tab:27}
+\begin{tabular}{@{}rrrrl@{}}
+\toprule
+$\gamma$ & $\eta$ & $r$ & $\kappa$ & Three squared masses at $E=48$\\
+\midrule
+$1/2$ & 18 & 0 & 0, ordinary & 2.148, 66.942, 170.910\\
+$1/2$ & 18 & 0 & 1 & 6.002, 66.948, 171.049\\
+$1/2$ & 18 & $1/2$ & 1 & 13.245, 73.057, 179.698\\
+$1/2$ & 10 & 0 & $1/10$ & $\mathbf{-3.273}$, 61.241, 125.544\\
+$1/2$ & 10 & 0 & 12 & 43.739, 61.243, 126.129\\
+\bottomrule
+\end{tabular}
+\end{apptable}
+
+For $\gamma=1/2,\eta=18$, even with no link contribution the leading principal minors are
+$(126,15552,2985984)$ at $r=0$ and $(150,50544,28273536)$ at the formal $r=1$ endpoint. Affine interpolation
+proves positivity throughout. For $\eta=10$, $\gamma=1/2$ and $r=0$ the determinant is $1728(2145\kappa-1984)$. The
+crossing is at $1984/2145$. Although $10>18/2$ passes the fixed-metric map check, the weakly linked example has 26
+growing scalar modes. The three-family solution is therefore unstable for these couplings.
+
+A frozen metric does not hide the instability of Figure~\ref{fig:8}. At $a=b=0$ the term $-1728\gamma dE(t-p)^2$ is
+replaced by $-1728E(\gamma t^2+dp^2)$, which is lower by $1728E(\gamma t+dp)^2$. Along $t=p$ the link vanishes, and at
+$r=0$, $E=48$ the frozen form is $2304(\eta+12\gamma-18)t^2$. For $\eta<18-12\gamma$ the frozen pair $(t,p)$ is
+therefore unstable for every $\kappa$. There is also a small range in which releasing the metric destabilizes a
+positive frozen block. For example, at $\gamma=1/2$, $r=41/100$, $\eta=91/10$, $\kappa=1/100$ the lowest squared mass
+is $0.214$ with the metric frozen and $-0.090$ in the coupled block.
+
+\subsection*{I.5 Controlling the complete higher tower}
+The gravity and gauge part of the canonical solution is used here as a quadratic-form estimate, not as a general claim
+that adding stable systems always works. The negative correction in \eqref{eq:I.2} is precisely why the
+stability of each part alone is insufficient. This section gives the extra inequalities required to control it.
+
+\subsection*{Modes without a scalar-function harmonic}
+Neither the scalar warp nor the relative gradient projection occurs. The static Hessian is the sum of $\gamma$
+times the shape and gauge Hessian, $d$ times the pure map result of I.4.2, and nonnegative strain, linked-field and
+Higgs variations. The co-closed map kernel consists of Killing fields. They are internal coordinate transformations
+accompanied, for the canonical connection, by its lifted gauge transformation. They furnish longitudinal vector
+modes, not extra physical massless scalars. In a gauge with vanishing external gradients the remaining
+divergence-free momentum and Gauss equations impose kinetic orthogonality to pure internal transformations.
+Contracting those constraints with the generating vector and gauge parameter makes the positive norm of a pure
+transformation vanish. This removes the residual coordinate and gauge artifacts.
+
+For clarity, the ordinary $r=0$ input has a short proof. Set $E=4C_{F_4}$ in the unit-radius metric. Symmetric

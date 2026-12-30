@@ -1,0 +1,247 @@
+\cayappendix{F}{SHARP CONSTANTS}{Sharp constants for the two Dirac twists}\label{app:F}
+The two twists use different representations of the same curvature. The norms are pointwise.
+{\color{cayteal}\textsf{Programs: \script{check_spin_certificate.py}, \script{check_spinor_examples.py} and \script{check_sharp_constants.py}.}}
+
+\subsection*{F.1 Sharp vector curvature constant}
+Let $S$ denote either real half-spin representation of Spin(16), dimension 128. Take $c_i^2=-1$ and
+$G_{ij}=c_ic_j$ for $i<j$. Write $P_a$ for nine symmetric generators on the real 16-dimensional spin
+representation of Spin(9), with $P_aP_b+P_bP_a=2\delta_{ab}$. Gauge curvature in its real vector
+representation is measured by
+
+\[
+\abs{F_9}^2=2\sum_{i<j,\ a<b}(F_{ij}^{ab})^2.
+\]
+
+The factor two counts ordered entries of a skew matrix. Tangent wedge monomials are orthonormal. The
+curvature term $\sum_{i<j}G_{ij}\otimes\rho_T(F_{ij})$ is real symmetric, where $\rho_T$ is the vector or the spin
+representation of the twist $T$. Its extremal expectation
+for fixed real curvature is attained on a real unit spinor. Allowing complex spinors does not raise
+either maximum.
+
+In the vector twist write the coefficients of a unit spinor as the columns of a real $128\times9$
+matrix $\Psi$. Maximizing over gauge curvature of unit norm gives the squared coefficient
+
+\[
+C_V(\Psi)^2=\sum_{i<j}\|\Psi^tG_{ij}\Psi\|_F^2.
+\]
+
+Set $B=\Psi\Psi^t$ with eigenvectors $v_a$ and positive eigenvalues $p_a$ in its support. The $p_a$
+sum to one. With $G$ running over all 120 generators, put $K_{ab}=\sum_G\inner{v_a}{Gv_b}^2$. Then $K$
+is symmetric with zero diagonal, and $C_V^2=p^tKp$.
+
+\subsection*{Root estimate}
+For any real unit $x\in S$ and any orthonormal $z_1,\ldots,z_k$ in $S$ we obtain
+
+\begin{equation}\tag{F.1}\label{eq:F.4.1}
+\sum_{j=1}^k\sum_G\inner{z_j}{Gx}^2\le4(k+1).
+\end{equation}
+
+Here is a proof including the normalization. Use the compact symmetric Lie algebra decomposition
+$\mathfrak e_8=\so{16}\oplus S$ \cite{r1}. The other half-spin convention follows by an orthogonal
+reflection of the original sixteen directions. There is a Cartan subalgebra $\mathfrak a$ of dimension
+eight in $S$. To see this, in the usual $D_8$ coordinates the roots outside $\so{16}$ are the
+half-integer sign vectors with even minus parity. Take the rows of the order-eight Sylvester Hadamard
+matrix divided by two. These eight roots are orthogonal. Neither the sum nor the difference of two of
+them is a root, so taking a real unit vector in each compact root plane gives eight commuting
+directions. They have the full rank.
+
+Every $x\in S$ can be rotated into $\mathfrak a$ by the compact group with Lie algebra $\so{16}$.
+Indeed maximize its inner product with a fixed regular element $H\in\mathfrak a$ on that orbit.
+Stationarity gives $[x,H]=0$ at the maximum since $[S,S]\subset\so{16}$ and the metric is invariant.
+Regularity then puts the rotated $x$ in $\mathfrak a$.
+
+Relative to this Cartan subalgebra the involution fixes $\so{16}$ and reverses $\mathfrak a$. It
+exchanges opposite root spaces. Each real root plane splits into one fixed and one reversed line, and
+$\operatorname{ad}_x$ maps the fixed line to the reversed line with speed $\abs{\alpha(x)}$. Thus the
+squared singular values of the map with columns $Gx$ are the 120 squared root evaluations, one per
+opposite pair, up to common scale. The scale is common because the two irreducible summands have
+invariant metrics unique up to scalar, and $G_{ij}$ are twice the spin-action generators for the
+standard orthogonal rotation basis.
+
+Scale the root vectors $u_\alpha$ to squared length eight. Their outer products sum to $120I_8$ by
+Weyl invariance and trace. This is exactly the required normalization since
+$\sum_G\|Gx\|^2=120$ for unit $x$. Distinct root lines have
+$\abs{\inner{u_\alpha}{u_\beta}}\le4$. For any $k$ lines the largest eigenvalue of their Gram matrix is
+at most $8+4(k-1)$ by absolute row sums. The sum of their squared evaluations at unit $x$ obeys this
+bound. Taking the largest $k$ singular values and using the variational principle for orthogonal
+projections proves \eqref{eq:F.4.1}.
+
+\subsection*{Maximum and attainment}
+At a maximizing spinor order the positive $p_a$ decreasingly. Vary only these weights inside their
+support. Stationarity implies that $(Kp)_a=p^tKp$ there. If the support has size one the value is
+zero. Otherwise \eqref{eq:F.4.1}, applied with $x=v_1$ and the next $k$ eigenvectors, bounds the
+partial sums of the first row off the diagonal by $8,12,16,\ldots$. Summation by parts gives
+
+\[
+p^tKp=(Kp)_1\le8p_2+4\sum_{a\ge3}p_a=4+4(p_2-p_1)\le4.
+\]
+
+For equality, use the eight commuting rotations $G_{12},G_{34},\ldots,G_{15,16}$. Choose a real unit
+common eigenvector $x$ of the seven symmetric commuting involutions formed by multiplying the first
+rotation into each of the others. Put $z=G_{12}x$. These two vectors are orthonormal. Each rotation
+takes $x$ into $\pm z$. With columns $x/\sqrt2,z/\sqrt2$ and the other columns zero the value is at
+least four. Hence
+
+\[
+\boxed{\max_\Psi C_V(\Psi)^2=4.}
+\]
+
+This use of $E_8$ is an algebraic proof device and adds no physical gauge generators.
+
+\subsection*{F.2 Sharp spin curvature constant}
+\subsection*{Statement and lower bound}
+For a real unit $\psi\in S\otimes\RR^{16}$, define
+
+\[
+A_{22}(\psi)=\sum_{i<j,\ a<b}\inner{\psi}{(G_{ij}\otimes P_aP_b)\psi}^2.
+\]
+
+The spin generator is $P_aP_b/2$. Combining its square with the ordered-entry factor gives
+$C_S(\psi)^2=\nobreak A_{22}(\psi)/8$ after maximizing over unit curvature.
+
+For $1\le i\le8$, the eight operators $G_{i9}\otimes P_iP_9$ are real symmetric commuting involutions.
+Distinct factors anticommute on both tensor sides. Take a common unit eigenvector. The eight
+expectations and those of the 28 pair products all have magnitude one. Each product is, up to sign, a
+distinct term with indices among the first nine on each side. Thus $\max A_{22}\ge36$ on the
+unit sphere.
+
+\subsection*{Universal upper bound by an exact certificate}
+We obtain the following identity on the whole real spinor space, for either tangent chirality. Write
+$z=\inner{\psi}{\psi}$ and use unnormalized expectations in $A_{22}$. There are fourteen explicit
+nonnegative expressions $Q_\ell$ such that
+
+\begin{equation}\tag{F.2}\label{eq:F.5.1}
+\boxed{36z^3-zA_{22}=\frac1{1148739092424}\sum_{\ell=1}^{14}n_\ell Q_\ell.}
+\end{equation}
+
+Every numerator $n_\ell$ is positive. This proves the upper bound even at zero norm. Together with the
+common eigenvector, this gives on the unit sphere
+
+\[
+\boxed{\max_\psi A_{22}=36,\qquad\max_\psi C_S(\psi)^2=9/2.}
+\]
+
+The finite linear identity behind \eqref{eq:F.5.1} is checked by
+\script{check_spin_certificate.py} using only exact Python integers and fractions. We used floating-point
+optimization to search for a certificate. Neither the numerical search nor solver status enters the
+proof. Sum-of-squares certificates are also used for fermionic Hamiltonians, which are polynomials in Clifford
+generators \cite{r26}.
+
+\cayneed{60pt}
+\subsection*{The fourteen squares}
+For an even subset $I\subseteq\{1,\ldots,16\}$ and an even subset $J\subseteq\{1,\ldots,9\}$, let $A=(I,J)$,
+$d(A)=(\abs{I},\abs{J})$, and $O_A=c_I\otimes P_J$, with products in increasing order. Use only
+symmetric monomials, for which $\abs{I}+\abs{J}$ is divisible by four. Set
+$m_A=\inner{\psi}{O_A\psi}$.
+
+Choose $r$ ordered disjoint pairs of tangent coordinate slots and $s$ ordered disjoint pairs of gauge
+slots, each uniformly and independently in its own space. Here $r,s$ are just counting variables in
+this subsection. Let $h_r(I)$ be the product over those pairs $(i,j)$ of
+$\mathbf1_{i\in I}-\mathbf1_{j\in I}$. Define $h_s(J)$ on the gauge slots in the same way. Empty
+products are one. Set
+
+\[
+L_{ab}=\sum_{d(A)=(a,b)}h_r(I)h_s(J)m_AO_A\psi.
+\]
+
+Use the same slot pairs in all terms of any one row. For $r=s=0$ one has $L_{00}=z\psi$. The
+quantity $Q_\ell$ is the \textbf{average squared norm} of the indicated vector.
+
+\begin{apptable}
+\caption{Positive coefficients in the spinor certificate.}\label{tab:21}
+\begin{tabular}{@{}lllr@{}}
+\toprule
+$\ell$ & $(r,s)$ & Vector & $n_\ell$\\
+\midrule
+1 & (0,0) & $L_{04}-2L_{08}$ & 24481244942\\
+2 & (0,1) & $L_{04}-2L_{08}$ & 48246202134\\
+3 & (0,1) & $L_{04}-2L_{22}$ & 26727875190\\
+4 & (0,1) & $L_{04}-L_{26}$ & 4501713924\\
+5 & (0,1) & $2L_{08}-L_{22}$ & 21987915984\\
+6 & (0,2) & $2L_{04}-L_{22}$ & 179091630585\\
+7 & (0,3) & $2L_{04}-L_{26}$ & 40214401290\\
+8 & (1,1) & $L_{26}$ & 67334409000\\
+9 & (1,2) & $L_{22}$ & 38769944369310\\
+10 & (1,3) & $L_{26}$ & 255727489500\\
+11 & (0,0) & $L_{22}-36L_{00}$ & 23190949456\\
+12 & (0,0) & $2L_{22}+L_{04}-72L_{00}$ & 1429646194\\
+13 & (0,0) & $2L_{22}+L_{08}-72L_{00}$ & 266452888\\
+14 & (0,0) & $L_{40}+2L_{22}-79L_{00}$ & 382039200\\
+\bottomrule
+\end{tabular}
+\end{apptable}
+\addvspace{7.4pt}%
+
+\subsection*{Why the finite calculation is a proof for every spinor}
+Here are the identities and the reduction used by the verifier. This is also a specification for an
+independent implementation.
+
+\textbf{1. Operator basis.} On either real tangent half-spinor the even Clifford products modulo
+complementary 16-subsets form an orthogonal basis of all real endomorphisms. The even products of nine
+gauge generators give such a basis on the real gauge spinor. For the trace test, a nonempty proper even
+blade changes sign under conjugation by a coordinate bivector with one index inside and one outside.
+Only the empty blade and the full tangent volume blade evade that test. The latter acts by a sign.
+Counting gives $2^{14}$ tangent basis lines and $2^8$ gauge basis lines, hence $2048^2$ matrix lines on
+the tensor product. Each representative has squared trace norm 2048.
+
+\textbf{2. Cubic contractions.} For symmetric $O_A,O_B$ define the degree-six scalar
+
+\[
+t_{A,B}=m_Am_B\inner{\psi}{O_AO_B\psi}.
+\]
+
+If the sum of the two intersection sizes is odd, the operators anticommute and the scalar vanishes.
+Otherwise $O_AO_B$ equals $\pm O_{A\triangle B}$. The scalar is symmetric in the triple of labels
+$A,B,A\triangle B$ because all three operators commute and square to one. Complementing the tangent
+subsets in any two labels preserves it. Signs cancel because any independently chosen operator sign
+enters twice.
+
+Average these scalars over simultaneous relabelings of the 16 and 9 coordinates. Denote the result by
+$\tbar$. The grade triple determines each pair of intersection sizes, so it determines the orbit.
+Identify triples under permutations and under complementing zero or two tangent entries. \textbf{Do not
+fold all three grades independently.} That would impose invalid equalities. There are 133 orbit
+variables. This averaging uses no assumption that $\psi$ is symmetric.
+
+\textbf{3. Linear relations.} Write $\rho=\psi\psi^t$. Expanding it in the orthogonal basis gives
+$\rho=(1/4096)\sum_Bm_BO_B$ with the sum over all unfolded symmetric labels. The factor 4096 counts
+dimension 2048 and the two complementary representatives. Conjugate by $O_C$, evaluate between
+$\psi^tO_A$ and $\psi$, and multiply by $m_A$. Using the rank-one expression for $\rho$ on the other
+side gives
+
+\begin{equation}\tag{F.3}\label{eq:F.5.2}
+4096\,t_{A,C}=\sum_B(-1)^{\abs{I_B\cap I_C}+\abs{J_B\cap J_C}}t_{A,B}.
+\end{equation}
+
+It suffices to use commuting pairs $A,C$ with tangent sizes at most eight. To average the right hand
+side, in one coordinate space of size $N$ let $a,b,c$ be the three subset sizes and
+$i=\abs{A\cap B},\ l=\abs{A\cap C}$. The signed count of $B$ is
+
+\[
+K(a,i,l)K(N-a,b-i,c-l),\qquad K(n,k,j)=\sum_d(-1)^d\binom jd\binom{n-j}{k-d}.
+\]
+
+The factors come from inside and outside $A$. Multiply the counts for the two spaces. This gives 647
+homogeneous rows of rational rank 118. These relations need not exhaust all possible identities. Their
+sufficiency is checked directly.
+
+\textbf{4. Counting the squares.} For one coordinate space, the sum of $h_r(A)h_r(B)$ over ordered
+subsets of sizes $a,b$ with intersection $i$ is
+
+\begin{equation}\tag{F.4}\label{eq:F.5.3}
+2^r\binom{N-2r}{a-r}\sum_{d=0}^r(-1)^d\binom rd\binom{a-r}{i-r+d}\binom{N-a-r}{b-i-d}.
+\end{equation}
+
+Choose one member of each pair for $A$, then its remaining entries. Reverse $d$ of the pair choices for
+$B$, then choose its entries inside and outside the unpaired part of $A$. Impossible binomials
+contribute zero. Multiply the two coordinate counts and the vector coefficients in each row of the
+table. Summing against $\tbar$ gives $Q_\ell$. The slot average is already accounted for by using orbit
+averages.
+
+\textbf{5. Exact elimination.} The objective row is $36\tbar_{0,0}-4320\tbar_{0,(2,2)}$ in grade
+notation, since $\binom{16}2\binom92=4320$. The verifier eliminates the 118 independent rows of
+\eqref{eq:F.5.2}, then the fourteen rows of \eqref{eq:F.5.3} with a bookkeeping column for each. The
+entire objective reduces to zero in the orbit columns. The bookkeeping columns give exactly the
+positive weights in \eqref{eq:F.5.1}. All elimination is over the rationals. The program
+\script{check_spinor_examples.py} evaluates both sides of \eqref{eq:F.5.1} exactly on explicit integer spinors of either
+chirality. It averages over the slots and does not use the counting formula. The program
+\script{check_sharp_constants.py} constructs both equality examples.

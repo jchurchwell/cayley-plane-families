@@ -1,0 +1,7 @@
+K = 1250: lowest pass {'C': 0.062037, 'H': 0.069958, 'M': 0.069958}
+K = 1440: lowest pass {'C': 0.123176, 'H': 0.122174, 'M': 0.122174}
+K = 1156 C: exponent 11.0452, amplitude at the centre 0.9898
+K = 1156 H: exponent 11.7836, amplitude at the centre 0.9891
+K = 1156 M: exponent 11.8245, amplitude at the centre 0.9892
+ratio to H: C 0.9373, M 1.0035
+PASS

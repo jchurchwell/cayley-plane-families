@@ -1,0 +1,65 @@
+\section{Setting and conventions}\label{sec:setting}
+
+This section fixes the fermions, the index and the action. All later statements refer to these data unless a different model
+is specified.
+
+\subsection{Fermions and the index}
+Let $V$ and $W$ be real spin bundles of ranks nine and ten, with structure groups $\Spin9$ and $\Spin{10}$. The first is the
+hidden bundle and the second the particle bundle. The spin representation of $\Spin9$ is real of dimension sixteen and gives a
+homomorphism $\Spin9\to\Spin{16}$. Under it the half-spin representations of $\Spin{16}$ restrict to
+\[
+  \Delta^+=\rep{44}\oplus\rep{84},\qquad\Delta^-=\rep{128}.
+\]
+The half-spin representation of $\Spin{26}$, for the rank-26 bundle $\SV\oplus W$, restricts to
+\begin{equation}\label{eq:matter}
+  (\rep{44}\oplus\rep{84},\rep{16})\oplus(\rep{128},\repbar{16})\qquad\text{under }\Spin9\times\Spin{10}.
+\end{equation}
+We take one complex Weyl fermion in twenty dimensions with values in \eqref{eq:matter}. A \emph{family} is one net left-handed
+$\rep{16}$ of $\Spin{10}$ in four dimensions, and a mirror family counts $-1$. The conjugate of a right-handed $\repbar{16}$ is a
+left-handed $\rep{16}$. If $W$ is trivial on the internal space $X$, the number of families is therefore the index of the
+Dirac operator of $X$ twisted by the virtual bundle $\Delta^+(\SV)-\Delta^-(\SV)$. We orient $\SV$ such that its half-spin bundles are
+as above. Since $\ch\Delta^+-\ch\Delta^-=e(\SV)/\Ahat(\SV)$ and the Euler form has top degree,
+\[
+  N=\int_X\Ahat(TX)\,\frac{e(\SV)}{\Ahat(\SV)}=\int_Xe(\SV),
+\]
+which is \eqref{eq:N}. If only the standard particle subgroup of $\Spin{10}$ is unbroken and acts in the particle factor alone, then $W$ is
+again topologically trivial on the Cayley plane, and the count is the same for each charged species [S, Sec.~6]. For every rank-nine bundle $V$ we call $N(V)$ in \eqref{eq:N} the
+family number of $V$. It is defined by the hidden bundle alone. It counts multiplets of the unbroken particle group only if the connection on $W$ leaves that group unbroken.
+A trivial bundle $W$ can carry a curved connection that breaks $\Spin{10}$, and Theorem~\ref{thm:B} allows such connections.
+
+The multiplet has no local anomaly. The half-spin character of a rank-26 bundle with formal roots $x_i$ is
+$2^{12}(\prod\cosh\frac{x_i}2+\prod\sinh\frac{x_i}2)$. The first product and $\Ahat$ have only form degrees divisible by four, and the
+second product starts in degree $26$, so the anomaly polynomial of degree $22$ vanishes identically. With ordinary spin
+structures the global anomaly vanishes as well [S, App.~A.1].
+
+\subsection{The Cayley plane}
+On $X=\OP$ one has $H^*(X;\ZZ)=\ZZ[u]/(u^3)$ with $\abs u=8$ \cite{Lackmann}, and \cite{BorelHirzebruch}
+\begin{equation}\label{eq:tangent}
+  p_2(TX)=6u,\qquad p_4(TX)=39u^2,\qquad\Ahat(TX)=1-\frac u{240}.
+\end{equation}
+The \emph{canonical bundle} $V_0$ is associated with $F_4\to X$. It satisfies $S(V_0)=TX$, and $\RR\oplus V_0\oplus TX$ is trivial, so
+$p(V_0)=1-6u-3u^2$. Hence $N(V_0)=\chi(X)=3$. The symmetric metric $g_0$ is normalized by $\Ric=36g_0$. The \emph{canonical connection} $A_0$ on
+$V_0$ is the one induced by $g_0$, and $F_0$ is its curvature.
+
+\subsection{The action}
+The curvature $F$ of a vector bundle of rank $m$ is a skew $m\times m$ matrix of two-forms, and $F\wedge F$ is the matrix product. We put
+$\abs F^2=\sum_{a,b}\abs{F_{ab}}^2$ and $\abs{F\wedge F}^2=\sum_{a,b}\abs{(F\wedge F)_{ab}}^2$, with orthonormal exterior monomials. Let $F_9$ and $F_{10}$ be the curvatures on
+$V$ and $W$. The bosonic Lagrangian density is
+\begin{equation}\label{eq:action}
+\begin{gathered}
+  \tfrac12\Rcal-\Lambda-U_2-U_4,\qquad\Lambda=72(2+r),\\
+  U_2=\frac{1-r}{16}\sum_{k=9,10}\abs{F_k}^2,\qquad U_4=\frac{72\,r}{1419264}\sum_{k=9,10}\abs{F_k\wedge F_k}^2,\qquad0\le r\le1.
+\end{gathered}
+\end{equation}
+For the canonical connection $\abs{F_0}^2=2304$ and $\abs{F_0\wedge F_0}^2=1419264$. The value of $\Lambda$ is chosen such that
+$(g_0,A_0)$, with $w=1$, $F_{10}=0$ and a flat exterior, is a solution for every $r$. This is the \emph{canonical solution}. The parameter $r$ sets the relative weight of the two gauge terms. It is not
+the quartic share of the gauge energy, which depends on the fields and equals $U_4/(U_2+U_4)=r/(2-r)$ on the canonical solution. At
+$r=0$ all its physical scalar fluctuations have positive squared mass [S, Sec.~10 and App.~B]. This depends on the gauge group:
+in $\Spin{16}\times\Spin{10}$ or $\Spin{26}$ there are negative modes [S, Table~5].
+
+Laplacians on functions are $\Delta=\divg\nabla$, and Clifford generators satisfy $c_i^2=-1$.
+
+\subsection{The tangent twist}\label{sec:tangent}
+Let $X$ be a closed oriented spin $16$-manifold, not necessarily the Cayley plane. If the independent bundle $\SV$ is replaced by $TX$
+with its Levi-Civita connection, the multiplet is $(\Sigma^+_X\otimes\rep{16})\oplus(\Sigma^-_X\otimes\repbar{16})$ and $N=\chi(X)$ \cite{Witten}. This
+construction presupposes the splitting of spacetime into an exterior and an internal factor.

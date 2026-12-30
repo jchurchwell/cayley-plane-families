@@ -1,0 +1,36 @@
+\cayhead{VIII}{INTEGRABILITY}
+\section{The bracket calculation and the global step}\label{sec:26}
+A single pair of real rotations proves the obstruction. The full multiplication table also shows its
+extent. Write $v_{ij}(u)$ for the off-diagonal Hermitian unit with entry $u$ and its conjugate. The
+octonion units $u_0=1,\ldots,u_7$ come from $\RR$ by three doublings
+$(a,b)(c,d)=(ac-\bar db,\,da+b\bar c)$. Each step adds the pairs $(0,u_k)$ in the same order. Define
+\[
+  D_{ij}(u)=4[L_{e_i},L_{v_{ij}(u)}],\qquad L_xy=x\circ y.
+\]
+These are derivations. At $u=1$ they agree with the real rotations in the preceding proof. At a regular
+diagonal $q$ the eight $D_{ij}(u)q$ span $V_{ij}$. For $q=\diag(1,2,-3)$ we evaluate the cross-brackets of
+all three pairs of blocks.
+
+\cayfig{12}{Each array shows 64 brackets applied to $q$. Rows label the units $u_k$ of the first selected
+edge and columns those of the second, in lexicographic order of the edges. Each digit $k$ is the output
+unit $u_k$, with $0$ the real unit. Dark cells are positive, light cells negative. The magnitude is the indicated
+eigenvalue gap. The signed data are in the repository.}
+
+The outputs span the entire omitted octet in every array. Another choice of octonion basis changes
+signs or digits in the figure, but not these spans. The integer calculation checks all 729 products
+and the derivation identity on every ordered basis pair for each generator. The general proof uses the
+nonzero eigenvalue difference in \eqref{eq:11}, so it does not rely on extrapolating from this diagonal
+example.
+
+\subsection*{Completion of Theorem \ref{thm:2}}
+Zero is excluded by Lemma \ref{lem:1}. The remaining eigenvalues are $(2a/3,-a/3,-a/3)$ in an appropriate
+order, with fixed $a\ne0$. Hence $p=I/3+Q/a$ takes values in $\OP$ and has invertible differential. If $X$
+is compact, its image is both open and closed, and the proper local diffeomorphism is a covering. The
+Cayley plane is simply connected \cite{r5}, so the covering has one sheet. Conversely, \eqref{eq:10} shows
+that every immersion \eqref{eq:9} has invariant tangent image.\hfill$\square$
+
+\runin{Holonomy.}
+For the metric induced by the trace form, the pullback by $Q$ is $2a^2p^*g_0$, where $g_0$ is the
+symmetric metric with $\Ric=36g_0$.
+Its connected holonomy is the isotropy $\Spin{9}$ in its real spin action. A different choice of metric
+need not share that conclusion.

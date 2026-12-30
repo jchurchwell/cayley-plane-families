@@ -1,0 +1,22 @@
+=== chirality +  generators (120, 128, 128)  skew: 0.0
+ special x: top eigenvalues of D [8. 2. 2. 2. 2. 2. 2. 2. 2. 2.]  trace 120.0
+ max partial sums k=1..8 : [ 8.       11.143998 15.421909 19.656736 23.672239 27.718669 31.257655
+ 34.64174 ]  bound 4(k+1): [8, 12, 16, 20, 24, 28, 32, 36]
+ C_V^2 uphill: max 4.000000000  min 3.500000 over 25 starts (paper 4)
+ equality example value 4.0
+ A22 uphill: max 36.000000000 min 36.000000 over 10 starts (paper 36); C_S^2=4.500000000
+ example F_ab=t e_a^e_b, spin twist: the 36 expectations [-1.0]  sum -36.0  k_S^2/f^2= 4.5
+ |Omega(x)|^2= 27.99999999999999
+ (G.2): lhs 0.7929349073874176  rhs 1+d/4 = 0.7929349073874175
+ tr D^2 = 287.99999999999994 (paper 288)
+=== chirality -  generators (120, 128, 128)  skew: 0.0
+ special x: top eigenvalues of D [8. 2. 2. 2. 2. 2. 2. 2. 2. 2.]  trace 120.0
+ max partial sums k=1..8 : [ 8.       11.367246 15.491901 19.630008 23.766979 27.581202 31.258349
+ 34.478856]  bound 4(k+1): [8, 12, 16, 20, 24, 28, 32, 36]
+ C_V^2 uphill: max 4.000000000  min 3.500000 over 25 starts (paper 4)
+ equality example value 4.0
+ A22 uphill: max 36.000000000 min 36.000000 over 10 starts (paper 36); C_S^2=4.500000000
+ example F_ab=t e_a^e_b, spin twist: the 36 expectations [-1.0]  sum -36.0  k_S^2/f^2= 4.499999999999998
+ |Omega(x)|^2= 27.99999999999999
+ (G.2): lhs 0.9792744749046912  rhs 1+d/4 = 0.9792744749046914
+ tr D^2 = 287.9999999999999 (paper 288)

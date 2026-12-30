@@ -1,0 +1,6 @@
+object,theta_degrees_from,theta_degrees_to,meaning
+line,0,180,q1 = q2
+line,60,240,q2 = q3
+line,120,300,q1 = q3
+shaded chamber,0,60,one of six copies
+origin,,,"all three equal, stabilizer F4"

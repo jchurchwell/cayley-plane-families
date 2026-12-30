@@ -1,0 +1,27 @@
+E | F4 size | branch | trace-free symmetric, vector, TT multiplicities
+0 | 1 | [1] | (0, 0, 0)
+48 | 26 | [1, 9, 16] | (1, 1, 0)
+72 | 52 | [16, 36] | (0, 1, 0)
+96 | 273 | [9, 16, 36, 84, 128] | (1, 1, 0)
+104 | 324 | [1, 9, 16, 44, 126, 128] | (2, 1, 1)
+Block, E, fixed gauge m^2, multiplicity: [(16, 0, -36, 10), (36, 48, -8, 26), (84, 48, -24, 26), (84, 72, 0, 52)]
+All B4 dimensions up to 128: [1, 9, 16, 36, 44, 84, 126, 128]
+[1, 9, 16, 36, 44, 84, 126, 128]
+[0, 8, 16, 56, 88, 168, 280, 256]
+[0, 32, 16, 224, 736, 672, 1120, 1408]
+[0, 0, 16, 64, 64, 320, 640, 384]
+[0, 128, 16, 896, 9088, 2688, 4480, 11776]
+[0, 0, 16, 256, 256, 1280, 2560, 1536]
+[0, 0, 16, 0, 0, 512, 1536, 512]
+One-side sums examined: 6786
+All distinct pairs with matching moments: [(128, (0, 0, 0, 0, 0, 0, 0, 1), (0, 0, 0, 0, 1, 1, 0, 0))]
+Chiral weights: +44 +84 -128, total dimension 256, index +3.
+CP2 singlet pair charges +/-1 vs +/-3: [(1, 3), (3, 21)]
+Cleared determinant in powers of E-104: ['5516819103744', '454236844032', '13501665792', '188495424', '1257768', '3240']
+Sharp minimum of the conservative ratio: 113223/33280 at E=104.
+Breathing mass squared in internal dimension 16 : 8
+Breathing mass squared in internal dimension 4 : 4
+CP2 cleared scalar determinant coefficients at 12 : ['20736', '8640', '1008', '36']
+CP2 cleared scalar determinant coefficients at 32 : ['147456', '19968', '864', '12']
+CP2 alpha K eigenvalues on traceless metric types: 4 and -5.
+Finite checks passed. Analytic assumptions are listed in the paper.

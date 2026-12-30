@@ -1,0 +1,25 @@
+ok   exchange: 1, a^2, a^4 stay; a, 2b-a^2, a^3 change sign
+ok   six classes are nonzero; a^4 = 2 b^2; a^5 = 0
+ok   exchange turns 6 of 16 directions; its lift to spinors squares to -1.0
+ok   dimensions 27 and 42
+ok   product is real
+ok   |D(u)| = |u| = 1
+ok   norm identity (2) on 20 dense random elements, worst 2.3e-15
+ok   cubic is harmonic
+k=10368.0: algebra 36, orbit 16, V 2.0e-12, |II|^2 537.6000, Ricci 36.000000..36.000000, field eq. 6.7e-12, Hessian test 3.3e-04
+ok   orbit 16, Ricci 36, V=0, field equation
+  normal Hessian: [(np.float64(18662.4), np.int64(25)), (np.float64(29030.4), np.int64(10)), (np.float64(34646.4), np.int64(16)), (np.float64(39398.4), np.int64(1)), (np.float64(41472.0), np.int64(1))]
+  smallest eigenvalue 4.5276; after removing the metric 16765.3565
+ok   positive
+  lowest potential -16.680, reserve -62.58
+ok   energy reserve
+ok   16765.36
+k=103680.0: algebra 36, orbit 16, V 1.1e-11, |II|^2 542.5231, Ricci 36.000000..36.000000, field eq. 4.9e-11, Hessian test 2.2e-04
+ok   orbit 16, Ricci 36, V=0, field equation
+  normal Hessian: [(np.float64(205286.4), np.int64(25)), (np.float64(308966.4), np.int64(10)), (np.float64(361249.5), np.int64(16)), (np.float64(412646.4), np.int64(1)), (np.float64(414720.0), np.int64(1))]
+  smallest eigenvalue 5.8474; after removing the metric 203340.7144
+ok   positive
+  lowest potential -1.740, reserve -62.58
+ok   energy reserve
+ok   its lift squares to one and splits the 16 into 8 and 8
+PASS
